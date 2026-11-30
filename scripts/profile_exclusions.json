@@ -18,16 +18,12 @@
       "reason": "Scoop bucket for packaged tools, not a project."
     },
     "franken_nlp": {
-      "reason": "Re-checked Oct 30, 2026: its README says no kernel exists yet and the production feature graph is not wired, and nothing shows the engine has compiled or run the model.",
-      "revisit": "2026-11-29"
-    },
-    "franken_remote": {
-      "reason": "Re-checked Oct 30, 2026: live two-machine sessions now carry video, input, clipboard, files and audio, but only between Linux X11 Xvfb displays for one viewer, and its README says it is not an installable remote desktop yet.",
-      "revisit": "2026-11-29"
+      "reason": "Re-checked Nov 30, 2026: its source now has many candidate INT4 and INT8 task routes, but its README says compilation, model-present execution and quality qualification all remain pending, and WIRING.md records its build-proof authority as BLOCKED with no DSR receipt.",
+      "revisit": "2026-12-30"
     },
     "franken_threed": {
-      "reason": "Re-checked Oct 30, 2026: its README still says no speedup has been measured and pixel parity holds for 10 scenes on software Vulkan only, so the headline claims are targets, not results.",
-      "revisit": "2026-11-29"
+      "reason": "Re-checked Nov 30, 2026: its README still says zero speedup has been measured, no benchmark or hardware run has been done, and pixel parity holds for 10 scenes on software Vulkan only, so the headline claims are targets, not results.",
+      "revisit": "2026-12-30"
     },
     "franken_native_capsule": {
       "reason": "Re-checked Nov 14, 2026: an internal dependency of FrankenEngine (franken_node -> franken_engine -> capsule), which the profile already lists; its README calls its one fixed-probe native path bring-up evidence that FrankenEngine does not enable, and it has had no commits since Aug 20, 2026."
@@ -47,6 +43,38 @@
     "franken_robotics": {
       "reason": "Re-checked Nov 26, 2026: its README says it is building the first milestone (M0), with a Cargo workspace of foundation crates since Nov 24, but no robot design type, physics step, GPU kernel or training run; no robot has been simulated, all six recorded gates are open, and every throughput figure is a target.",
       "revisit": "2026-12-26"
+    },
+    "franken_aggregates": {
+      "reason": "Checked Nov 30, 2026: created Nov 29; its README says plan complete, implementation not started, with a 140-bead graph and no code yet.",
+      "revisit": "2026-12-30"
+    },
+    "franken_chemistry": {
+      "reason": "Checked Nov 30, 2026: created Nov 28; its README says partial SR0 implementation, with exact formula parsing, reaction-conservation checks and polyurethane dose arithmetic run as examples, while the fchem CLI, claim admission, the simulation and both flagships are target state and nothing is installable.",
+      "revisit": "2026-12-30"
+    },
+    "franken_concrete": {
+      "reason": "Checked Nov 30, 2026: created Nov 29; its README says the plan plus an executable M0 calculator slice (fconc computes required average strength and evaluates specimen tests as read-only toy calculations), with runtime, ledger and operational simulation still open and M0 not complete.",
+      "revisit": "2026-12-30"
+    },
+    "franken_deathcare": {
+      "reason": "Checked Nov 30, 2026: created Nov 29; its README says plan of record final, no code yet, with implementation to start at milestone M0.",
+      "revisit": "2026-12-30"
+    },
+    "franken_forestry": {
+      "reason": "Checked Nov 30, 2026: created Nov 29; its README says planning stage, no code exists yet: a reviewed plan of about 16,000 lines and 645 beads, none of it Implemented in the plan's terms.",
+      "revisit": "2026-12-30"
+    },
+    "franken_oil_refining": {
+      "reason": "Checked Nov 30, 2026: created Nov 29; its README says phase WK0, with the plan, 633 beads and six workspace crates that compile but implement nothing yet.",
+      "revisit": "2026-12-30"
+    },
+    "franken_pipelines": {
+      "reason": "Checked Nov 30, 2026: created Nov 29; its README says implementation has started with identity, arithmetic, units and money libraries, but the simulator, agent gym and product CLI are incomplete.",
+      "revisit": "2026-12-30"
+    },
+    "franken_railroads": {
+      "reason": "Checked Nov 30, 2026: created Nov 29; its README says early implementation, with archive-capture commands and core identity and quantity types, while the simulation, gym and agent-management capabilities remain DESIGN or TARGET.",
+      "revisit": "2026-12-30"
     },
     "beads_for_cass": {
       "reason": "Static Beads issue dashboard for CASS, like the other generated dashboards."

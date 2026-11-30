@@ -218,9 +218,11 @@ RECENT_DESCRIPTION_OVERRIDES = {
         "structured extraction."
     ),
     "franken_remote": (
-        "Tailnet-native remote workstation being built in Rust on Asupersync: "
-        "HEVC desktop streaming from Linux X11 hosts, with opt-in input, "
-        "clipboard, file sending, and audio."
+        "Remote desktop over a Tailscale network in Rust: HEVC video, keyboard "
+        "and pointer control, and text clipboard, with v0.1.0 installers for "
+        "Linux, macOS, and Windows. Early: it has run live only between its "
+        "maintainers' own machines, serves one viewer at a time, and is not "
+        "qualified for general use."
     ),
     "franken_robotics": (
         "Early Rust workspace toward a robot proving ground and design studio "
