@@ -21,7 +21,7 @@
 
 ![Stars: 34,500+](https://img.shields.io/static/v1?label=Stars&message=34%2C500%2B&color=2b2b2b&style=flat-square&logo=github&logoColor=white)
 ![Projects: 225](https://img.shields.io/static/v1?label=Projects&message=225&color=2b2b2b&style=flat-square&logo=github&logoColor=white)
-![Contributions: 435,034](https://img.shields.io/static/v1?label=Contributions+%281yr%29&message=435%2C034&color=2b2b2b&style=flat-square&logo=github&logoColor=white)
+![Contributions: 435,074](https://img.shields.io/static/v1?label=Contributions+%281yr%29&message=435%2C074&color=2b2b2b&style=flat-square&logo=github&logoColor=white)
 ![Followers: 3,500+](https://img.shields.io/static/v1?label=Followers&message=3%2C500%2B&color=2b2b2b&style=flat-square&logo=github&logoColor=white)
 ![X: 50.6K](https://img.shields.io/static/v1?label=X+Followers&message=50.6K&color=2b2b2b&style=flat-square&logo=x&logoColor=white)
 
@@ -70,7 +70,7 @@
 </p>
 
 > [!NOTE]
-> **435,034 contributions in the past year.** I use 64 AI coding agent subscription accounts (~$14K/month) and the Flywheel tools below. Most of those contributions landed after January 2026.
+> **435,074 contributions in the past year.** I use 64 AI coding agent subscription accounts (~$14K/month) and the Flywheel tools below. Most of those contributions landed after January 2026.
 
 ---
 
@@ -204,7 +204,7 @@ The FrankenSuite spans databases, terminals, numerical computing, media, graphs,
 |:--------|:----:|:----------------|:-------------|
 | [**FrankenTextiles**](https://github.com/Dicklesworthstone/franken_textiles) | ![Rust](https://img.shields.io/badge/-Rust-000000?style=flat-square&logo=rust&logoColor=white) | 1,225 commits<br>+443,188 / −7,878 lines | Sewing-pattern engine in Rust/Wasm: drafting, seam and ease validation, alterations, Anny bodies fitted to tape measurements, a cloth drape solver with body contact, and PDF, DXF, HPGL, and embroidery exports. |
 | [**Franken Mining**](https://github.com/Dicklesworthstone/franken_mining) | ![Rust](https://img.shields.io/badge/-Rust-000000?style=flat-square&logo=rust&logoColor=white) | 934 commits<br>+434,092 / −4,965 lines | Early Rust workspace for mining-company disclosures: `fmine assure public` reads one issuer's 18 public workbooks into claims that cite their source cells and reproduces a pinned result. Its first milestone gate has not passed. |
-| [**FrankenSQLite**](https://github.com/Dicklesworthstone/frankensqlite) | ![Rust](https://img.shields.io/badge/-Rust-000000?style=flat-square&logo=rust&logoColor=white) | 963 commits<br>+220,348 / −25,475 lines | Rust implementation of SQLite with page-level MVCC concurrent-writer support and RaptorQ durability components. |
+| [**FrankenSQLite**](https://github.com/Dicklesworthstone/frankensqlite) | ![Rust](https://img.shields.io/badge/-Rust-000000?style=flat-square&logo=rust&logoColor=white) | 962 commits<br>+220,310 / −25,419 lines | Rust implementation of SQLite with page-level MVCC concurrent-writer support and RaptorQ durability components. |
 | [**FrankenSim**](https://github.com/Dicklesworthstone/frankensim) | ![Rust](https://img.shields.io/badge/-Rust-000000?style=flat-square&logo=rust&logoColor=white) | 713 commits<br>+641,172 / −31,809 lines | Rust geometry, simulation, optimization, and rendering workspace with contract-backed kernels. |
 | [**Eidetic Engine CLI**](https://github.com/Dicklesworthstone/eidetic_engine_cli) | ![Rust](https://img.shields.io/badge/-Rust-000000?style=flat-square&logo=rust&logoColor=white) | 698 commits<br>+137,934 / −18,500 lines | Local-first, explainable memory for coding agents: a Rust CLI built on Asupersync, FrankenSQLite, FrankenSearch, and FrankenNetworkX. |
 | [**NTM**](https://github.com/Dicklesworthstone/ntm) | ![Go](https://img.shields.io/badge/-Go-00ADD8?style=flat-square&logo=go&logoColor=white) | 656 commits<br>+197,907 / −54,965 lines | Named Tmux Manager: a Go control plane to spawn, tile, and coordinate multiple AI coding agents (Claude, Codex, Antigravity, omp, Grok) across tmux panes - graph-aware work triage, safety policy and approvals, Agent Mail coordination, checkpoints/timelines, and robot JSON + REST/SSE/WebSocket/OpenAPI surfaces. |
