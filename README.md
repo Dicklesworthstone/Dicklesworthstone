@@ -19,9 +19,9 @@
 
 *Building the tooling that lets dozens of AI agents ship complex projects in days.*
 
-![Stars: 34,510+](https://img.shields.io/static/v1?label=Stars&message=34%2C510%2B&color=2b2b2b&style=flat-square&logo=github&logoColor=white)
+![Stars: 34,520+](https://img.shields.io/static/v1?label=Stars&message=34%2C520%2B&color=2b2b2b&style=flat-square&logo=github&logoColor=white)
 ![Projects: 226](https://img.shields.io/static/v1?label=Projects&message=226&color=2b2b2b&style=flat-square&logo=github&logoColor=white)
-![Contributions: 440,273](https://img.shields.io/static/v1?label=Contributions+%281yr%29&message=440%2C273&color=2b2b2b&style=flat-square&logo=github&logoColor=white)
+![Contributions: 440,291](https://img.shields.io/static/v1?label=Contributions+%281yr%29&message=440%2C291&color=2b2b2b&style=flat-square&logo=github&logoColor=white)
 ![Followers: 3,500+](https://img.shields.io/static/v1?label=Followers&message=3%2C500%2B&color=2b2b2b&style=flat-square&logo=github&logoColor=white)
 ![X: 50.6K](https://img.shields.io/static/v1?label=X+Followers&message=50.6K&color=2b2b2b&style=flat-square&logo=x&logoColor=white)
 
@@ -70,7 +70,7 @@
 </p>
 
 > [!NOTE]
-> **440,273 contributions in the past year.** I use 64 AI coding agent subscription accounts (~$14K/month) and the Flywheel tools below. Most of those contributions landed after January 2026.
+> **440,291 contributions in the past year.** I use 64 AI coding agent subscription accounts (~$14K/month) and the Flywheel tools below. Most of those contributions landed after January 2026.
 
 ---
 
@@ -85,7 +85,7 @@ Fourteen tools for multi-agent software development: messaging and file leases, 
 | Tool | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Stars&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Lang&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Purpose |
 |:-----|:-----:|:----:|:--------|
 | [**MCP Agent Mail**](https://github.com/Dicklesworthstone/mcp_agent_mail) | ![Stars](https://img.shields.io/badge/stars-2,244-blue?style=flat-square&logo=github&logoColor=white&repo=Dicklesworthstone%2Fmcp_agent_mail) | ![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white) | Gmail for coding agents: messaging, file leases, audit trails. Continued in Rust as [MCP Agent Mail Rust](https://github.com/Dicklesworthstone/mcp_agent_mail_rust) |
-| [**DCG**](https://github.com/Dicklesworthstone/destructive_command_guard) | ![Stars](https://img.shields.io/badge/stars-6,385-blue?style=flat-square&logo=github&logoColor=white&repo=Dicklesworthstone%2Fdestructive_command_guard) | ![Rust](https://img.shields.io/badge/-Rust-000000?style=flat-square&logo=rust&logoColor=white) | SIMD-accelerated guard that blocks `rm -rf` and `git reset --hard` |
+| [**DCG**](https://github.com/Dicklesworthstone/destructive_command_guard) | ![Stars](https://img.shields.io/badge/stars-6,386-blue?style=flat-square&logo=github&logoColor=white&repo=Dicklesworthstone%2Fdestructive_command_guard) | ![Rust](https://img.shields.io/badge/-Rust-000000?style=flat-square&logo=rust&logoColor=white) | SIMD-accelerated guard that blocks `rm -rf` and `git reset --hard` |
 | [**Beads Viewer**](https://github.com/Dicklesworthstone/beads_viewer) | ![Stars](https://img.shields.io/badge/stars-1,741-blue?style=flat-square&logo=github&logoColor=white&repo=Dicklesworthstone%2Fbeads_viewer) | ![Go](https://img.shields.io/badge/-Go-00ADD8?style=flat-square&logo=go&logoColor=white) | PageRank-powered task prioritization in a keyboard-driven TUI |
 | [**Flywheel Setup**](https://github.com/Dicklesworthstone/agentic_coding_flywheel_setup) | ![Stars](https://img.shields.io/badge/stars-1,684-blue?style=flat-square&logo=github&logoColor=white&repo=Dicklesworthstone%2Fagentic_coding_flywheel_setup) | ![Bash](https://img.shields.io/badge/-Bash-4EAA25?style=flat-square&logo=gnu-bash&logoColor=white) | Installs and configures 30+ tools, including the full Flywheel stack, on an Ubuntu VPS in about 30 minutes |
 | [**Beads Rust**](https://github.com/Dicklesworthstone/beads_rust) | ![Stars](https://img.shields.io/badge/stars-1,176-blue?style=flat-square&logo=github&logoColor=white&repo=Dicklesworthstone%2Fbeads_rust) | ![Rust](https://img.shields.io/badge/-Rust-000000?style=flat-square&logo=rust&logoColor=white) | Local-first, non-invasive issue tracker for git repos |
@@ -175,7 +175,7 @@ The FrankenSuite spans databases, terminals, numerical computing, media, graphs,
 | [**FrankenMermaid**](https://github.com/Dicklesworthstone/frankenmermaid) | ![Stars](https://img.shields.io/badge/stars-66-blue?style=flat-square&logo=github&logoColor=white&repo=Dicklesworthstone%2Ffrankenmermaid) | Mermaid diagram engine. 32 diagram types, deterministic layout, WASM-ready. |
 | [**FrankenWhisper**](https://github.com/Dicklesworthstone/franken_whisper) | ![Stars](https://img.shields.io/badge/stars-98-blue?style=flat-square&logo=github&logoColor=white&repo=Dicklesworthstone%2Ffranken_whisper) | Whisper speech recognition in Rust. No Python dependency. |
 | [**FrankenTTS**](https://github.com/Dicklesworthstone/franken_tts) | ![Stars](https://img.shields.io/badge/stars-49-blue?style=flat-square&logo=github&logoColor=white&repo=Dicklesworthstone%2Ffranken_tts) | Qwen3-TTS zero-shot voice cloning on CPU in pure Rust, with custom int8 kernels, voice cards, and WASM, iOS, and FFI targets. |
-| [**FrankenNetworkX**](https://github.com/Dicklesworthstone/franken_networkx) | ![Stars](https://img.shields.io/badge/stars-27-blue?style=flat-square&logo=github&logoColor=white&repo=Dicklesworthstone%2Ffranken_networkx) | NetworkX graph library in Rust with Python bindings. |
+| [**FrankenNetworkX**](https://github.com/Dicklesworthstone/franken_networkx) | ![Stars](https://img.shields.io/badge/stars-28-blue?style=flat-square&logo=github&logoColor=white&repo=Dicklesworthstone%2Ffranken_networkx) | NetworkX graph library in Rust with Python bindings. |
 | [**FrankenSim**](https://github.com/Dicklesworthstone/frankensim) | ![Stars](https://img.shields.io/badge/stars-86-blue?style=flat-square&logo=github&logoColor=white&repo=Dicklesworthstone%2Ffrankensim) | Simulation workspace for geometry, numerics, meshing, solvers, optimization, and rendering. 189 contract-backed crates. |
 | [**Franken Surveillance System**](https://github.com/Dicklesworthstone/franken_surveillance_system) | ![Stars](https://img.shields.io/badge/stars-99-blue?style=flat-square&logo=github&logoColor=white&repo=Dicklesworthstone%2Ffranken_surveillance_system) | Local-first sensor system for owner-authorized cameras and capture drones, with evidence tracking built into the data model. |
 | [**Franken Drone Geometry Reconstruction**](https://github.com/Dicklesworthstone/franken_drone_geometry_reconstruction) | ![Stars](https://img.shields.io/badge/stars-34-blue?style=flat-square&logo=github&logoColor=white&repo=Dicklesworthstone%2Ffranken_drone_geometry_reconstruction) | Evidence-tracked pipeline for owner-authorized drone video: media custody, calibration, keyframes, correspondences, and relative-pose checks. |
@@ -653,7 +653,7 @@ Selected essays from [jeffreyemanuel.com/writing](https://www.jeffreyemanuel.com
 - **[Ryan Sean Adams](https://www.bankless.com/)** (Bankless) called the analysis "one of the most thorough analyses of a company I've ever seen"
 - Front page of **Hacker News** (multiple times)
 - Featured on **Slashdot**, the **Bankless podcast**, **Delphi Digital**, and **Farzad Podcast**
-- 34,510+ GitHub stars, 3,500+ GitHub followers, 226 open-source projects, 50.6K X followers
+- 34,520+ GitHub stars, 3,500+ GitHub followers, 226 open-source projects, 50.6K X followers
 
 ---
 
