@@ -76,6 +76,10 @@
       "reason": "Checked Nov 30, 2026: created Nov 29; its README says early implementation, with archive-capture commands and core identity and quantity types, while the simulation, gym and agent-management capabilities remain DESIGN or TARGET.",
       "revisit": "2026-12-30"
     },
+    "franken_waste_management": {
+      "reason": "Checked Dec 1, 2026: created that day with 18 commits; its README says implementation started (M0), with the plan, a 177-bead graph, the day-1 public-data capture and three workspace crates (xtask checks, fwaste-wire, fwaste-core), while the simulator, landfill twin and agent gym are still planned for later milestones.",
+      "revisit": "2026-12-31"
+    },
     "beads_for_cass": {
       "reason": "Static Beads issue dashboard for CASS, like the other generated dashboards."
     },
