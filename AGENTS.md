@@ -29,6 +29,14 @@ and regenerate it.
   "Nothing simulates a robot yet" lines in November 2026; Dec 1 replaced
   them, and `test_profile_prose_carries_no_maturity_caveats` now fails on
   those words in any table row or override.
+- No counts of crates, lines of code, tests or beads in rows or overrides:
+  they go stale within days and say nothing about what the project does.
+  Avoid other counts that keep moving (MCP tools, connectors, diagram
+  types); a floor that stays true as it grows ("30+ tools") is fine.
+  `test_profile_prose_quotes_no_build_stats` enforces the first part
+  (`BUILD_STATS`), and Building Now warns on a raw GitHub description that
+  quotes one. Jeffrey asked for the same in every repo's GitHub
+  description on Dec 2, 2026, when 106 descriptions were rewritten.
 - Build "What I'm Building Now" from actual Git activity over the trailing 14
   days, using both default-branch commit count and the aggregate
   additions/deletions between the default branch's first-parent state at the

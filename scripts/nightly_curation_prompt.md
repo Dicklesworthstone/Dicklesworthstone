@@ -17,7 +17,8 @@ act within these rules, then stop.
      honest line drawn from the project's own README, with no superlatives and
      no capability it does not have yet. The page is a marketing page: no
      maturity labels or caveats ("alpha", "early", "not qualified for general
-     use", "so far", "nothing ... yet"); see `AGENTS.md`. A project that needs
+     use", "so far", "nothing ... yet") and no counts of crates, lines, tests
+     or beads; see `AGENTS.md`. A project that needs
      one to be described truthfully is not ready: exclude it instead. A site
      repository named after its domain goes where the other sites are; add a
      Live Demos card only if
@@ -42,8 +43,8 @@ act within these rules, then stop.
    project is or does, with no maturity caveat and no list of what is
    missing. If it is ready to list instead, list it as in rule 3 and drop its
    exclusion. "Building Now shows a raw description for NAME" means its
-   GitHub description is too long or carries a caveat: add an override of at
-   most 200 characters, written the same way.
+   GitHub description is too long or carries a caveat or a build stat: add
+   an override of at most 200 characters, written the same way.
 5. Verify with the `AGENTS.md` checklist and
    `python3 -m unittest tests.test_profile_generators`. Nothing may be
    committed while either fails.

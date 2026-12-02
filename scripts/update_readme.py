@@ -162,6 +162,14 @@ MATURITY_HEDGE = re.compile(
     r"|experimental|planning only|design-plan stage",
     re.IGNORECASE,
 )
+# Counts of crates, lines, tests or beads go stale within days (FrankenSim's
+# "199 crates" and Flywheel Connectors' "~2.9M lines, 86K+ tests" were
+# corrected by hand on Dec 1, 2026) and tell a reader nothing about the
+# project; Jeffrey asked for them gone from descriptions on Dec 2, 2026.
+BUILD_STATS = re.compile(
+    r"\d[\d,.]*\s*[KkMm]?\+?[- ](?:[A-Za-z-]+ )?(?:crates?|lines|LOC|KLOC|tests|beads)\b"
+    r"|\bKLOC\b",
+)
 # Longer raw descriptions crowd the table (ntm's and frankensearch's ran
 # 330-390 characters until Dec 1, 2026); overrides stay within this.
 MAX_RAW_DESCRIPTION = 200
@@ -214,7 +222,7 @@ RECENT_DESCRIPTION_OVERRIDES = {
     ),
     "franken_lean": (
         "Rust implementation of the Lean 4 toolchain: parser, elaborator, a "
-        "kernel capped at 12 KLOC with an independent checker, VM, `.olean` "
+        "small kernel with an independent checker, VM, `.olean` "
         "read and write, an LSP server, and `lean` and `lake` front ends."
     ),
     "franken_manim": (
@@ -272,8 +280,8 @@ RECENT_DESCRIPTION_OVERRIDES = {
         "live in a native Metal studio with cloning and video export."
     ),
     "frankenmermaid": (
-        "Rust diagram engine with 15 layout algorithms and deterministic SVG, "
-        "Canvas, terminal, and WASM rendering."
+        "Mermaid-compatible diagram engine in Rust with automatic layout and "
+        "deterministic SVG, Canvas, terminal, and WASM rendering."
     ),
     "frankensearch": (
         "Two-tier hybrid local search for Rust and the fsfs CLI: fast Potion "
@@ -307,8 +315,8 @@ RECENT_DESCRIPTION_OVERRIDES = {
         "with work triage, approvals, Agent Mail, and REST APIs."
     ),
     "pi_agent_rust": (
-        "Rust coding-agent CLI with 36 built-in tools, session branching, and "
-        "a single native binary."
+        "Rust coding-agent CLI in a single native binary, with built-in tools "
+        "and session branching."
     ),
     "skillranker": (
         "Rust CLI that ranks agent skills for the next step from live session "
@@ -1009,6 +1017,9 @@ def build_recent_repos_table(curated_names: dict[str, str] | None = None) -> str
             hedge = MATURITY_HEDGE.search(source_description)
             if hedge:
                 problems.append(f'maturity caveat "{hedge.group(0)}"')
+            stat = BUILD_STATS.search(source_description)
+            if stat:
+                problems.append(f'build stat "{stat.group(0)}"')
             if problems:
                 print(
                     f"warning: Building Now shows a raw description for {name} "

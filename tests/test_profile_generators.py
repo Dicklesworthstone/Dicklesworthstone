@@ -407,6 +407,25 @@ class ReadmeActivityTests(unittest.TestCase):
             if line.startswith("|"):
                 self.assertIsNone(hedge.search(line), line[:120])
 
+    def test_profile_prose_quotes_no_build_stats(self) -> None:
+        stats = update_readme.BUILD_STATS
+        for stale in ("199 contract-backed crates", "12-crate workspace", "~2.9M lines Rust",
+                      "86K+ tests", "a kernel capped at 12 KLOC", "1,144 polished beads"):
+            self.assertIsNotNone(stats.search(stale), stale)
+        for fine in ("1,000+ pattern-based bug scanner", "30+ tools", "75 languages"):
+            self.assertIsNone(stats.search(fine), fine)
+        for repo, text in update_readme.RECENT_DESCRIPTION_OVERRIDES.items():
+            self.assertIsNone(stats.search(text), repo)
+        curated = re.sub(
+            r"<!-- BEGIN (AUTO-[A-Z-]+) -->.*?<!-- END \1 -->",
+            "",
+            update_readme.README.read_text(encoding="utf-8"),
+            flags=re.DOTALL,
+        )
+        for line in curated.splitlines():
+            if line.startswith("|"):
+                self.assertIsNone(stats.search(line), line[:120])
+
     def test_withheld_repos_come_from_the_committed_exclusions(self) -> None:
         # Use permanent entries: maturing repos leave the file.
         withheld = update_readme.withheld_repos()
@@ -440,6 +459,7 @@ class ReadmeActivityTests(unittest.TestCase):
         cases = {
             "x" * 201: "201 characters",
             "Remote desktop. Early implementation, Linux only.": 'maturity caveat "Early"',
+            "Graph database in Rust. 25-crate workspace.": 'build stat "25-crate"',
             "x" * 200: None,
         }
         for description, expected in cases.items():
