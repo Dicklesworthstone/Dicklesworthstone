@@ -27,7 +27,8 @@ and regenerate it.
   in `scripts/profile_exclusions.json`); its Building Now line names only
   what its code already does. Nightly runs added "Alpha …", "Early: …" and
   "Nothing simulates a robot yet" lines in November 2026; Dec 1 replaced
-  them.
+  them, and `test_profile_prose_carries_no_maturity_caveats` now fails on
+  those words in any table row or override.
 - Build "What I'm Building Now" from actual Git activity over the trailing 14
   days, using both default-branch commit count and the aggregate
   additions/deletions between the default branch's first-parent state at the
@@ -60,7 +61,10 @@ and regenerate it.
   `scripts/profile_exclusions.json`, with a reason, plus a `revisit` date if it
   may mature. `scripts/profile_coverage.py` reports any public repository
   that is neither linked nor excluded, and the nightly job hands that list to
-  Claude Code, so an unrecorded decision gets reconsidered every night.
+  Claude Code, so an unrecorded decision gets reconsidered every night. A link
+  inside a generated `AUTO-*` section does not count as listed: Building Now
+  links every busy repo, which hid franken_mining's revisit date until Dec 1,
+  2026.
 - Verify every Live Demos preview with `curl -w '%{content_type}'`, not just
   the status code: a site that drops its OG image can still return 200 HTML.
   Each run of `scripts/update_readme.py` repeats that check for every card: it

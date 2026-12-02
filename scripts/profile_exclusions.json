@@ -33,7 +33,7 @@
       "revisit": "2026-12-31"
     },
     "frankenlife": {
-      "reason": "Re-checked Dec 1, 2026: about 300K lines of Rust in 14 crates and a live Metal studio, but its README calls the code foundations: a small 4,096-organism world runs at 30 fps, while the headline real-time laboratory of hundreds of thousands of organisms runs at about 24 ticks a second, and the usable-laboratory milestone is ahead.",
+      "reason": "Re-checked Dec 1, 2026: about 300K lines of Rust in 14 crates and a live Metal studio, but its README calls the code foundations: a 4,096-organism world runs live at 30 fps, while 100,000 organisms step at about 24 ticks a second, short of the real-time hundreds of thousands its headline promises, and its usable-laboratory milestone (M2) is still ahead.",
       "revisit": "2026-12-16"
     },
     "franken_robotics": {

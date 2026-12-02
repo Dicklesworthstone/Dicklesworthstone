@@ -216,9 +216,9 @@ RECENT_DESCRIPTION_OVERRIDES = {
         "disclosures to their source cells."
     ),
     "franken_nlp": (
-        "Pure-Rust CPU NLP engine being built around one model, Nanbeige4.2-3B: "
-        "custom quantized weights, shape-specific kernels, and schema-valid "
-        "structured extraction."
+        "Pure-Rust CPU NLP engine written for one model, Nanbeige4.2-3B: INT4 "
+        "and INT8 routes for chat, token streaming, classification, sentiment, "
+        "judgment, and schema-guided extraction."
     ),
     "franken_remote": (
         "Remote desktop over your Tailscale network in Rust: HEVC video, "

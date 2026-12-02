@@ -3,8 +3,9 @@
 
 Reads ``gh repo list --json name,description,isArchived,isEmpty,isFork,...``
 output on stdin and prints, as a JSON array, every public, non-fork,
-non-archived, non-empty repository that README.md does not link and that
-scripts/profile_exclusions.json does not exclude. An exclusion whose
+non-archived, non-empty repository that README.md does not link outside its
+generated ``AUTO-*`` sections and that scripts/profile_exclusions.json does
+not exclude. An exclusion whose
 ``revisit`` date has arrived is reported again, with its recorded reason, so
 an early project gets a second look once it may have matured.
 

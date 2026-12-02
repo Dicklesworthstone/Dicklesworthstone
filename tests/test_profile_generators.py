@@ -388,6 +388,28 @@ class ReadmeActivityTests(unittest.TestCase):
                 if cell.replace("&nbsp;", "").strip() in {"Stars", "Lang"}:
                     self.assertTrue(cell.strip().startswith("&nbsp;"), header)
 
+    def test_profile_prose_carries_no_maturity_caveats(self) -> None:
+        # The page is a marketing page (AGENTS.md). Unattended nightly runs
+        # wrote "Alpha ...", "Early: ..." and "Nothing simulates a robot yet"
+        # rows in November 2026; this keeps the next one from committing them.
+        hedge = re.compile(
+            r"\b(?:pre-)?alpha\b(?! blending)|\bearly\b|pre-1\.0|in progress"
+            r"|being built|not (?:yet )?qualified|\bso far\b|\byet\b|\bWIP\b"
+            r"|experimental",
+            re.IGNORECASE,
+        )
+        for repo, text in update_readme.RECENT_DESCRIPTION_OVERRIDES.items():
+            self.assertIsNone(hedge.search(text), repo)
+        curated = re.sub(
+            r"<!-- BEGIN (AUTO-[A-Z-]+) -->.*?<!-- END \1 -->",
+            "",
+            update_readme.README.read_text(encoding="utf-8"),
+            flags=re.DOTALL,
+        )
+        for line in curated.splitlines():
+            if line.startswith("|"):
+                self.assertIsNone(hedge.search(line), line[:120])
+
     def test_withheld_repos_come_from_the_committed_exclusions(self) -> None:
         # Use permanent entries: maturing repos leave the file.
         withheld = update_readme.withheld_repos()
