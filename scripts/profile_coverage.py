@@ -48,15 +48,14 @@ def linked_repos(readme: str) -> set[str]:
     return names
 
 
-def load_exclusions(data: object) -> tuple[set[str], dict[str, dict[str, Any]]]:
+def load_exclusions(data: object) -> dict[str, dict[str, Any]]:
     if not isinstance(data, dict):
         raise ValueError("exclusions must be a JSON object")
-    descriptions = data.get("description_exact", [])
+    if "description_exact" in data:
+        # Matching on a description silently un-excluded nine dashboards when
+        # repo descriptions were rewritten on Dec 2, 2026.
+        raise ValueError("exclude repositories by name under 'repos', not by description")
     repos = data.get("repos", {})
-    if not isinstance(descriptions, list) or not all(
-        isinstance(item, str) for item in descriptions
-    ):
-        raise ValueError("description_exact must be a list of strings")
     if not isinstance(repos, dict):
         raise ValueError("repos must be an object")
     entries: dict[str, dict[str, Any]] = {}
@@ -67,7 +66,7 @@ def load_exclusions(data: object) -> tuple[set[str], dict[str, dict[str, Any]]]:
         if revisit is not None:
             date.fromisoformat(revisit)
         entries[name.casefold()] = entry
-    return set(descriptions), entries
+    return entries
 
 
 def uncovered(
@@ -78,7 +77,7 @@ def uncovered(
 ) -> list[dict[str, Any]]:
     if not isinstance(repos, list):
         raise ValueError("repository metadata must be a JSON array")
-    descriptions, excluded = load_exclusions(exclusions)
+    excluded = load_exclusions(exclusions)
     linked = linked_repos(readme)
     found: list[dict[str, Any]] = []
     for repo in repos:
@@ -90,7 +89,6 @@ def uncovered(
             or repo.get("isArchived") is not False
             or repo.get("isEmpty") is True
             or name.casefold() in linked
-            or (repo.get("description") or "") in descriptions
         ):
             continue
         entry = excluded.get(name.casefold())

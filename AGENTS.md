@@ -71,7 +71,10 @@ and regenerate it.
   `scripts/profile_exclusions.json`, with a reason, plus a `revisit` date if it
   may mature. `scripts/profile_coverage.py` reports any public repository
   that is neither linked nor excluded, and the nightly job hands that list to
-  Claude Code, so an unrecorded decision gets reconsidered every night. A link
+  Claude Code, so an unrecorded decision gets reconsidered every night.
+  Exclude by repository name only: the file also matched two exact
+  descriptions until Dec 2, 2026, when rewriting repo descriptions put nine
+  dashboards back on that list, and the loader now rejects that key. A link
   inside a generated `AUTO-*` section does not count as listed: Building Now
   links every busy repo, which hid franken_mining's revisit date until Dec 1,
   2026.

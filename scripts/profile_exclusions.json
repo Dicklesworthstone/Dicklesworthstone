@@ -1,9 +1,5 @@
 {
   "_comment": "Public repositories deliberately left off the profile, read by scripts/profile_coverage.py. The nightly curation run adds an entry for every repo it decides not to list. An entry with a 'revisit' date (YYYY-MM-DD) comes back for review on that date.",
-  "description_exact": [
-    "Issue tracker dashboard",
-    "MCP Agent Mail static viewer"
-  ],
   "repos": {
     "Dicklesworthstone": {
       "reason": "This profile repository itself."
@@ -90,6 +86,33 @@
     },
     "ChatTTS": {
       "reason": "Copy of 2noise/ChatTTS repackaged for pip, not original work."
+    },
+    "beads-for-frankentui": {
+      "reason": "Static Beads issue dashboard for FrankenTUI, like the other generated dashboards."
+    },
+    "beads_for_asupersync": {
+      "reason": "Static Beads issue dashboard for asupersync, like the other generated dashboards."
+    },
+    "beads_for_cass_memory_system": {
+      "reason": "Static Beads issue dashboard for CASS Memory System, like the other generated dashboards."
+    },
+    "beads_for_franken_engine": {
+      "reason": "Static Beads issue dashboard for FrankenEngine, like the other generated dashboards."
+    },
+    "beads_viewer_for_agentic_coding_flywheel_setup": {
+      "reason": "Static Beads issue dashboard for ACFS, like the other generated dashboards."
+    },
+    "beads_viewer-pages": {
+      "reason": "Static Beads issue dashboard for beads_viewer itself; the profile links beads_viewer."
+    },
+    "readme_smoke_wt-pages": {
+      "reason": "Smoke-test duplicate of beads_viewer-pages."
+    },
+    "cass-memory-system-agent-mailbox-viewer": {
+      "reason": "Static MCP Agent Mail snapshot for CASS Memory System, generated data rather than a project."
+    },
+    "markdown-browser-agent-mailbox-viewer": {
+      "reason": "Static MCP Agent Mail snapshot for markdown_web_browser, generated data rather than a project."
     }
   }
 }

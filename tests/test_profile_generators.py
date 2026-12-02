@@ -1141,7 +1141,6 @@ class ProfileCoverageTests(unittest.TestCase):
     def test_only_unlisted_unexcluded_original_repos_need_a_decision(self) -> None:
         readme = "[**Listed**](https://github.com/Dicklesworthstone/Listed_Repo#readme)"
         exclusions = {
-            "description_exact": ["Issue tracker dashboard"],
             "repos": {
                 "skipped": {"reason": "Not a project."},
                 "early": {"reason": "Not ready.", "revisit": "2026-11-12"},
@@ -1153,7 +1152,6 @@ class ProfileCoverageTests(unittest.TestCase):
             self.repo("forked", isFork=True),
             self.repo("archived", isArchived=True),
             self.repo("empty", isEmpty=True),
-            self.repo("dashboard", description="Issue tracker dashboard"),
             self.repo("skipped"),
             self.repo("early"),
             self.repo("matured"),
@@ -1185,7 +1183,8 @@ class ProfileCoverageTests(unittest.TestCase):
         for broken in (
             {"repos": {"x": {}}},
             {"repos": {"x": {"reason": "Fine.", "revisit": "next month"}}},
-            {"description_exact": "Issue tracker dashboard"},
+            # Descriptions get rewritten; a match on one silently stops excluding.
+            {"description_exact": ["Issue tracker dashboard"], "repos": {}},
         ):
             with self.assertRaises(ValueError):
                 profile_coverage.uncovered([], "", broken, self.TODAY)
