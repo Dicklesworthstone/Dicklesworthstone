@@ -15,8 +15,12 @@ act within these rules, then stop.
      where similar projects live. Copy that section's row format exactly,
      including a star badge with `&repo=Dicklesworthstone%2FNAME`. Write one
      honest line drawn from the project's own README, with no superlatives and
-     no capability it does not have yet. A site repository named after its
-     domain goes where the other sites are; add a Live Demos card only if
+     no capability it does not have yet. The page is a marketing page: no
+     maturity labels or caveats ("alpha", "early", "not qualified for general
+     use", "so far", "nothing ... yet"); see `AGENTS.md`. A project that needs
+     one to be described truthfully is not ready: exclude it instead. A site
+     repository named after its domain goes where the other sites are; add a
+     Live Demos card only if
      `curl -sL -o /dev/null -w '%{content_type}'` on its `og:image` returns
      `image/*`.
    - Otherwise, add it to `scripts/profile_exclusions.json` with a one-line
@@ -34,8 +38,10 @@ act within these rules, then stop.
    the card at its current `og:image` once that serves `image/*`. For "Building
    Now shows withheld repo NAME", add NAME to `RECENT_DESCRIPTION_OVERRIDES` in
    `scripts/update_readme.py` with one line that states only what its code
-   does today, per its README's own status section; if it is ready to list
-   instead, list it as in rule 3 and drop its exclusion.
+   does today, per its README's own status section. Phrase it as what the
+   project is or does, with no maturity caveat and no list of what is
+   missing. If it is ready to list instead, list it as in rule 3 and drop its
+   exclusion.
 5. Verify with the `AGENTS.md` checklist and
    `python3 -m unittest tests.test_profile_generators`. Nothing may be
    committed while either fails.

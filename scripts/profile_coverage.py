@@ -29,11 +29,17 @@ OWNER = "Dicklesworthstone"
 LINKED_REPO = re.compile(
     rf"github\.com/{OWNER}/([A-Za-z0-9_.-]+)", flags=re.IGNORECASE
 )
+GENERATED_SECTION = re.compile(
+    r"<!-- BEGIN (AUTO-[A-Z-]+) -->.*?<!-- END \1 -->", flags=re.DOTALL
+)
 
 
 def linked_repos(readme: str) -> set[str]:
+    # Building Now links every busy repo, listed or not, and stage 1 rewrites
+    # it just before this check runs. Counting those links hid franken_mining's
+    # Nov 29, 2026 revisit, and would let a new busy repo skip its decision.
     names = set()
-    for match in LINKED_REPO.finditer(readme):
+    for match in LINKED_REPO.finditer(GENERATED_SECTION.sub("", readme)):
         name = match.group(1)
         if name.lower().endswith(".git"):
             name = name[:-4]

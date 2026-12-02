@@ -1087,6 +1087,24 @@ class ProfileCoverageTests(unittest.TestCase):
         self.assertEqual([item["name"] for item in found], ["brand_new", "matured"])
         self.assertEqual(found[1]["previousExclusion"]["reason"], "Not ready.")
 
+    def test_a_link_in_a_generated_section_does_not_list_a_repo(self) -> None:
+        readme = (
+            "[**Listed**](https://github.com/Dicklesworthstone/listed)\n"
+            "<!-- BEGIN AUTO-BUILDING-NOW -->\n"
+            "[**Listed**](https://github.com/Dicklesworthstone/listed)\n"
+            "[**Busy**](https://github.com/Dicklesworthstone/busy_new_repo)\n"
+            "[**Due**](https://github.com/Dicklesworthstone/withheld_due)\n"
+            "<!-- END AUTO-BUILDING-NOW -->\n"
+        )
+        exclusions = {
+            "repos": {"withheld_due": {"reason": "Not ready.", "revisit": "2026-10-12"}}
+        }
+        repos = [self.repo("listed"), self.repo("busy_new_repo"), self.repo("withheld_due")]
+        found = profile_coverage.uncovered(repos, readme, exclusions, self.TODAY)
+        self.assertEqual(
+            [item["name"] for item in found], ["busy_new_repo", "withheld_due"]
+        )
+
     def test_exclusions_need_a_reason_and_a_valid_revisit_date(self) -> None:
         for broken in (
             {"repos": {"x": {}}},

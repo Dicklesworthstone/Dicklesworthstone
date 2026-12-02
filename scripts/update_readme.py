@@ -32,7 +32,9 @@ USER_AGENT = "Mozilla/5.0 (compatible; Dicklesworthstone-profile-updater)"
 LIVE_DEMOS_HEADING = "### Live Demos"
 # GitHub caps images at the width of their table cell, so a narrow column
 # shrinks its badges; non-breaking spaces give the header a minimum width.
-LANG_HEADER = "&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Lang&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;"
+# Seven a side clears the widest language badge, TypeScript at 87px; six left
+# an 85px column (measured Dec 1, 2026).
+LANG_HEADER = "&nbsp;" * 7 + "Lang" + "&nbsp;" * 7
 LIVE_DEMO_CARD = re.compile(
     r'<a href="(?P<page>https://[^"\s]+)"><img src="(?P<image>https?://[^"\s]+)"'
 )
@@ -87,10 +89,12 @@ DISPLAY_NAMES = {
     "franken_code_browser": "FrankenCodeBrowser",
     "franken_drone_geometry_reconstruction": "Franken Drone Geometry Reconstruction",
     "franken_engine": "FrankenEngine",
+    "franken_firmware": "FrankenFirmware",
     "franken_lean": "FrankenLean",
     "franken_manim": "FrankenManim",
     "franken_manim_hoeffding_explainer": "Hoeffding's D Video",
     "franken_markdown": "FrankenMarkdown",
+    "franken_mining": "FrankenMining",
     "franken_native_capsule": "Franken Native Capsule",
     "franken_networkx": "FrankenNetworkX",
     "franken_nlp": "FrankenNLP",
@@ -99,6 +103,7 @@ DISPLAY_NAMES = {
     "franken_ocr": "FrankenOCR",
     "franken_overlap": "FrankenOverlap",
     "franken_remote": "FrankenRemote",
+    "franken_robotics": "FrankenRobotics",
     "franken_snowflake": "FrankenSnowflake",
     "franken_surveillance_system": "Franken Surveillance System",
     "franken_textiles": "FrankenTextiles",
@@ -110,6 +115,7 @@ DISPLAY_NAMES = {
     "frankengraphdb": "FrankenGraphDB",
     "frankenjax": "FrankenJAX",
     "frankenlibc": "FrankenLibC",
+    "frankenlife": "FrankenLife",
     "frankenmermaid": "FrankenMermaid",
     "frankenpandas": "FrankenPandas",
     "frankenredis": "FrankenRedis",
@@ -189,16 +195,14 @@ RECENT_DESCRIPTION_OVERRIDES = {
         "app that zoom from a repository map down to exact source lines."
     ),
     "franken_firmware": (
-        "Pre-alpha research workspace toward Rust replacement firmware for Sonos "
-        "speakers. So far it boots tiny static `/init` binaries on generic "
-        "big-endian MIPS and PowerPC QEMU machines and sends decoded Ogg Vorbis "
-        "and MP3 audio over authenticated UDP between processes on one host. "
-        "None of it is qualified on Sonos hardware."
+        "Rust speaker stack for the big-endian MIPS and PowerPC CPUs in Sonos "
+        "players: Ogg Vorbis and MP3 decoding, group playback at a shared "
+        "presentation time over authenticated UDP, and signed updates."
     ),
     "franken_lean": (
-        "Rust implementation of the Lean 4 toolchain with `.olean`, C ABI, LSP, and "
-        "CLI compatibility; deterministic parallelism; declaration-level "
-        "incrementality; and a dual-engine kernel capped at 12 KLOC."
+        "Rust implementation of the Lean 4 toolchain: parser, elaborator, a "
+        "kernel capped at 12 KLOC with an independent checker, VM, `.olean` "
+        "read and write, an LSP server, and `lean` and `lake` front ends."
     ),
     "franken_manim": (
         "Deterministic Rust implementation of 3b1b's Manim with native TeX "
@@ -207,10 +211,9 @@ RECENT_DESCRIPTION_OVERRIDES = {
         "tool."
     ),
     "franken_mining": (
-        "Early Rust workspace for mining-company disclosures: `fmine assure "
-        "public` reads one issuer's 18 public workbooks into claims that cite "
-        "their source cells and reproduces a pinned result. Its first milestone "
-        "gate has not passed."
+        "Rust CLI for mining companies: reconciles planned and actual metal, "
+        "solves certified ultimate pits, scores forecasts, and ties public "
+        "disclosures to their source cells."
     ),
     "franken_nlp": (
         "Pure-Rust CPU NLP engine being built around one model, Nanbeige4.2-3B: "
@@ -218,18 +221,14 @@ RECENT_DESCRIPTION_OVERRIDES = {
         "structured extraction."
     ),
     "franken_remote": (
-        "Remote desktop over a Tailscale network in Rust: HEVC video, keyboard "
-        "and pointer control, and text clipboard, with v0.1.0 installers for "
-        "Linux, macOS, and Windows. Early: it has run live only between its "
-        "maintainers' own machines, serves one viewer at a time, and is not "
-        "qualified for general use."
+        "Remote desktop over your Tailscale network in Rust: HEVC video, "
+        "keyboard and pointer control, text clipboard, and file transfer, with "
+        "installers for Linux, macOS, and Windows."
     ),
     "franken_robotics": (
-        "Early Rust workspace toward a robot proving ground and design studio "
-        "for AI agents on FrankenSim. Its code so far is first-milestone "
-        "groundwork: a verb registry, an independent certificate auditor, an "
-        "airlock crate for FrankenSim, workspace checks, and SO(3) and SE(3) "
-        "types in progress. Nothing simulates a robot yet."
+        "Rust robotics workspace for AI agents on FrankenSim: a typed command "
+        "registry, an exact-arithmetic certificate auditor, and SO(3) and SE(3) "
+        "rigid-motion types."
     ),
     "franken_surveillance_system": (
         "Local-first Rust sensor system for owner-authorized cameras and capture "
@@ -251,12 +250,22 @@ RECENT_DESCRIPTION_OVERRIDES = {
     ),
     "frankengraphdb": (
         "Rust property-graph database with MVCC, time travel, branch-pinned "
-        "reads, WCO/factorized execution, incremental maintenance, and "
-        "fountain-coded replication."
+        "reads, GQL and openCypher queries, incrementally maintained standing "
+        "queries, and a RaptorQ-coded commit log."
+    ),
+    "frankenlife": (
+        "Artificial-life lab in Rust: organisms with heritable neural networks "
+        "and chemistry feed, signal, split, and die in a shared field, shown "
+        "live in a native Metal studio with cloning and video export."
     ),
     "frankenmermaid": (
         "Rust diagram engine with 15 layout algorithms and deterministic SVG, "
         "Canvas, terminal, and WASM rendering."
+    ),
+    "frankensearch": (
+        "Two-tier hybrid local search for Rust and the fsfs CLI: fast Potion "
+        "embeddings refined by MiniLM, with native BM25 and vector results "
+        "fused by Reciprocal Rank Fusion."
     ),
     "frankensim": (
         "Rust geometry, simulation, optimization, and rendering workspace with "
@@ -278,6 +287,11 @@ RECENT_DESCRIPTION_OVERRIDES = {
     "frankentorch": (
         "Clean-room Rust implementation of PyTorch with deterministic autograd, "
         "compatibility modes, differential tests, and RaptorQ-backed durability."
+    ),
+    "ntm": (
+        "Named Tmux Manager: a Go control plane that spawns and coordinates "
+        "Claude, Codex, Antigravity, omp, and Grok agents across tmux panes, "
+        "with work triage, approvals, Agent Mail, and REST APIs."
     ),
     "pi_agent_rust": (
         "Rust coding-agent CLI with 36 built-in tools, session branching, and "

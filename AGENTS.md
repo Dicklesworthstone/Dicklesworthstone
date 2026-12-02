@@ -17,6 +17,17 @@ and regenerate it.
 - Use live GitHub data for repository metadata and public statistics. Keep
   claims about project readiness and capabilities honest to each project's
   current README and implementation.
+- The page is a marketing page. Profile prose, table rows and
+  `RECENT_DESCRIPTION_OVERRIDES` entries state what a project is or does
+  today, with no maturity labels or hedges ("alpha", "pre-alpha", "early",
+  "pre-1.0", "in progress", "being built", "not qualified", "so far") and no
+  list of what is missing. Honesty comes from naming only capabilities that
+  work in code today, never from a caveat. A project that cannot be
+  described truthfully without one stays off the curated tables (record it
+  in `scripts/profile_exclusions.json`); its Building Now line names only
+  what its code already does. Nightly runs added "Alpha …", "Early: …" and
+  "Nothing simulates a robot yet" lines in November 2026; Dec 1 replaced
+  them.
 - Build "What I'm Building Now" from actual Git activity over the trailing 14
   days, using both default-branch commit count and the aggregate
   additions/deletions between the default branch's first-parent state at the
@@ -72,7 +83,9 @@ and regenerate it.
   styles images `max-width: 100%`, so a narrow table column shrinks its
   badges until the star counts are unreadable; the padded header gives the
   column a minimum width. A new badge column needs the same padding, and the
-  tests fail on a Markdown table without it. In an HTML table, set a badge
+  tests fail on a Markdown table without it. Size it to the widest badge the
+  column can hold: Building Now's generated Lang header needs seven a side
+  for an 87px TypeScript badge. In an HTML table, set a badge
   column's `width` to at least its widest badge: the Nvidia quotes use 170
   for badges up to 163px wide.
 - Treat `.ee/`, `.wrangler/`, build output, caches, and unrelated worktree

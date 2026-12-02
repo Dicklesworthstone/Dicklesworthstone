@@ -197,7 +197,14 @@ CURATION_STATUS=0
 timeout "$CURATION_TIMEOUT" claude -p "$PROMPT" --model opus \
   --dangerously-skip-permissions --no-session-persistence \
   >>"$CURATION_LOG" 2>&1 || CURATION_STATUS=$?
-log "curation: Claude Code exited $CURATION_STATUS"
+if [ "$CURATION_STATUS" -eq 0 ]; then
+  log "curation: Claude Code exited 0"
+else
+  # The reason ("You've hit your weekly limit · resets …", which stopped four
+  # November 2026 runs) is only in the transcript; surface its last line.
+  CURATION_REASON=$(grep -v '^[[:space:]]*$' "$CURATION_LOG" | tail -n 1 | cut -c1-200)
+  log "curation: Claude Code exited $CURATION_STATUS: ${CURATION_REASON:-no output}"
+fi
 
 LEFTOVER=$(git status --porcelain --untracked-files=no | grep -vE ' (README\.md|[a-z_-]+\.svg)$' || true)
 if [ -n "$LEFTOVER" ]; then

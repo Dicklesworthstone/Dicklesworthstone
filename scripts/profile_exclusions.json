@@ -28,21 +28,17 @@
     "franken_native_capsule": {
       "reason": "Re-checked Nov 14, 2026: an internal dependency of FrankenEngine (franken_node -> franken_engine -> capsule), which the profile already lists; its README calls its one fixed-probe native path bring-up evidence that FrankenEngine does not enable, and it has had no commits since Aug 20, 2026."
     },
-    "franken_mining": {
-      "reason": "Re-checked Nov 4, 2026: its public lane now runs end to end on one issuer's 18 public workbooks, but its README still says status is design plan and scaffold in progress, nothing is implemented in the plan's sense, and every capability is DESIGN or TARGET until its gate passes; the first milestone gate (M0, planned Nov 2026 to Jan 2027) is still open.",
-      "revisit": "2026-11-29"
-    },
     "franken_firmware": {
-      "reason": "Checked Nov 6, 2026: its README says status is research workspace, pre-alpha, with 6 of 56 beads closed; the repo never touches hardware, and its proven results are tiny static /init binaries that build and boot on generic QEMU machines, which its README says say nothing about Sonos silicon.",
-      "revisit": "2026-12-06"
+      "reason": "Re-checked Dec 1, 2026: its README still says research workspace, pre-alpha, and that the repo never touches hardware; it decodes Ogg Vorbis and MP3 and plays a localhost speaker group over authenticated UDP, but nothing runs on a Sonos player.",
+      "revisit": "2026-12-31"
     },
     "frankenlife": {
-      "reason": "Checked Nov 8, 2026: created that day with one commit; its README says status is design plan, no code yet, the repo holds only the plan, README, agent contract and toolchain settings, and nothing has been built, run or benchmarked.",
-      "revisit": "2026-12-08"
+      "reason": "Re-checked Dec 1, 2026: about 300K lines of Rust in 14 crates and a live Metal studio, but its README calls the code foundations: a small 4,096-organism world runs at 30 fps, while the headline real-time laboratory of hundreds of thousands of organisms runs at about 24 ticks a second, and the usable-laboratory milestone is ahead.",
+      "revisit": "2026-12-16"
     },
     "franken_robotics": {
-      "reason": "Re-checked Nov 26, 2026: its README says it is building the first milestone (M0), with a Cargo workspace of foundation crates since Nov 24, but no robot design type, physics step, GPU kernel or training run; no robot has been simulated, all six recorded gates are open, and every throughput figure is a target.",
-      "revisit": "2026-12-26"
+      "reason": "Re-checked Dec 1, 2026: its README (last changed Nov 25) still says no robot has been simulated and there is no robot design type, physics step or training run. Code since Nov 27 steps FrankenSim's Unitree G1 model behind an opt-in feature, so look again once the README catches up.",
+      "revisit": "2026-12-16"
     },
     "franken_aggregates": {
       "reason": "Checked Nov 30, 2026: created Nov 29; its README says plan complete, implementation not started, with a 140-bead graph and no code yet.",
