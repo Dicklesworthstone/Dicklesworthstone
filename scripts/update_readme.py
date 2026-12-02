@@ -153,6 +153,19 @@ DISPLAY_NAMES = {
     "xf": "XF",
 }
 
+# The profile is a marketing page: no maturity labels or hedges in its prose
+# (AGENTS.md). The tests apply this to curated rows and overrides; Building Now
+# flags a raw GitHub description that matches it. "alpha blending" is graphics.
+MATURITY_HEDGE = re.compile(
+    r"\b(?:pre-)?alpha\b(?! blending)|\bearly\b|pre-1\.0|in progress"
+    r"|being built|not (?:yet )?qualified|\bso far\b|\byet\b|\bWIP\b"
+    r"|experimental|planning only|design-plan stage",
+    re.IGNORECASE,
+)
+# Longer raw descriptions crowd the table (ntm's and frankensearch's ran
+# 330-390 characters until Dec 1, 2026); overrides stay within this.
+MAX_RAW_DESCRIPTION = 200
+
 # Public-facing descriptions for repositories that regularly appear in the
 # activity table. GitHub repository descriptions optimize for search and often
 # read poorly when copied into a profile. Keep this small map manually edited;
@@ -989,6 +1002,19 @@ def build_recent_repos_table(curated_names: dict[str, str] | None = None) -> str
                 "description; add an honest RECENT_DESCRIPTION_OVERRIDES entry",
                 file=sys.stderr,
             )
+        elif name not in RECENT_DESCRIPTION_OVERRIDES and repo.get("description"):
+            problems = []
+            if len(source_description) > MAX_RAW_DESCRIPTION:
+                problems.append(f"{len(source_description)} characters")
+            hedge = MATURITY_HEDGE.search(source_description)
+            if hedge:
+                problems.append(f'maturity caveat "{hedge.group(0)}"')
+            if problems:
+                print(
+                    f"warning: Building Now shows a raw description for {name} "
+                    f"({'; '.join(problems)}); add a RECENT_DESCRIPTION_OVERRIDES entry",
+                    file=sys.stderr,
+                )
         desc = markdown_escape(
             RECENT_DESCRIPTION_OVERRIDES.get(name, source_description)
         )
@@ -1471,15 +1497,6 @@ def main() -> None:
         r"- [\d,.kKmM+]+ GitHub stars, [\d,.kKmM+]+ GitHub followers, "
         r"\d+ open-source projects, [\d,.kKmM+]+ X followers",
         stats_sentence,
-    )
-
-    text = replace_pattern_exact(
-        text,
-        r"Next\.js 16, React Three Fiber, and GSAP\. "
-        r"(?:\d+ project showcase|(?:A )?showcase of \d+ projects|"
-        r"Portfolio for \d+ open-source projects)\.",
-        f"Next.js 16, React Three Fiber, and GSAP. "
-        f"Portfolio for {open_source_projects} open-source projects.",
     )
 
     text = replace_pattern_exact(

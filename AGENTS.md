@@ -47,7 +47,9 @@ and regenerate it.
   page, so give every repo in
   `scripts/profile_exclusions.json` that appears there an honest
   `RECENT_DESCRIPTION_OVERRIDES` entry; the refresh warns "Building Now shows
-  withheld repo" until it has one.
+  withheld repo" until it has one. It also warns "Building Now shows a raw
+  description" for any other repo there whose GitHub description runs past
+  200 characters or matches `MATURITY_HEDGE`.
 - List only projects and sites backed by a public GitHub repository. A live
   domain on Vercel or Cloudflare may still be unannounced; without a public
   repo, leave it off every section. Re-check sites already on the page too:
@@ -83,6 +85,13 @@ and regenerate it.
 - When Jeffrey supplies a new X follower count, update both the generated badge
   for the current run and the `X_FOLLOWERS_LABEL` fallback in
   `update-stats.sh`.
+- Never stamp a number from one source onto a claim about another. The
+  jeffreyemanuel.com row said "Portfolio for N open-source projects" with N
+  from the GitHub repo count (226) while the site's portfolio listed 102;
+  it carries no count since Dec 1, 2026. `flywheel_diagram.webp` bakes in
+  star counts, which went stale for months as exact figures; since Dec 1,
+  2026 they are floors with a plus ("2,200+", "1,700+"), which stay true as
+  stars grow. Raise a floor only when the repo has passed the next one.
 - Keep the `&nbsp;` padding around the Stars and Lang column headers. GitHub
   styles images `max-width: 100%`, so a narrow table column shrinks its
   badges until the star counts are unreadable; the padded header gives the
@@ -109,8 +118,8 @@ commits. GitHub Actions is only a manual fallback. Stage 1 runs
 starts headless Claude Code with `scripts/nightly_curation_prompt.md`, but
 only when there is work: a repository from `scripts/profile_coverage.py`, a
 failed stage 1, or a problem stage 1 logged (a stale Building Now section, a
-failed star chart, a broken Live Demos preview, or a withheld repo in Building
-Now without an override). The log is
+failed star chart, a broken Live Demos preview, or a Building Now row without
+a needed override). The log is
 `~/.local/share/profile-stats/update.log`; Claude's transcripts are
 `curation-YYYY-MM-DD.log` beside it.
 

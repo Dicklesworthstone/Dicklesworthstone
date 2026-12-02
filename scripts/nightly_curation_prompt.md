@@ -41,7 +41,9 @@ act within these rules, then stop.
    does today, per its README's own status section. Phrase it as what the
    project is or does, with no maturity caveat and no list of what is
    missing. If it is ready to list instead, list it as in rule 3 and drop its
-   exclusion.
+   exclusion. "Building Now shows a raw description for NAME" means its
+   GitHub description is too long or carries a caveat: add an override of at
+   most 200 characters, written the same way.
 5. Verify with the `AGENTS.md` checklist and
    `python3 -m unittest tests.test_profile_generators`. Nothing may be
    committed while either fails.

@@ -392,12 +392,9 @@ class ReadmeActivityTests(unittest.TestCase):
         # The page is a marketing page (AGENTS.md). Unattended nightly runs
         # wrote "Alpha ...", "Early: ..." and "Nothing simulates a robot yet"
         # rows in November 2026; this keeps the next one from committing them.
-        hedge = re.compile(
-            r"\b(?:pre-)?alpha\b(?! blending)|\bearly\b|pre-1\.0|in progress"
-            r"|being built|not (?:yet )?qualified|\bso far\b|\byet\b|\bWIP\b"
-            r"|experimental",
-            re.IGNORECASE,
-        )
+        hedge = update_readme.MATURITY_HEDGE
+        self.assertIsNone(hedge.search("RGBA alpha blending"))
+        self.assertIsNotNone(hedge.search("Alpha Rust CLI"))
         for repo, text in update_readme.RECENT_DESCRIPTION_OVERRIDES.items():
             self.assertIsNone(hedge.search(text), repo)
         curated = re.sub(
@@ -434,6 +431,43 @@ class ReadmeActivityTests(unittest.TestCase):
             update_readme.build_recent_repos_table()
         self.assertTrue(stderr.getvalue())
         self.assertRegex(stderr.getvalue(), pattern.group(1))
+
+    def test_building_now_flags_long_or_hedged_raw_descriptions(self) -> None:
+        # ntm's 330-character description sat in the table until Dec 1, 2026;
+        # the nightly job must see the warning to write an override.
+        wrapper = (update_readme.ROOT / "ops" / "profile-stats-update.sh").read_text()
+        pattern = re.search(r"PROBLEMS=\$\(grep -nE '([^']+)'", wrapper).group(1)
+        cases = {
+            "x" * 201: "201 characters",
+            "Remote desktop. Early implementation, Linux only.": 'maturity caveat "Early"',
+            "x" * 200: None,
+        }
+        for description, expected in cases.items():
+            stderr = io.StringIO()
+            payload = {**repo_payload("unlisted_busy_repo"), "description": description}
+            with (
+                patch.dict(
+                    os.environ, {"RECENT_ACTIVITY_JSON_CONTENT": json.dumps([payload])}
+                ),
+                patch.object(update_readme, "withheld_repos", return_value=set()),
+                contextlib.redirect_stderr(stderr),
+            ):
+                update_readme.build_recent_repos_table()
+            if expected is None:
+                self.assertEqual(stderr.getvalue(), "", description[:40])
+            else:
+                self.assertIn(expected, stderr.getvalue())
+                self.assertRegex(stderr.getvalue(), pattern)
+        # A repo with an override never warns, however long its GitHub text.
+        stderr = io.StringIO()
+        payload = {**repo_payload("ntm"), "description": "y" * 400}
+        with (
+            patch.dict(os.environ, {"RECENT_ACTIVITY_JSON_CONTENT": json.dumps([payload])}),
+            patch.object(update_readme, "withheld_repos", return_value=set()),
+            contextlib.redirect_stderr(stderr),
+        ):
+            update_readme.build_recent_repos_table()
+        self.assertEqual(stderr.getvalue(), "")
 
     def test_recent_activity_exclusions_match_the_readme_generator(self) -> None:
         # A repo excluded on one side only makes update_readme drop the whole
