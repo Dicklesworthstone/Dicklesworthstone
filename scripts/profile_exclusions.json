@@ -105,9 +105,6 @@
     "beads_viewer-pages": {
       "reason": "Static Beads issue dashboard for beads_viewer itself; the profile links beads_viewer."
     },
-    "readme_smoke_wt-pages": {
-      "reason": "Smoke-test duplicate of beads_viewer-pages."
-    },
     "cass-memory-system-agent-mailbox-viewer": {
       "reason": "Static MCP Agent Mail snapshot for CASS Memory System, generated data rather than a project."
     },
