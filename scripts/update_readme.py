@@ -211,14 +211,34 @@ RECENT_DESCRIPTION_OVERRIDES = {
         "exact integer money, bitemporal trial balances, replayable report "
         "certificates, CLI, and MCP server."
     ),
+    "franken_chemistry": (
+        "Pure-Rust chemistry toolkit: exact formula parsing and reaction "
+        "balancing, canonical SMILES, polyurethane recipe stoichiometry, and "
+        "polymer gel-point, foam, and migration models."
+    ),
     "franken_code_browser": (
         "Spatial source browser for Apple Silicon: a Rust engine and native Metal "
         "app that zoom from a repository map down to exact source lines."
+    ),
+    "franken_concrete": (
+        "Rust CLI for cement and concrete: strength-acceptance and core checks, "
+        "least-cost raw-meal and mix-proportion optimizers with checkable "
+        "proofs, kiln CO2 math, and ready-mix truck dispatch."
+    ),
+    "franken_engine": (
+        "Native Rust runtime for untrusted JavaScript and TypeScript extensions, "
+        "with no V8, JavaScriptCore, or QuickJS: deterministic replay and "
+        "signed evidence for every containment action."
     ),
     "franken_firmware": (
         "Rust speaker stack for the big-endian MIPS and PowerPC CPUs in Sonos "
         "players: Ogg Vorbis and MP3 decoding, group playback at a shared "
         "presentation time over authenticated UDP, and signed updates."
+    ),
+    "franken_forestry": (
+        "Rust timberland kernels: agent policies thin, harvest, and replant "
+        "stands year by year, with log-bucking optimization, haul routing, "
+        "timber market clearing, and rotation valuation."
     ),
     "franken_lean": (
         "Rust implementation of the Lean 4 toolchain: parser, elaborator, a "
@@ -241,15 +261,29 @@ RECENT_DESCRIPTION_OVERRIDES = {
         "and INT8 routes for chat, token streaming, classification, sentiment, "
         "judgment, and schema-guided extraction."
     ),
+    "franken_oil_refining": (
+        "Rust refinery simulator that runs crude distillation, gas "
+        "fractionation, hydrotreating, hydrogen, amine, sour-water, and Claus "
+        "sulfur units in atom- and energy-balanced flowsheets."
+    ),
+    "franken_pipelines": (
+        "Rust building blocks for oil and gas pipeline companies: exact money "
+        "arithmetic, physical units with conversions, and binary data formats."
+    ),
+    "franken_railroads": (
+        "Deterministic Rust freight-railroad simulator that books cars onto "
+        "scheduled trains, dispatches crews within duty limits, runs freight "
+        "with finite locomotives, and distributes empty cars."
+    ),
     "franken_remote": (
         "Remote desktop over your Tailscale network in Rust: HEVC video, "
         "keyboard and pointer control, text clipboard, and file transfer, with "
         "installers for Linux, macOS, and Windows."
     ),
     "franken_robotics": (
-        "Rust robotics workspace for AI agents on FrankenSim: a typed command "
-        "registry, an exact-arithmetic certificate auditor, and SO(3) and SE(3) "
-        "rigid-motion types."
+        "Browser robot kitchen on FrankenSim physics: URDF humanoids and an "
+        "arm-equipped quadruped stand, walk, recover from pushes, and carry "
+        "pans under whole-body control."
     ),
     "franken_surveillance_system": (
         "Local-first Rust sensor system for owner-authorized cameras and capture "

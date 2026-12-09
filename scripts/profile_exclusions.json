@@ -14,63 +14,35 @@
       "reason": "Scoop bucket for packaged tools, not a project."
     },
     "franken_nlp": {
-      "reason": "Re-checked Nov 30, 2026: its source now has many candidate INT4 and INT8 task routes, but its README says compilation, model-present execution and quality qualification all remain pending, and WIRING.md records its build-proof authority as BLOCKED with no DSR receipt.",
-      "revisit": "2026-12-30"
+      "reason": "Re-checked Dec 9, 2026: its README labels the top-level commands a 1.0 target contract and records build verification as BLOCKED; the candidate task routes need a feature-flagged build and a locally converted model, no release ships a model for fnlp pull, and no committed run against the real model exists.",
+      "revisit": "2026-12-23"
     },
     "franken_threed": {
-      "reason": "Re-checked Nov 30, 2026: its README still says zero speedup has been measured, no benchmark or hardware run has been done, and pixel parity holds for 10 scenes on software Vulkan only, so the headline claims are targets, not results.",
-      "revisit": "2026-12-30"
+      "reason": "Re-checked Dec 9, 2026: its README still puts phase 0/1 in progress and reports no measured speedup; the WebGPU renderer route matches Three.js pixels on 10 scenes on software Vulkan only and refuses unsupported features, so the headline claims are targets, not results.",
+      "revisit": "2026-12-23"
     },
     "franken_native_capsule": {
       "reason": "Re-checked Nov 14, 2026: an internal dependency of FrankenEngine (franken_node -> franken_engine -> capsule), which the profile already lists; its README calls its one fixed-probe native path bring-up evidence that FrankenEngine does not enable, and it has had no commits since Aug 20, 2026."
     },
     "franken_firmware": {
-      "reason": "Re-checked Dec 1, 2026: its README still says research workspace, pre-alpha, and that the repo never touches hardware; it decodes Ogg Vorbis and MP3 and plays a localhost speaker group over authenticated UDP, but nothing runs on a Sonos player.",
-      "revisit": "2026-12-31"
-    },
-    "frankenlife": {
-      "reason": "Re-checked Dec 1, 2026: about 300K lines of Rust in 14 crates and a live Metal studio, but its README calls the code foundations: a 4,096-organism world runs live at 30 fps, while 100,000 organisms step at about 24 ticks a second, short of the real-time hundreds of thousands its headline promises, and its usable-laboratory milestone (M2) is still ahead.",
-      "revisit": "2026-12-16"
-    },
-    "franken_robotics": {
-      "reason": "Re-checked Dec 1, 2026: its README (last changed Nov 25) still says no robot has been simulated and there is no robot design type, physics step or training run. Code since Nov 27 steps FrankenSim's Unitree G1 model behind an opt-in feature, so look again once the README catches up.",
-      "revisit": "2026-12-16"
+      "reason": "Re-checked Dec 9, 2026: its README still says research workspace, pre-alpha, and that the repo never touches hardware; it plays audio to localhost software speakers and boots a probe on generic QEMU MIPS and PowerPC machines, but nothing runs on a Sonos player, and Spotify, AirPlay and Tailscale have no implementation.",
+      "revisit": "2026-12-23"
     },
     "franken_aggregates": {
-      "reason": "Checked Nov 30, 2026: created Nov 29; its README says plan complete, implementation not started, with a 140-bead graph and no code yet.",
-      "revisit": "2026-12-30"
-    },
-    "franken_chemistry": {
-      "reason": "Checked Nov 30, 2026: created Nov 28; its README says partial SR0 implementation, with exact formula parsing, reaction-conservation checks and polyurethane dose arithmetic run as examples, while the fchem CLI, claim admission, the simulation and both flagships are target state and nothing is installable.",
-      "revisit": "2026-12-30"
-    },
-    "franken_concrete": {
-      "reason": "Checked Nov 30, 2026: created Nov 29; its README says the plan plus an executable M0 calculator slice (fconc computes required average strength and evaluates specimen tests as read-only toy calculations), with runtime, ledger and operational simulation still open and M0 not complete.",
-      "revisit": "2026-12-30"
+      "reason": "Re-checked Dec 9, 2026: its README calls it M0 candidate code with the simulator and gym unfinished; the code is a verified ledger, unit conversion, synthetic reservations and spreadsheet ingest, with no quarry, crushing, haulage or market simulation.",
+      "revisit": "2026-12-23"
     },
     "franken_deathcare": {
-      "reason": "Checked Nov 30, 2026: created Nov 29; its README says plan of record final, no code yet, with implementation to start at milestone M0.",
-      "revisit": "2026-12-30"
-    },
-    "franken_forestry": {
-      "reason": "Checked Nov 30, 2026: created Nov 29; its README says planning stage, no code exists yet: a reviewed plan of about 16,000 lines and 645 beads, none of it Implemented in the plan's terms.",
-      "revisit": "2026-12-30"
-    },
-    "franken_oil_refining": {
-      "reason": "Checked Nov 30, 2026: created Nov 29; its README says phase WK0, with the plan, 633 beads and six workspace crates that compile but implement nothing yet.",
-      "revisit": "2026-12-30"
+      "reason": "Re-checked Dec 9, 2026: its README opens with 'FrankenDeathcare is a plan' and an M0 status; the code is ledger and public-data reads plus standalone scheduling and queueing kernels, the gym crate is an empty shell, and nothing simulates funeral homes, cemeteries or preneed trusts.",
+      "revisit": "2026-12-23"
     },
     "franken_pipelines": {
-      "reason": "Checked Nov 30, 2026: created Nov 29; its README says implementation has started with identity, arithmetic, units and money libraries, but the simulator, agent gym and product CLI are incomplete.",
-      "revisit": "2026-12-30"
-    },
-    "franken_railroads": {
-      "reason": "Checked Nov 30, 2026: created Nov 29; its README says early implementation, with archive-capture commands and core identity and quantity types, while the simulation, gym and agent-management capabilities remain DESIGN or TARGET.",
-      "revisit": "2026-12-30"
+      "reason": "Re-checked Dec 9, 2026: its README calls it an early implementation with the simulator, agent gym and product CLI incomplete; money, units and format libraries are tested, but the FERC filing and tariff code added since Dec 3 has not been compiled or tested, and there is no hydraulics model. Its Building Now line names only the tested libraries.",
+      "revisit": "2026-12-23"
     },
     "franken_waste_management": {
-      "reason": "Checked Dec 1, 2026: created that day with 18 commits; its README says implementation started (M0), with the plan, a 177-bead graph, the day-1 public-data capture and three workspace crates (xtask checks, fwaste-wire, fwaste-core), while the simulator, landfill twin and agent gym are still planned for later milestones.",
-      "revisit": "2026-12-31"
+      "reason": "Re-checked Dec 9, 2026: its README describes the simulator, landfill twin and gym under 'What it will be'; the code is a hash-chained ledger, a bundle verifier and a CLI with unit conversion and one special-waste quote, and it has had no commits since Dec 4.",
+      "revisit": "2026-12-30"
     },
     "beads_for_cass": {
       "reason": "Static Beads issue dashboard for CASS, like the other generated dashboards."
