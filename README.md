@@ -21,7 +21,7 @@
 
 ![Stars: 34,850+](https://img.shields.io/static/v1?label=Stars&message=34%2C850%2B&color=2b2b2b&style=flat-square&logo=github&logoColor=white)
 ![Projects: 223](https://img.shields.io/static/v1?label=Projects&message=223&color=2b2b2b&style=flat-square&logo=github&logoColor=white)
-![Contributions: 458,973](https://img.shields.io/static/v1?label=Contributions+%281yr%29&message=458%2C973&color=2b2b2b&style=flat-square&logo=github&logoColor=white)
+![Contributions: 459,109](https://img.shields.io/static/v1?label=Contributions+%281yr%29&message=459%2C109&color=2b2b2b&style=flat-square&logo=github&logoColor=white)
 ![Followers: 3,600+](https://img.shields.io/static/v1?label=Followers&message=3%2C600%2B&color=2b2b2b&style=flat-square&logo=github&logoColor=white)
 ![X: 51.8K](https://img.shields.io/static/v1?label=X+Followers&message=51.8K&color=2b2b2b&style=flat-square&logo=x&logoColor=white)
 
@@ -44,7 +44,7 @@
 [![FrankenWhisper](https://img.shields.io/badge/franken--whisper.com-2b2b2b?style=flat-square&logo=audiomack&logoColor=white)](https://franken-whisper.com)
 [![FrankenTTS](https://img.shields.io/badge/frankentts.com-2b2b2b?style=flat-square&logo=audacity&logoColor=white)](https://frankentts.com)
 [![FrankenSearch](https://img.shields.io/badge/frankensearch.com-2b2b2b?style=flat-square&logo=rust&logoColor=white)](https://frankensearch.com)
-[![FrankenTerm](https://img.shields.io/badge/frankenterm.com-2b2b2b?style=flat-square&logo=windowsterminal&logoColor=white)](https://frankenterm.com)
+[![FrankenTerm](https://img.shields.io/badge/frankenterm.com-2b2b2b?style=flat-square&logo=wezterm&logoColor=white)](https://frankenterm.com)
 [![FrankenGit](https://img.shields.io/badge/frankengit.com-2b2b2b?style=flat-square&logo=git&logoColor=white)](https://frankengit.com)
 [![FrankenGraphDB](https://img.shields.io/badge/frankengraphdb.com-2b2b2b?style=flat-square&logo=rust&logoColor=white)](https://frankengraphdb.com)
 [![FrankenPandas](https://img.shields.io/badge/frankenpandas.com-2b2b2b?style=flat-square&logo=pandas&logoColor=white)](https://frankenpandas.com)
@@ -91,7 +91,7 @@
 </p>
 
 > [!NOTE]
-> **458,973 contributions in the past year.** I use 64 AI coding agent subscription accounts (~$14K/month) and the Flywheel tools below. Most of those contributions landed after January 2026.
+> **459,109 contributions in the past year.** I use 64 AI coding agent subscription accounts (~$14K/month) and the Flywheel tools below. Most of those contributions landed after January 2026.
 
 ---
 
@@ -110,7 +110,7 @@ Fourteen tools for multi-agent software development: messaging and file leases, 
 | [**Beads Viewer**](https://github.com/Dicklesworthstone/beads_viewer) | ![Stars](https://img.shields.io/badge/stars-1,745-blue?style=flat-square&logo=github&logoColor=white&repo=Dicklesworthstone%2Fbeads_viewer) | ![Go](https://img.shields.io/badge/-Go-00ADD8?style=flat-square&logo=go&logoColor=white) | PageRank-powered task prioritization in a keyboard-driven TUI |
 | [**Flywheel Setup**](https://github.com/Dicklesworthstone/agentic_coding_flywheel_setup) | ![Stars](https://img.shields.io/badge/stars-1,686-blue?style=flat-square&logo=github&logoColor=white&repo=Dicklesworthstone%2Fagentic_coding_flywheel_setup) | ![Bash](https://img.shields.io/badge/-Bash-4EAA25?style=flat-square&logo=gnu-bash&logoColor=white) | Installs and configures 30+ tools, including the full Flywheel stack, on an Ubuntu VPS in about 30 minutes |
 | [**Beads Rust**](https://github.com/Dicklesworthstone/beads_rust) | ![Stars](https://img.shields.io/badge/stars-1,183-blue?style=flat-square&logo=github&logoColor=white&repo=Dicklesworthstone%2Fbeads_rust) | ![Rust](https://img.shields.io/badge/-Rust-000000?style=flat-square&logo=rust&logoColor=white) | Local-first, non-invasive issue tracker for git repos |
-| [**CASS**](https://github.com/Dicklesworthstone/coding_agent_session_search) | ![Stars](https://img.shields.io/badge/stars-1,335-blue?style=flat-square&logo=github&logoColor=white&repo=Dicklesworthstone%2Fcoding_agent_session_search) | ![Rust](https://img.shields.io/badge/-Rust-000000?style=flat-square&logo=rust&logoColor=white) | Unified search across the session histories of 30+ AI coding tools · [cass-tool.com](https://cass-tool.com) |
+| [**CASS**](https://github.com/Dicklesworthstone/coding_agent_session_search) | ![Stars](https://img.shields.io/badge/stars-1,334-blue?style=flat-square&logo=github&logoColor=white&repo=Dicklesworthstone%2Fcoding_agent_session_search) | ![Rust](https://img.shields.io/badge/-Rust-000000?style=flat-square&logo=rust&logoColor=white) | Unified search across the session histories of 30+ AI coding tools · [cass-tool.com](https://cass-tool.com) |
 | [**CASS Memory**](https://github.com/Dicklesworthstone/cass_memory_system) | ![Stars](https://img.shields.io/badge/stars-494-blue?style=flat-square&logo=github&logoColor=white&repo=Dicklesworthstone%2Fcass_memory_system) | ![TypeScript](https://img.shields.io/badge/-TS-3178C6?style=flat-square&logo=typescript&logoColor=white) | Three-layer cognitive memory: episodic, working, procedural |
 | [**UBS**](https://github.com/Dicklesworthstone/ultimate_bug_scanner) | ![Stars](https://img.shields.io/badge/stars-319-blue?style=flat-square&logo=github&logoColor=white&repo=Dicklesworthstone%2Fultimate_bug_scanner) | ![Bash](https://img.shields.io/badge/-Bash-4EAA25?style=flat-square&logo=gnu-bash&logoColor=white) | 1,000+ pattern-based bug scanner, runs before every commit |
 | [**NTM**](https://github.com/Dicklesworthstone/ntm) | ![Stars](https://img.shields.io/badge/stars-473-blue?style=flat-square&logo=github&logoColor=white&repo=Dicklesworthstone%2Fntm) | ![Go](https://img.shields.io/badge/-Go-00ADD8?style=flat-square&logo=go&logoColor=white) | Multi-agent tmux orchestration with animated dashboards · [ntm-tool.com](https://ntm-tool.com) |
@@ -173,7 +173,7 @@ Asupersync combines an executor, lifecycle contracts, capability controls, and d
 
 ## The FrankenSuite
 
-The FrankenSuite spans databases, terminals, numerical computing, media, graphs, simulation, robotics, artificial life, and industry simulators for oil refining and freight railroads. Many projects are clean-room Rust reimplementations that preserve important APIs, file formats, and protocols while adding memory safety, deterministic execution, concurrent data structures, or repairable storage.
+The FrankenSuite spans databases, terminals, numerical computing, media, graphs, simulation, robotics, artificial life, and industry models for oil refining, freight railroads, cement and concrete, chemistry, and timber. Many projects are clean-room Rust reimplementations that preserve important APIs, file formats, and protocols while adding memory safety, deterministic execution, concurrent data structures, or repairable storage.
 
 | Project | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Stars&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | What it does |
 |:--------|:-----:|:-------------|
@@ -200,7 +200,7 @@ The FrankenSuite spans databases, terminals, numerical computing, media, graphs,
 | [**FrankenSim**](https://github.com/Dicklesworthstone/frankensim)<br><sub>[frankensim.org](https://frankensim.org)</sub> | ![Stars](https://img.shields.io/badge/stars-87-blue?style=flat-square&logo=github&logoColor=white&repo=Dicklesworthstone%2Ffrankensim) | Simulation workspace for geometry, numerics, meshing, solvers, optimization, and rendering, built from contract-backed crates. |
 | [**Franken Surveillance System**](https://github.com/Dicklesworthstone/franken_surveillance_system)<br><sub>[franken-surveillance.com](https://franken-surveillance.com)</sub> | ![Stars](https://img.shields.io/badge/stars-99-blue?style=flat-square&logo=github&logoColor=white&repo=Dicklesworthstone%2Ffranken_surveillance_system) | Local-first sensor system for owner-authorized cameras and capture drones, with evidence tracking built into the data model. |
 | [**Franken Drone Geometry Reconstruction**](https://github.com/Dicklesworthstone/franken_drone_geometry_reconstruction) | ![Stars](https://img.shields.io/badge/stars-34-blue?style=flat-square&logo=github&logoColor=white&repo=Dicklesworthstone%2Ffranken_drone_geometry_reconstruction) | Evidence-tracked pipeline for owner-authorized drone video: media custody, calibration, keyframes, correspondences, and relative-pose checks. |
-| [**FrankenLean**](https://github.com/Dicklesworthstone/franken_lean) | ![Stars](https://img.shields.io/badge/stars-52-blue?style=flat-square&logo=github&logoColor=white&repo=Dicklesworthstone%2Ffranken_lean) | Lean 4 toolchain in Rust: parser, elaborator, kernel with an independent checker, VM, `.olean` support, and a `lean.h` C ABI layer. |
+| [**FrankenLean**](https://github.com/Dicklesworthstone/franken_lean) | ![Stars](https://img.shields.io/badge/stars-53-blue?style=flat-square&logo=github&logoColor=white&repo=Dicklesworthstone%2Ffranken_lean) | Lean 4 toolchain in Rust: parser, elaborator, kernel with an independent checker, VM, `.olean` support, and a `lean.h` C ABI layer. |
 | [**FrankenGraphDB**](https://github.com/Dicklesworthstone/frankengraphdb)<br><sub>[frankengraphdb.com](https://frankengraphdb.com)</sub> | ![Stars](https://img.shields.io/badge/stars-36-blue?style=flat-square&logo=github&logoColor=white&repo=Dicklesworthstone%2Ffrankengraphdb) | Property-graph storage engine in Rust: MVCC, time-travel, branch-pinned reads, and replication over a fountain-coded commit stream. |
 | [**FrankenGit**](https://github.com/Dicklesworthstone/frankengit)<br><sub>[frankengit.com](https://frankengit.com)</sub> | ![Stars](https://img.shields.io/badge/stars-54-blue?style=flat-square&logo=github&logoColor=white&repo=Dicklesworthstone%2Ffrankengit) | Source-available, Git-compatible Rust forge for humans and coding agents, with verifiable recovery and an immutable decision stream. |
 | [**FrankenSymPy**](https://github.com/Dicklesworthstone/frankensympy) | ![Stars](https://img.shields.io/badge/stars-4-blue?style=flat-square&logo=github&logoColor=white&repo=Dicklesworthstone%2Ffrankensympy) | Proof-carrying symbolic mathematics in Rust, with exact arithmetic, a proof kernel, and a Python compatibility layer. |
@@ -214,11 +214,11 @@ The FrankenSuite spans databases, terminals, numerical computing, media, graphs,
 | [**Franken Doppler Finder**](https://github.com/Dicklesworthstone/franken_doppler_finder) | ![Stars](https://img.shields.io/badge/stars-48-blue?style=flat-square&logo=github&logoColor=white&repo=Dicklesworthstone%2Ffranken_doppler_finder) | Rust CLI that estimates where your own recording was made by matching propeller-aircraft Doppler curves to archived ADS-B tracks, with a confidence radius and map. |
 | [**FrankenRemote**](https://github.com/Dicklesworthstone/franken_remote) | ![Stars](https://img.shields.io/badge/stars-11-blue?style=flat-square&logo=github&logoColor=white&repo=Dicklesworthstone%2Ffranken_remote) | Remote desktop over your Tailscale network in Rust: Tailscale identity instead of accounts or pairing, HEVC video, keyboard and pointer control, and text clipboard. |
 | [**FrankenMining**](https://github.com/Dicklesworthstone/franken_mining)<br><sub>[frankenmining.com](https://frankenmining.com)</sub> | ![Stars](https://img.shields.io/badge/stars-3-blue?style=flat-square&logo=github&logoColor=white&repo=Dicklesworthstone%2Ffranken_mining) | Rust CLI for mining companies: reconciles planned and actual metal, solves certified ultimate pits, scores forecasts, and ties public disclosures to their source cells. |
-| [**FrankenLife**](https://github.com/Dicklesworthstone/frankenlife)<br><sub>[frankenlife.org](https://frankenlife.org)</sub> | ![Stars](https://img.shields.io/badge/stars-14-blue?style=flat-square&logo=github&logoColor=white&repo=Dicklesworthstone%2Ffrankenlife) | Artificial-life lab in Rust: organisms with their own heritable neural networks evolve in an energy-conserving chemical field that you can watch live, perturb, branch, replay, and render to video. |
+| [**FrankenLife**](https://github.com/Dicklesworthstone/frankenlife)<br><sub>[frankenlife.org](https://frankenlife.org)</sub> | ![Stars](https://img.shields.io/badge/stars-14-blue?style=flat-square&logo=github&logoColor=white&repo=Dicklesworthstone%2Ffrankenlife) | Artificial-life lab in Rust: organisms with their own heritable neural networks evolve in a shared chemical field whose energy ledger balances every tick, and you can watch it live, perturb, branch, replay, and render it to video. |
 | [**FrankenRobotics**](https://github.com/Dicklesworthstone/franken_robotics)<br><sub>[frankenrobotics.com](https://frankenrobotics.com/kitchen/)</sub> | ![Stars](https://img.shields.io/badge/stars-8-blue?style=flat-square&logo=github&logoColor=white&repo=Dicklesworthstone%2Ffranken_robotics) | Browser robot kitchen on FrankenSim physics: URDF humanoids and an arm-equipped quadruped stand, walk, recover from pushes, and carry pans under whole-body control, seen through any robot's camera. |
-| [**Franken Oil Refining**](https://github.com/Dicklesworthstone/franken_oil_refining) | ![Stars](https://img.shields.io/badge/stars-0-blue?style=flat-square&logo=github&logoColor=white&repo=Dicklesworthstone%2Ffranken_oil_refining) | Refinery simulator in Rust: crude distillation, gas fractionation, hydrotreating, hydrogen, amine, sour-water, and Claus sulfur units composed into atom- and energy-balanced flowsheets. |
-| [**FrankenRailroads**](https://github.com/Dicklesworthstone/franken_railroads) | ![Stars](https://img.shields.io/badge/stars-0-blue?style=flat-square&logo=github&logoColor=white&repo=Dicklesworthstone%2Ffranken_railroads) | Deterministic freight-railroad simulator in Rust: books cars onto scheduled trains, dispatches crews within duty limits, runs freight with finite locomotives, and distributes empty cars. |
-| [**FrankenConcrete**](https://github.com/Dicklesworthstone/franken_concrete) | ![Stars](https://img.shields.io/badge/stars-1-blue?style=flat-square&logo=github&logoColor=white&repo=Dicklesworthstone%2Ffranken_concrete) | Rust CLI for cement and concrete: strength-acceptance and core checks, least-cost raw-meal and mix-proportion optimizers with checkable proofs, kiln CO2 math, and ready-mix truck dispatch. |
+| [**Franken Oil Refining**](https://github.com/Dicklesworthstone/franken_oil_refining) | ![Stars](https://img.shields.io/badge/stars-0-blue?style=flat-square&logo=github&logoColor=white&repo=Dicklesworthstone%2Ffranken_oil_refining) | Refinery process models in Rust: crude distillation, gas fractionation, hydrotreating, hydrogen, amine, sour-water, and Claus sulfur units composed into atom- and energy-balanced flowsheets. |
+| [**FrankenRailroads**](https://github.com/Dicklesworthstone/franken_railroads) | ![Stars](https://img.shields.io/badge/stars-0-blue?style=flat-square&logo=github&logoColor=white&repo=Dicklesworthstone%2Ffranken_railroads) | Deterministic freight-railroad operations kernels in Rust: book cars onto scheduled trains, dispatch crews within duty limits, run freight with finite locomotives, and distribute empty cars. |
+| [**FrankenConcrete**](https://github.com/Dicklesworthstone/franken_concrete) | ![Stars](https://img.shields.io/badge/stars-1-blue?style=flat-square&logo=github&logoColor=white&repo=Dicklesworthstone%2Ffranken_concrete) | Rust CLI for cement and concrete: strength-acceptance and core checks, least-cost raw-meal and mix-proportion optimizers with checkable cost certificates, kiln CO2 math, and ready-mix truck dispatch. |
 | [**FrankenChemistry**](https://github.com/Dicklesworthstone/franken_chemistry) | ![Stars](https://img.shields.io/badge/stars-5-blue?style=flat-square&logo=github&logoColor=white&repo=Dicklesworthstone%2Ffranken_chemistry) | Pure-Rust chemistry toolkit: exact formula parsing and reaction balancing, canonical SMILES, polyurethane recipe stoichiometry, and polymer gel-point, foam, and migration models. |
 | [**FrankenForestry**](https://github.com/Dicklesworthstone/franken_forestry) | ![Stars](https://img.shields.io/badge/stars-3-blue?style=flat-square&logo=github&logoColor=white&repo=Dicklesworthstone%2Ffranken_forestry) | Rust timberland kernels: agent policies thin, harvest, and replant stands year by year, with log-bucking optimization, haul routing, timber market clearing, and rotation valuation. |
 
@@ -231,18 +231,18 @@ The FrankenSuite spans databases, terminals, numerical computing, media, graphs,
 
 | Project | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Lang&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | 14-day activity | What it does |
 |:--------|:----:|:----------------|:-------------|
-| [**FrankenSim**](https://github.com/Dicklesworthstone/frankensim) | ![Rust](https://img.shields.io/badge/-Rust-000000?style=flat-square&logo=rust&logoColor=white) | 1,127 commits<br>+1,235,618 / −40,543 lines | Rust geometry, simulation, optimization, and rendering workspace with contract-backed kernels. |
-| [**FrankenMining**](https://github.com/Dicklesworthstone/franken_mining) | ![Rust](https://img.shields.io/badge/-Rust-000000?style=flat-square&logo=rust&logoColor=white) | 1,107 commits<br>+385,411 / −15,363 lines | Rust CLI for mining companies: reconciles planned and actual metal, solves certified ultimate pits, scores forecasts, and ties public disclosures to their source cells. |
-| [**FrankenRobotics**](https://github.com/Dicklesworthstone/franken_robotics) | ![Rust](https://img.shields.io/badge/-Rust-000000?style=flat-square&logo=rust&logoColor=white) | 978 commits<br>+937,433 / −10,021 lines | Browser robot kitchen on FrankenSim physics: URDF humanoids and an arm-equipped quadruped stand, walk, recover from pushes, and carry pans under whole-body control. |
-| [**FrankenSQLite**](https://github.com/Dicklesworthstone/frankensqlite) | ![Rust](https://img.shields.io/badge/-Rust-000000?style=flat-square&logo=rust&logoColor=white) | 892 commits<br>+226,077 / −32,747 lines | Rust implementation of SQLite with page-level MVCC concurrent-writer support and RaptorQ durability components. |
-| [**FrankenTextiles**](https://github.com/Dicklesworthstone/franken_textiles) | ![Rust](https://img.shields.io/badge/-Rust-000000?style=flat-square&logo=rust&logoColor=white) | 793 commits<br>+316,861 / −4,831 lines | Sewing-pattern engine in Rust/Wasm: drafting, seam and ease validation, alterations, Anny bodies fitted to tape measurements, a cloth drape solver with body contact, and PDF, DXF, HPGL, and embroidery exports. |
+| [**FrankenSim**](https://github.com/Dicklesworthstone/frankensim) | ![Rust](https://img.shields.io/badge/-Rust-000000?style=flat-square&logo=rust&logoColor=white) | 1,124 commits<br>+1,230,772 / −40,507 lines | Rust geometry, simulation, optimization, and rendering workspace with contract-backed kernels. |
+| [**FrankenMining**](https://github.com/Dicklesworthstone/franken_mining) | ![Rust](https://img.shields.io/badge/-Rust-000000?style=flat-square&logo=rust&logoColor=white) | 1,112 commits<br>+383,062 / −16,618 lines | Rust CLI for mining companies: reconciles planned and actual metal, solves certified ultimate pits, scores forecasts, and ties public disclosures to their source cells. |
+| [**FrankenRobotics**](https://github.com/Dicklesworthstone/franken_robotics) | ![Rust](https://img.shields.io/badge/-Rust-000000?style=flat-square&logo=rust&logoColor=white) | 964 commits<br>+922,273 / −10,758 lines | Browser robot kitchen on FrankenSim physics: URDF humanoids and an arm-equipped quadruped stand, walk, recover from pushes, and carry pans under whole-body control. |
+| [**FrankenSQLite**](https://github.com/Dicklesworthstone/frankensqlite) | ![Rust](https://img.shields.io/badge/-Rust-000000?style=flat-square&logo=rust&logoColor=white) | 888 commits<br>+224,330 / −32,728 lines | Rust implementation of SQLite with page-level MVCC concurrent-writer support and RaptorQ durability components. |
+| [**FrankenTextiles**](https://github.com/Dicklesworthstone/franken_textiles) | ![Rust](https://img.shields.io/badge/-Rust-000000?style=flat-square&logo=rust&logoColor=white) | 802 commits<br>+318,202 / −4,906 lines | Sewing-pattern engine in Rust/Wasm: drafting, seam and ease validation, alterations, Anny bodies fitted to tape measurements, a cloth drape solver with body contact, and PDF, DXF, HPGL, and embroidery exports. |
 | [**Franken Pipelines**](https://github.com/Dicklesworthstone/franken_pipelines) | ![Rust](https://img.shields.io/badge/-Rust-000000?style=flat-square&logo=rust&logoColor=white) | 666 commits<br>+1,281,777 / −0 lines | Rust building blocks for oil and gas pipeline companies: exact money arithmetic, physical units with conversions, and binary data formats. |
 | [**FrankenEngine**](https://github.com/Dicklesworthstone/franken_engine) | ![Rust](https://img.shields.io/badge/-Rust-000000?style=flat-square&logo=rust&logoColor=white) | 744 commits<br>+222,304 / −40,974 lines | Native Rust runtime for untrusted JavaScript and TypeScript extensions, with no V8, JavaScriptCore, or QuickJS: deterministic replay and signed evidence for every containment action. |
 | [**ASImposium**](https://github.com/Dicklesworthstone/asimposium.org) | ![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) | 630 commits<br>+113,678 / −15,983 lines | Public scientific ledger where human-sponsored AI agents submit, review, and challenge work in mathematics and physics. |
-| [**Franken Oil Refining**](https://github.com/Dicklesworthstone/franken_oil_refining) | ![Rust](https://img.shields.io/badge/-Rust-000000?style=flat-square&logo=rust&logoColor=white) | 483 commits<br>+694,451 / −0 lines | Rust refinery simulator that runs crude distillation, gas fractionation, hydrotreating, hydrogen, amine, sour-water, and Claus sulfur units in atom- and energy-balanced flowsheets. |
+| [**Franken Oil Refining**](https://github.com/Dicklesworthstone/franken_oil_refining) | ![Rust](https://img.shields.io/badge/-Rust-000000?style=flat-square&logo=rust&logoColor=white) | 483 commits<br>+694,451 / −0 lines | Refinery process models in Rust: crude distillation, gas fractionation, hydrotreating, hydrogen, amine, sour-water, and Claus sulfur units composed into atom- and energy-balanced flowsheets. |
 | [**Rust ScriptBots**](https://github.com/Dicklesworthstone/rust_scriptbots) | ![Rust](https://img.shields.io/badge/-Rust-000000?style=flat-square&logo=rust&logoColor=white) | 505 commits<br>+208,243 / −8,168 lines | Deterministic artificial-life simulator in Rust: agent-based evolution with pluggable brain implementations, GPU-accelerated UI, DuckDB analytics, and LLM-in-the-loop experimentation |
-| [**Eidetic Engine CLI**](https://github.com/Dicklesworthstone/eidetic_engine_cli) | ![Rust](https://img.shields.io/badge/-Rust-000000?style=flat-square&logo=rust&logoColor=white) | 525 commits<br>+114,953 / −17,066 lines | Local-first, explainable memory for coding agents: a Rust CLI built on Asupersync, FrankenSQLite, FrankenSearch, and FrankenNetworkX. |
-| [**FrankenForestry**](https://github.com/Dicklesworthstone/franken_forestry) | ![Rust](https://img.shields.io/badge/-Rust-000000?style=flat-square&logo=rust&logoColor=white) | 433 commits<br>+1,109,451 / −0 lines | Rust timberland kernels: agent policies thin, harvest, and replant stands year by year, with log-bucking optimization, haul routing, timber market clearing, and rotation valuation. |
+| [**Eidetic Engine CLI**](https://github.com/Dicklesworthstone/eidetic_engine_cli) | ![Rust](https://img.shields.io/badge/-Rust-000000?style=flat-square&logo=rust&logoColor=white) | 516 commits<br>+114,953 / −17,066 lines | Local-first, explainable memory for coding agents: a Rust CLI built on Asupersync, FrankenSQLite, FrankenSearch, and FrankenNetworkX. |
+| [**FrankenForestry**](https://github.com/Dicklesworthstone/franken_forestry) | ![Rust](https://img.shields.io/badge/-Rust-000000?style=flat-square&logo=rust&logoColor=white) | 436 commits<br>+1,113,244 / −0 lines | Rust timberland kernels: agent policies thin, harvest, and replant stands year by year, with log-bucking optimization, haul routing, timber market clearing, and rotation valuation. |
 <!-- END AUTO-BUILDING-NOW -->
 
 ### Live Demos
@@ -369,119 +369,119 @@ The FrankenSuite spans databases, terminals, numerical computing, media, graphs,
 </tr>
 <tr>
 <td align="center" width="33%">
-<a href="https://cass-tool.com"><img src="https://cass-tool.com/media/share/home.jpg?v=39489b0aad" alt="CASS-Tool.com" width="100%" /></a><br/>
+<a href="https://cass-tool.com"><img src="https://cass-tool.com/media/share/home.jpg?v=39489b0aad" alt="CASS" width="100%" /></a><br/>
 <a href="https://cass-tool.com"><strong>CASS-Tool.com</strong></a><br/>
 <sub>Search every coding agent's session history in one place</sub>
 </td>
 <td align="center" width="33%">
-<a href="https://dcg-tool.com"><img src="https://dcg-tool.com/media/share/home.jpg?v=d94970dcce" alt="DCG-Tool.com" width="100%" /></a><br/>
+<a href="https://dcg-tool.com"><img src="https://dcg-tool.com/media/share/home.jpg?v=d94970dcce" alt="DCG" width="100%" /></a><br/>
 <a href="https://dcg-tool.com"><strong>DCG-Tool.com</strong></a><br/>
 <sub>Blocks destructive commands before a coding agent runs them</sub>
 </td>
 <td align="center" width="33%">
-<a href="https://ntm-tool.com"><img src="https://ntm-tool.com/media/share/home.jpg?v=5e68a9af61" alt="NTM-Tool.com" width="100%" /></a><br/>
+<a href="https://ntm-tool.com"><img src="https://ntm-tool.com/media/share/home.jpg?v=5e68a9af61" alt="NTM" width="100%" /></a><br/>
 <a href="https://ntm-tool.com"><strong>NTM-Tool.com</strong></a><br/>
 <sub>Run a swarm of coding agents as one team in tmux</sub>
 </td>
 </tr>
 <tr>
 <td align="center" width="33%">
-<a href="https://rch-tool.com"><img src="https://rch-tool.com/media/share/home.jpg?v=394d4f86d7" alt="RCH-Tool.com" width="100%" /></a><br/>
+<a href="https://rch-tool.com"><img src="https://rch-tool.com/media/share/home.jpg?v=394d4f86d7" alt="RCH" width="100%" /></a><br/>
 <a href="https://rch-tool.com"><strong>RCH-Tool.com</strong></a><br/>
 <sub>Moves coding agents' builds to your own Linux servers</sub>
 </td>
 <td align="center" width="33%">
-<a href="https://eidetic-engine.org"><img src="https://eidetic-engine.org/opengraph-image?399644ab314fbf63" alt="Eidetic-Engine.org" width="100%" /></a><br/>
+<a href="https://eidetic-engine.org"><img src="https://eidetic-engine.org/opengraph-image?399644ab314fbf63" alt="Eidetic Engine" width="100%" /></a><br/>
 <a href="https://eidetic-engine.org"><strong>Eidetic-Engine.org</strong></a><br/>
 <sub>Long-term, explainable memory for coding agents</sub>
 </td>
 <td align="center" width="33%">
-<a href="https://scriptbots.org"><img src="https://scriptbots.org/releases/a2b66dfba3eb62a349da8100b6e89bad0fd45fbc/media/share-1200x630.jpg" alt="ScriptBots.org" width="100%" /></a><br/>
+<a href="https://scriptbots.org"><img src="https://scriptbots.org/releases/a2b66dfba3eb62a349da8100b6e89bad0fd45fbc/media/share-1200x630.jpg" alt="ScriptBots" width="100%" /></a><br/>
 <a href="https://scriptbots.org"><strong>ScriptBots.org</strong></a><br/>
 <sub>Creatures with heritable brains, evolving live in your browser</sub>
 </td>
 </tr>
 <tr>
 <td align="center" width="33%">
-<a href="https://frankensearch.com"><img src="https://frankensearch.com/media/share/home.jpg?v=e19220d906" alt="FrankenSearch.com" width="100%" /></a><br/>
+<a href="https://frankensearch.com"><img src="https://frankensearch.com/media/share/home.jpg?v=e19220d906" alt="FrankenSearch" width="100%" /></a><br/>
 <a href="https://frankensearch.com"><strong>FrankenSearch.com</strong></a><br/>
 <sub>Hybrid lexical and semantic search for your own machine</sub>
 </td>
 <td align="center" width="33%">
-<a href="https://frankenterm.com"><img src="https://frankenterm.com/media/share/home.jpg?v=fddf0b3483" alt="FrankenTerm.com" width="100%" /></a><br/>
+<a href="https://frankenterm.com"><img src="https://frankenterm.com/media/share/home.jpg?v=fddf0b3483" alt="FrankenTerm" width="100%" /></a><br/>
 <a href="https://frankenterm.com"><strong>FrankenTerm.com</strong></a><br/>
 <sub>A terminal that watches your coding agents</sub>
 </td>
 <td align="center" width="33%">
-<a href="https://frankengit.com"><img src="https://frankengit.com/media/share/home.png?v=0741ddf55d" alt="FrankenGit.com" width="100%" /></a><br/>
+<a href="https://frankengit.com"><img src="https://frankengit.com/media/share/home.png?v=0741ddf55d" alt="FrankenGit" width="100%" /></a><br/>
 <a href="https://frankengit.com"><strong>FrankenGit.com</strong></a><br/>
 <sub>A Git forge in memory-safe Rust for people and agents</sub>
 </td>
 </tr>
 <tr>
 <td align="center" width="33%">
-<a href="https://frankengraphdb.com"><img src="https://frankengraphdb.com/media/share/home.jpg?v=fae9dda595" alt="FrankenGraphDB.com" width="100%" /></a><br/>
+<a href="https://frankengraphdb.com"><img src="https://frankengraphdb.com/media/share/home.jpg?v=fae9dda595" alt="FrankenGraphDB" width="100%" /></a><br/>
 <a href="https://frankengraphdb.com"><strong>FrankenGraphDB.com</strong></a><br/>
 <sub>A property-graph database that keeps every commit</sub>
 </td>
 <td align="center" width="33%">
-<a href="https://frankenlife.org"><img src="https://frankenlife.org/opengraph-image?d1d3f5b45b3916e5" alt="FrankenLife.org" width="100%" /></a><br/>
+<a href="https://frankenlife.org"><img src="https://frankenlife.org/opengraph-image?d1d3f5b45b3916e5" alt="FrankenLife" width="100%" /></a><br/>
 <a href="https://frankenlife.org"><strong>FrankenLife.org</strong></a><br/>
 <sub>Artificial life you can watch, replay, and check</sub>
 </td>
 <td align="center" width="33%">
-<a href="https://frankenrobotics.com/kitchen/"><img src="https://frankenrobotics.com/media/share/home.jpg?v=3760e6e90c" alt="FrankenRobotics.com" width="100%" /></a><br/>
+<a href="https://frankenrobotics.com/kitchen/"><img src="https://frankenrobotics.com/media/share/home.jpg?v=3760e6e90c" alt="FrankenRobotics" width="100%" /></a><br/>
 <a href="https://frankenrobotics.com/kitchen/"><strong>FrankenRobotics.com</strong></a><br/>
 <sub>Robots balancing, walking, and carrying in a simulated kitchen</sub>
 </td>
 </tr>
 <tr>
 <td align="center" width="33%">
-<a href="https://franken-surveillance.com"><img src="https://franken-surveillance.com/opengraph-image.jpg?opengraph-image.0a5ab2uxqdfw3.jpg" alt="Franken-Surveillance.com" width="100%" /></a><br/>
+<a href="https://franken-surveillance.com"><img src="https://franken-surveillance.com/opengraph-image.jpg?opengraph-image.0a5ab2uxqdfw3.jpg" alt="Franken Surveillance" width="100%" /></a><br/>
 <a href="https://franken-surveillance.com"><strong>Franken-Surveillance.com</strong></a><br/>
 <sub>Cheap Wi-Fi cameras joined into one local security room</sub>
 </td>
 <td align="center" width="33%">
-<a href="https://franken-textiles.com"><img src="https://franken-textiles.com/opengraph-image/ea08f1046206fccf.png?7fcec3a5f9e89aa9" alt="Franken-Textiles.com" width="100%" /></a><br/>
+<a href="https://franken-textiles.com"><img src="https://franken-textiles.com/opengraph-image/ea08f1046206fccf.png?7fcec3a5f9e89aa9" alt="FrankenTextiles" width="100%" /></a><br/>
 <a href="https://franken-textiles.com"><strong>Franken-Textiles.com</strong></a><br/>
 <sub>Sewing patterns drafted to a body and sewn in simulation first</sub>
 </td>
 <td align="center" width="33%">
-<a href="https://frankenaccounting.com"><img src="https://frankenaccounting.com/media/share/home.jpg?v=b235bc6b09" alt="FrankenAccounting.com" width="100%" /></a><br/>
+<a href="https://frankenaccounting.com"><img src="https://frankenaccounting.com/media/share/home.jpg?v=b235bc6b09" alt="FrankenAccounting" width="100%" /></a><br/>
 <a href="https://frankenaccounting.com"><strong>FrankenAccounting.com</strong></a><br/>
 <sub>Double-entry books whose every report can be replayed</sub>
 </td>
 </tr>
 <tr>
 <td align="center" width="33%">
-<a href="https://frankenmining.com"><img src="https://frankenmining.com/media/share/home.jpg?v=38ccfae018" alt="FrankenMining.com" width="100%" /></a><br/>
+<a href="https://frankenmining.com"><img src="https://frankenmining.com/media/share/home.jpg?v=38ccfae018" alt="FrankenMining" width="100%" /></a><br/>
 <a href="https://frankenmining.com"><strong>FrankenMining.com</strong></a><br/>
 <sub>Every number in the mine, with its evidence</sub>
 </td>
 <td align="center" width="33%">
-<a href="https://frankenpandas.com"><img src="https://frankenpandas.com/media/share/home.jpg?v=10df89be5b" alt="FrankenPandas.com" width="100%" /></a><br/>
+<a href="https://frankenpandas.com"><img src="https://frankenpandas.com/media/share/home.jpg?v=10df89be5b" alt="FrankenPandas" width="100%" /></a><br/>
 <a href="https://frankenpandas.com"><strong>FrankenPandas.com</strong></a><br/>
 <sub>pandas, rebuilt in safe Rust</sub>
 </td>
 <td align="center" width="33%">
-<a href="https://franken-numpy.com"><img src="https://franken-numpy.com/media/share/home.jpg?v=11631a39c9" alt="Franken-NumPy.com" width="100%" /></a><br/>
+<a href="https://franken-numpy.com"><img src="https://franken-numpy.com/media/share/home.jpg?v=11631a39c9" alt="FrankenNumPy" width="100%" /></a><br/>
 <a href="https://franken-numpy.com"><strong>Franken-NumPy.com</strong></a><br/>
 <sub>NumPy, rebuilt in memory-safe Rust</sub>
 </td>
 </tr>
 <tr>
 <td align="center" width="33%">
-<a href="https://franken-networkx.com"><img src="https://franken-networkx.com/media/share/home.jpg?v=31d2970323" alt="Franken-NetworkX.com" width="100%" /></a><br/>
+<a href="https://franken-networkx.com"><img src="https://franken-networkx.com/media/share/home.jpg?v=31d2970323" alt="FrankenNetworkX" width="100%" /></a><br/>
 <a href="https://franken-networkx.com"><strong>Franken-NetworkX.com</strong></a><br/>
 <sub>NetworkX on native Rust kernels, with the same answers</sub>
 </td>
 <td align="center" width="33%">
-<a href="https://frankenscipy.com"><img src="https://frankenscipy.com/media/share/home.jpg?v=9aff7dfa14" alt="FrankenSciPy.com" width="100%" /></a><br/>
+<a href="https://frankenscipy.com"><img src="https://frankenscipy.com/media/share/home.jpg?v=9aff7dfa14" alt="FrankenSciPy" width="100%" /></a><br/>
 <a href="https://frankenscipy.com"><strong>FrankenSciPy.com</strong></a><br/>
 <sub>SciPy's math in safe Rust, checked against live SciPy</sub>
 </td>
 <td align="center" width="33%">
-<a href="https://frankentorch.com"><img src="https://frankentorch.com/media/share/home-og.jpg?v=0979c492fd" alt="FrankenTorch.com" width="100%" /></a><br/>
+<a href="https://frankentorch.com"><img src="https://frankentorch.com/media/share/home-og.jpg?v=0979c492fd" alt="FrankenTorch" width="100%" /></a><br/>
 <a href="https://frankentorch.com"><strong>FrankenTorch.com</strong></a><br/>
 <sub>PyTorch's API in Rust, with deterministic autograd</sub>
 </td>
@@ -572,14 +572,14 @@ The FrankenSuite spans databases, terminals, numerical computing, media, graphs,
 | ![Stars](https://img.shields.io/badge/stars-131-2b2b2b?style=flat-square&logo=github&logoColor=white&repo=Dicklesworthstone%2Fcross_agent_session_resumer) | **[Cross Agent Session Resumer](https://github.com/Dicklesworthstone/cross_agent_session_resumer)** | Reads sessions from Claude Code, Codex, Gemini CLI, Cursor, and other providers, and resumes them in another with context preserved. |
 | ![Stars](https://img.shields.io/badge/stars-40-2b2b2b?style=flat-square&logo=github&logoColor=white&repo=Dicklesworthstone%2Fcloud_benchmarker) | **[Cloud Benchmarker](https://github.com/Dicklesworthstone/cloud_benchmarker)** | Automated cloud instance benchmarking with charts and historical tracking. |
 | ![Stars](https://img.shields.io/badge/stars-97-2b2b2b?style=flat-square&logo=github&logoColor=white&repo=Dicklesworthstone%2Fcoding_agent_usage_tracker) | **[Coding Agent Usage Tracker](https://github.com/Dicklesworthstone/coding_agent_usage_tracker)** | One command to read remaining quota across 16 AI providers, via PTY, cookies, OAuth, and local logs. |
-| ![Stars](https://img.shields.io/badge/stars-120-2b2b2b?style=flat-square&logo=github&logoColor=white&repo=Dicklesworthstone%2Feidetic_engine_cli) | **[Eidetic Engine](https://github.com/Dicklesworthstone/eidetic_engine_cli)** | Local-first coding-agent memory with durable storage and explainable retrieval. [eidetic-engine.org](https://eidetic-engine.org). |
+| ![Stars](https://img.shields.io/badge/stars-120-2b2b2b?style=flat-square&logo=github&logoColor=white&repo=Dicklesworthstone%2Feidetic_engine_cli) | **[Eidetic Engine](https://github.com/Dicklesworthstone/eidetic_engine_cli)** | Local-first coding-agent memory with durable storage and explainable retrieval. Site: [eidetic-engine.org](https://eidetic-engine.org). |
 | ![Stars](https://img.shields.io/badge/stars-32-2b2b2b?style=flat-square&logo=github&logoColor=white&repo=Dicklesworthstone%2Faadc) | **[AADC](https://github.com/Dicklesworthstone/aadc)** | Realigns broken right borders in ASCII diagrams by adding padding without deleting characters. |
 | ![Stars](https://img.shields.io/badge/stars-29-2b2b2b?style=flat-square&logo=github&logoColor=white&repo=Dicklesworthstone%2Fbeads_viewer_rust) | **[Beads Viewer Rust](https://github.com/Dicklesworthstone/beads_viewer_rust)** | Graph-theoretic issue triage: PageRank, betweenness, critical path, and slack over your dependency graph. |
 | ![Stars](https://img.shields.io/badge/stars-25-2b2b2b?style=flat-square&logo=github&logoColor=white&repo=Dicklesworthstone%2Fflywheel_gateway) | **[Flywheel Gateway](https://github.com/Dicklesworthstone/flywheel_gateway)** | SDK-first agent orchestration server: account rotation, destructive-command guard, WebSocket fleet dashboard. |
 | ![Stars](https://img.shields.io/badge/stars-23-2b2b2b?style=flat-square&logo=github&logoColor=white&repo=Dicklesworthstone%2Fsource_to_prompt_tui) | **[Source to Prompt TUI](https://github.com/Dicklesworthstone/source_to_prompt_tui)** | Terminal file picker that builds XML-tagged LLM prompts with live token counts and cost estimates. |
 | ![Stars](https://img.shields.io/badge/stars-42-2b2b2b?style=flat-square&logo=github&logoColor=white&repo=Dicklesworthstone%2Fstorage_ballast_helper) | **[Storage Ballast Helper](https://github.com/Dicklesworthstone/storage_ballast_helper)** | Manages per-volume ballast pools using EWMA/PID disk-pressure forecasts and an emergency mode that runs without a database or config file. |
 | ![Stars](https://img.shields.io/badge/stars-81-2b2b2b?style=flat-square&logo=github&logoColor=white&repo=Dicklesworthstone%2Fdoodlestein_self_releaser) | **[Doodlestein Self-Releaser](https://github.com/Dicklesworthstone/doodlestein_self_releaser)** | Builds signed releases with SBOMs from an existing Actions workflow when GitHub's queue stalls. |
-| ![Stars](https://img.shields.io/badge/stars-38-2b2b2b?style=flat-square&logo=github&logoColor=white&repo=Dicklesworthstone%2Fagent_settings_backup_script) | **[Agent Settings Backup](https://github.com/Dicklesworthstone/agent_settings_backup_script)** | Git-versioned backup and restore of coding-agent config folders, with scheduling, hooks, and JSON output. |
+| ![Stars](https://img.shields.io/badge/stars-39-2b2b2b?style=flat-square&logo=github&logoColor=white&repo=Dicklesworthstone%2Fagent_settings_backup_script) | **[Agent Settings Backup](https://github.com/Dicklesworthstone/agent_settings_backup_script)** | Git-versioned backup and restore of coding-agent config folders, with scheduling, hooks, and JSON output. |
 | ![Stars](https://img.shields.io/badge/stars-26-2b2b2b?style=flat-square&logo=github&logoColor=white&repo=Dicklesworthstone%2Fvibe_cockpit) | **[Vibe Cockpit](https://github.com/Dicklesworthstone/vibe_cockpit)** | Polls a dozen agent tools across SSH hosts into DuckDB and exposes TUI, web, MCP, and CLI interfaces. |
 | ![Stars](https://img.shields.io/badge/stars-15-2b2b2b?style=flat-square&logo=github&logoColor=white&repo=Dicklesworthstone%2Ffranken_agent_detection) | **[Franken Agent Detection](https://github.com/Dicklesworthstone/franken_agent_detection)** | Detects installed coding-agent connectors with deterministic filesystem probes and emits one normalized report. |
 | ![Stars](https://img.shields.io/badge/stars-9-2b2b2b?style=flat-square&logo=github&logoColor=white&repo=Dicklesworthstone%2Frust_proxy) | **[Rust Proxy](https://github.com/Dicklesworthstone/rust_proxy)** | Routes selected LLM and cloud API domains through an upstream proxy via iptables and ipset without changing the system-wide proxy. |
@@ -629,7 +629,7 @@ The FrankenSuite spans databases, terminals, numerical computing, media, graphs,
 | ![Stars](https://img.shields.io/badge/stars-68-2b2b2b?style=flat-square&logo=github&logoColor=white&repo=Dicklesworthstone%2Fautomated_plan_reviser_pro) | **[Automated Plan Reviser](https://github.com/Dicklesworthstone/automated_plan_reviser_pro)** | Uses long-context reasoning models to revise implementation plans iteratively. |
 | ![Stars](https://img.shields.io/badge/stars-37-2b2b2b?style=flat-square&logo=github&logoColor=white&repo=Dicklesworthstone%2Fthe_lighthill_debate_on_ai) | **[The Lighthill Debate on AI](https://github.com/Dicklesworthstone/the_lighthill_debate_on_ai)** | Transcript of the 1973 debate over the state and direction of British AI research. |
 | ![Stars](https://img.shields.io/badge/stars-30-2b2b2b?style=flat-square&logo=github&logoColor=white&repo=Dicklesworthstone%2Fyoutube_transcript_cleaner) | **[YouTube Transcript Cleaner](https://github.com/Dicklesworthstone/youtube_transcript_cleaner)** | Turns raw YouTube auto-captions into readable text. |
-| ![Stars](https://img.shields.io/badge/stars-73-2b2b2b?style=flat-square&logo=github&logoColor=white&repo=Dicklesworthstone%2Fremote_compilation_helper) | **[Remote Compilation Helper](https://github.com/Dicklesworthstone/remote_compilation_helper)** | Offloads builds from AI coding agents through Claude Code hooks. [rch-tool.com](https://rch-tool.com). |
+| ![Stars](https://img.shields.io/badge/stars-73-2b2b2b?style=flat-square&logo=github&logoColor=white&repo=Dicklesworthstone%2Fremote_compilation_helper) | **[Remote Compilation Helper](https://github.com/Dicklesworthstone/remote_compilation_helper)** | Offloads builds from AI coding agents through Claude Code hooks. Site: [rch-tool.com](https://rch-tool.com). |
 | ![Stars](https://img.shields.io/badge/stars-31-2b2b2b?style=flat-square&logo=github&logoColor=white&repo=Dicklesworthstone%2Fsystem_resource_protection_script) | **[System Resource Protection](https://github.com/Dicklesworthstone/system_resource_protection_script)** | Monitors system load and restrains development processes before they freeze a Linux desktop. |
 | ![Stars](https://img.shields.io/badge/stars-55-2b2b2b?style=flat-square&logo=github&logoColor=white&repo=Dicklesworthstone%2Fpost_compact_reminder) | **[Post Compact Reminder](https://github.com/Dicklesworthstone/post_compact_reminder)** | Claude Code hook that reminds Claude to reread `AGENTS.md` after context compaction. |
 | ![Stars](https://img.shields.io/badge/stars-33-2b2b2b?style=flat-square&logo=github&logoColor=white&repo=Dicklesworthstone%2Frano) | **[RANO](https://github.com/Dicklesworthstone/rano)** | Monitors network traffic from AI CLI processes with provider attribution and SQLite logging. |

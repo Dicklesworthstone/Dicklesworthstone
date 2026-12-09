@@ -5,13 +5,6 @@ set -euo pipefail
 # Used by the local daily updater and the manual GitHub Actions fallback.
 # Requires: gh CLI authenticated, jq, python3, curl, timeout (GNU coreutils)
 
-# Bash 5.1+ feeds small here-documents and here-strings through a pipe that the
-# shell fills and then reads itself. On the heavily loaded mac-studio that
-# write never completed: the Dec 3, 2026 nightly run hung six days on a
-# here-string, and a Dec 9 rerun stalled on the stats SVG here-document. At
-# compatibility level 50, bash uses temporary files for both instead.
-BASH_COMPAT=50
-
 USERNAME="Dicklesworthstone"
 MONTH=$(date +"%b %Y")
 # Every gh call is bounded, like the Discord request below and the gh calls in
@@ -430,6 +423,16 @@ BYTES_HUMAN="$(human_bytes "$TOTAL_BYTES")"
 
 # ── Generate stats SVGs ──────────────────────────────────────────────
 
+# Bash 5.1+ feeds a small here-document through a pipe that the shell fills
+# and then reads itself. On the heavily loaded mac-studio that write never
+# completed: a Dec 9, 2026 run stalled on the first SVG below. Only
+# compatibility levels 50 and below switch here-documents to temporary files,
+# so level 50 is set just for the four SVG here-documents and unset after
+# them. It must not cover the whole script: levels 51 and below also expand
+# associative-array subscripts twice in arithmetic, which would re-expand the
+# language names in the byte totals above.
+BASH_COMPAT=50
+
 echo ""
 echo "=== Generating stats-light.svg ==="
 write_atomically stats-light.svg << SVGEOF
@@ -633,6 +636,8 @@ ${BAR_SEGMENTS_DARK}${LEGEND_DARK}  <!-- Summary -->
   <text x="25" y="255" fill="#484f58" font-family="'Segoe UI', Ubuntu, sans-serif" font-size="11">Updated ${MONTH} · Measured by total code bytes per language</text>
 </svg>
 SVGEOF
+# Back to the default compatibility level (see the stats SVG section).
+unset BASH_COMPAT
 
 echo ""
 echo "=== Generating star history SVGs ==="

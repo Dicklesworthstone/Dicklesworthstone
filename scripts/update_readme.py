@@ -222,8 +222,8 @@ RECENT_DESCRIPTION_OVERRIDES = {
     ),
     "franken_concrete": (
         "Rust CLI for cement and concrete: strength-acceptance and core checks, "
-        "least-cost raw-meal and mix-proportion optimizers with checkable "
-        "proofs, kiln CO2 math, and ready-mix truck dispatch."
+        "least-cost raw-meal and mix-proportion optimizers with checkable cost "
+        "certificates, kiln CO2 math, and ready-mix truck dispatch."
     ),
     "franken_engine": (
         "Native Rust runtime for untrusted JavaScript and TypeScript extensions, "
@@ -231,9 +231,9 @@ RECENT_DESCRIPTION_OVERRIDES = {
         "signed evidence for every containment action."
     ),
     "franken_firmware": (
-        "Rust speaker stack for the big-endian MIPS and PowerPC CPUs in Sonos "
-        "players: Ogg Vorbis and MP3 decoding, group playback at a shared "
-        "presentation time over authenticated UDP, and signed updates."
+        "Rust speaker stack: Ogg Vorbis and MP3 decoding, group playback at a "
+        "shared presentation time over authenticated UDP, signed updates, and "
+        "a boot probe for Sonos players' MIPS and PowerPC CPUs."
     ),
     "franken_forestry": (
         "Rust timberland kernels: agent policies thin, harvest, and replant "
@@ -262,18 +262,18 @@ RECENT_DESCRIPTION_OVERRIDES = {
         "judgment, and schema-guided extraction."
     ),
     "franken_oil_refining": (
-        "Rust refinery simulator that runs crude distillation, gas "
+        "Refinery process models in Rust: crude distillation, gas "
         "fractionation, hydrotreating, hydrogen, amine, sour-water, and Claus "
-        "sulfur units in atom- and energy-balanced flowsheets."
+        "sulfur units composed into atom- and energy-balanced flowsheets."
     ),
     "franken_pipelines": (
         "Rust building blocks for oil and gas pipeline companies: exact money "
         "arithmetic, physical units with conversions, and binary data formats."
     ),
     "franken_railroads": (
-        "Deterministic Rust freight-railroad simulator that books cars onto "
-        "scheduled trains, dispatches crews within duty limits, runs freight "
-        "with finite locomotives, and distributes empty cars."
+        "Deterministic freight-railroad operations kernels in Rust: book cars "
+        "onto scheduled trains, dispatch crews within duty limits, run freight "
+        "with finite locomotives, and distribute empty cars."
     ),
     "franken_remote": (
         "Remote desktop over your Tailscale network in Rust: HEVC video, "

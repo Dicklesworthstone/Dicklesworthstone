@@ -141,8 +141,11 @@ log's last entry is a "run start" with no "run end", look for an old
 `bash update-stats.sh` with `ps`. Stop the wrapper and the script together
 only when README.md and the SVGs are committed: the wrapper's EXIT trap runs
 on SIGTERM and restores the generated files from HEAD. `update-stats.sh` now
-sets `BASH_COMPAT=50` so here-documents and here-strings use temporary files,
-not a pipe the shell must drain itself.
+feeds its loops from process substitution instead of here-strings, and sets
+`BASH_COMPAT=50` only around its four SVG here-documents so they use
+temporary files rather than a pipe the shell must drain itself. Do not widen
+that setting to the whole script: levels 51 and below expand associative-array
+subscripts twice in arithmetic, which breaks the language totals.
 
 Run `bash update-stats.sh` from the repository root. Before publishing, run:
 
