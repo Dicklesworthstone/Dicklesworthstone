@@ -5,6 +5,13 @@ set -euo pipefail
 # Used by the local daily updater and the manual GitHub Actions fallback.
 # Requires: gh CLI authenticated, jq, python3, curl, timeout (GNU coreutils)
 
+# Bash 5.1+ feeds small here-documents and here-strings through a pipe that the
+# shell fills and then reads itself. On the heavily loaded mac-studio that
+# write never completed: the Dec 3, 2026 nightly run hung six days on a
+# here-string, and a Dec 9 rerun stalled on the stats SVG here-document. At
+# compatibility level 50, bash uses temporary files for both instead.
+BASH_COMPAT=50
+
 USERNAME="Dicklesworthstone"
 MONTH=$(date +"%b %Y")
 # Every gh call is bounded, like the Discord request below and the gh calls in
@@ -343,7 +350,12 @@ while true; do
     exit 1
   fi
 
-  # Aggregate language bytes and colors.
+  # Aggregate language bytes and colors. Feed the loop from a process
+  # substitution, not a here-string: bash 5 writes a small here-string into a
+  # pipe and only then reads it back, so if that write cannot complete the
+  # shell waits on itself forever. The nightly run hung that way on page 3
+  # from Dec 3 to Dec 9, 2026 (no child process, both ends of one pipe open
+  # in the script) on a heavily loaded mac-studio.
   while IFS=$'\t' read -r lang bytes color; do
     [ -z "$lang" ] && continue
     if ! [[ "$bytes" =~ ^[0-9]+$ ]]; then
@@ -352,7 +364,7 @@ while true; do
     fi
     LANG_BYTES[$lang]=$(( ${LANG_BYTES[$lang]:-0} + bytes ))
     LANG_COLORS[$lang]="$(sanitize_color "$color")"
-  done <<< "$LANG_ROWS"
+  done < <(printf '%s\n' "$LANG_ROWS")
 
   PAGE_REPOS=$(printf '%s' "$REPOS_JSON" | jq -er '.data.user.repositories.nodes | length')
   PAGE_TOTAL_REPOS=$(printf '%s' "$REPOS_JSON" | jq -er '
@@ -399,7 +411,10 @@ SORTED_LANGS=""
 for lang in "${!LANG_BYTES[@]}"; do
   SORTED_LANGS+="${LANG_BYTES[$lang]} ${lang}"$'\n'
 done
-SORTED_LANGS=$(printf "%s" "$SORTED_LANGS" | sort -rn | head -10)
+# awk reads all of sort's output; `head -10` exits early, and when pipe
+# buffers are starved sort is still writing, takes SIGPIPE, and pipefail
+# aborts the run (exit 141 on Dec 9, 2026).
+SORTED_LANGS=$(printf "%s" "$SORTED_LANGS" | sort -rn | awk 'NR <= 10')
 
 echo ""
 echo "Total bytes: $(fmt $TOTAL_BYTES)"
@@ -522,7 +537,7 @@ while read -r bytes lang; do
   TOP_PCTS[IDX]="$pct"
   TOP_COLORS[IDX]="${LANG_COLORS[$lang]:-#888888}"
   IDX=$((IDX + 1))
-done <<< "$SORTED_LANGS"
+done < <(printf '%s\n' "$SORTED_LANGS")
 
 # Calculate bar widths (total bar = 445px)
 BAR_WIDTH=445

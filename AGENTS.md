@@ -134,6 +134,16 @@ a needed override). The log is
 `~/.local/share/profile-stats/update.log`; Claude's transcripts are
 `curation-YYYY-MM-DD.log` beside it.
 
+A run that never ends blocks every later one, and the backup's daily stats
+commits hide that: the Dec 3, 2026 run sat in a bash here-string for six days
+while the commit log looked normal, and Building Now froze at Dec 2. If the
+log's last entry is a "run start" with no "run end", look for an old
+`bash update-stats.sh` with `ps`. Stop the wrapper and the script together
+only when README.md and the SVGs are committed: the wrapper's EXIT trap runs
+on SIGTERM and restores the generated files from HEAD. `update-stats.sh` now
+sets `BASH_COMPAT=50` so here-documents and here-strings use temporary files,
+not a pipe the shell must drain itself.
+
 Run `bash update-stats.sh` from the repository root. Before publishing, run:
 
 ```bash
