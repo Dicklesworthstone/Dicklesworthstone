@@ -13,7 +13,8 @@
 #
 # Stage 1 (every night, deterministic): bash update-stats.sh refreshes stats,
 # Building Now, star history, writing and Live Demos previews, then commits
-# and pushes the generated files.
+# and pushes the generated files. It is stopped after STAGE1_TIMEOUT seconds
+# and then counts as a failed stage 1.
 #
 # Stage 2 (only when there is work, Claude Code headless): runs when a public
 # repository is neither on the profile nor deliberately excluded
@@ -39,6 +40,10 @@ LOG_DIR="$HOME/.local/share/profile-stats"
 LOG="$LOG_DIR/update.log"
 CURATION_LOG="$LOG_DIR/curation-$(date +%Y-%m-%d).log"
 CURATION_TIMEOUT=7200
+# Stage 1 normally takes 4-10 minutes. Unbounded, a hang blocks every later
+# run, because launchd never starts a second copy: the Dec 3, 2026 run sat in
+# update-stats.sh for six days while the backup's stats commits hid it.
+STAGE1_TIMEOUT=3600
 TRACKED=(README.md stats.svg stats-light.svg languages.svg languages-light.svg
          star_history.svg star_history-light.svg)
 
@@ -127,8 +132,19 @@ trap 'rm -f "$RUN_OUTPUT"; restore_generated' EXIT
 
 log "running update-stats.sh"
 STAGE1_OK=1
-bash update-stats.sh >"$RUN_OUTPUT" 2>&1 || STAGE1_OK=0
+STAGE1_STATUS=0
+# timeout signals its whole process group, so a hung gh or python child stops too.
+timeout -k 60 "$STAGE1_TIMEOUT" bash update-stats.sh >"$RUN_OUTPUT" 2>&1 \
+  || STAGE1_STATUS=$?
 cat "$RUN_OUTPUT" >> "$LOG"
+if [ "$STAGE1_STATUS" -ne 0 ]; then
+  STAGE1_OK=0
+  if [ "$STAGE1_STATUS" -eq 124 ] || [ "$STAGE1_STATUS" -eq 137 ]; then
+    log "FAIL: update-stats.sh ran past ${STAGE1_TIMEOUT}s and was stopped"
+    printf '\nerror: update-stats.sh ran past %ss and was stopped by timeout\n' \
+      "$STAGE1_TIMEOUT" >> "$RUN_OUTPUT"
+  fi
+fi
 
 if [ "$STAGE1_OK" -eq 0 ]; then
   log "FAIL: update-stats.sh exited non-zero; handing it to the curation stage"

@@ -136,8 +136,10 @@ a needed override). The log is
 
 A run that never ends blocks every later one, and the backup's daily stats
 commits hide that: the Dec 3, 2026 run sat in a bash here-string for six days
-while the commit log looked normal, and Building Now froze at Dec 2. If the
-log's last entry is a "run start" with no "run end", look for an old
+while the commit log looked normal, and Building Now froze at Dec 2. The
+wrapper now stops stage 1 after `STAGE1_TIMEOUT` (an hour) and logs "ran past
+... and was stopped", which hands the failure to stage 2. If the log's last
+entry is still a "run start" with no "run end", look for an old
 `bash update-stats.sh` with `ps`. Stop the wrapper and the script together
 only when README.md and the SVGs are committed: the wrapper's EXIT trap runs
 on SIGTERM and restores the generated files from HEAD. `update-stats.sh` now

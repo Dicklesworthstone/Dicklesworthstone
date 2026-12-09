@@ -433,6 +433,18 @@ class ReadmeActivityTests(unittest.TestCase):
         self.assertIn("dicklesworthstone", withheld)
         self.assertNotIn("frankensim", withheld)
 
+    def test_nightly_stage_one_is_bounded_and_reports_a_timeout(self) -> None:
+        # Unbounded, stage 1 hung for six days (Dec 3-9, 2026) and blocked
+        # every later run; a stopped run must reach stage 2 as a problem.
+        wrapper = (update_readme.ROOT / "ops" / "profile-stats-update.sh").read_text()
+        self.assertRegex(
+            wrapper, r'timeout -k \d+ "\$STAGE1_TIMEOUT" bash update-stats\.sh'
+        )
+        problems = re.search(r"PROBLEMS=\$\(grep -nE '([^']+)'", wrapper).group(1)
+        note = re.search(r"printf '\\n(error: [^'\\]+)\\n'", wrapper)
+        self.assertIsNotNone(note)
+        self.assertRegex(note.group(1) % 3600, problems)
+
     def test_nightly_job_picks_up_the_withheld_repo_warning(self) -> None:
         # The wrapper hands Claude only the lines its grep pattern matches.
         wrapper = (update_readme.ROOT / "ops" / "profile-stats-update.sh").read_text()
