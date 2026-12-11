@@ -21,7 +21,7 @@
 
 ![Stars: 34,930+](https://img.shields.io/static/v1?label=Stars&message=34%2C930%2B&color=2b2b2b&style=flat-square&logo=github&logoColor=white)
 ![Projects: 223](https://img.shields.io/static/v1?label=Projects&message=223&color=2b2b2b&style=flat-square&logo=github&logoColor=white)
-![Contributions: 462,790](https://img.shields.io/static/v1?label=Contributions+%281yr%29&message=462%2C790&color=2b2b2b&style=flat-square&logo=github&logoColor=white)
+![Contributions: 462,813](https://img.shields.io/static/v1?label=Contributions+%281yr%29&message=462%2C813&color=2b2b2b&style=flat-square&logo=github&logoColor=white)
 ![Followers: 3,600+](https://img.shields.io/static/v1?label=Followers&message=3%2C600%2B&color=2b2b2b&style=flat-square&logo=github&logoColor=white)
 ![X: 51.8K](https://img.shields.io/static/v1?label=X+Followers&message=51.8K&color=2b2b2b&style=flat-square&logo=x&logoColor=white)
 
@@ -91,7 +91,7 @@
 </p>
 
 > [!NOTE]
-> **462,790 contributions in the past year.** I use 64 AI coding agent subscription accounts (~$14K/month) and the Flywheel tools below. Most of those contributions landed after January 2026.
+> **462,813 contributions in the past year.** I use 64 AI coding agent subscription accounts (~$14K/month) and the Flywheel tools below. Most of those contributions landed after January 2026.
 
 ---
 
@@ -500,7 +500,7 @@ The FrankenSuite spans databases, terminals, numerical computing, media, graphs,
 | ![Stars](https://img.shields.io/badge/stars-1,053-2b2b2b?style=flat-square&logo=github&logoColor=white&repo=Dicklesworthstone%2Fswiss_army_llama) | **[Swiss Army Llama](https://github.com/Dicklesworthstone/swiss_army_llama)** | FastAPI service for local LLM inference and semantic search. |
 | ![Stars](https://img.shields.io/badge/stars-760-2b2b2b?style=flat-square&logo=github&logoColor=white&repo=Dicklesworthstone%2Fyour-source-to-prompt.html) | **[Your Source to Prompt](https://github.com/Dicklesworthstone/your-source-to-prompt.html)** | Browser tool that selects codebase files and packages them into model-ready prompts. |
 | ![Stars](https://img.shields.io/badge/stars-700-2b2b2b?style=flat-square&logo=github&logoColor=white&repo=Dicklesworthstone%2Fbulk_transcribe_youtube_videos_from_playlist) | **[Bulk YouTube Transcriber](https://github.com/Dicklesworthstone/bulk_transcribe_youtube_videos_from_playlist)** | Converts YouTube playlists into structured, searchable text with Whisper. |
-| ![Stars](https://img.shields.io/badge/stars-924-2b2b2b?style=flat-square&logo=github&logoColor=white&repo=Dicklesworthstone%2Fclaude_code_agent_farm) | **[Claude Code Agent Farm](https://github.com/Dicklesworthstone/claude_code_agent_farm)** | Runs parallel Claude Code agents against repositories across 34 tech stacks. |
+| ![Stars](https://img.shields.io/badge/stars-925-2b2b2b?style=flat-square&logo=github&logoColor=white&repo=Dicklesworthstone%2Fclaude_code_agent_farm) | **[Claude Code Agent Farm](https://github.com/Dicklesworthstone/claude_code_agent_farm)** | Runs parallel Claude Code agents against repositories across 34 tech stacks. |
 | ![Stars](https://img.shields.io/badge/stars-226-2b2b2b?style=flat-square&logo=github&logoColor=white&repo=Dicklesworthstone%2Fmindmap-generator) | **[Mindmap Generator](https://github.com/Dicklesworthstone/mindmap-generator)** | Distills documents into hierarchical, context-aware mindmaps using non-linear exploration. |
 | ![Stars](https://img.shields.io/badge/stars-173-2b2b2b?style=flat-square&logo=github&logoColor=white&repo=Dicklesworthstone%2Fultimate_mcp_client) | **[Ultimate MCP Client](https://github.com/Dicklesworthstone/ultimate_mcp_client)** | MCP client for connecting models to tools, resources, and prompts across MCP servers. |
 | ![Stars](https://img.shields.io/badge/stars-164-2b2b2b?style=flat-square&logo=github&logoColor=white&repo=Dicklesworthstone%2Fultimate_mcp_server) | **[Ultimate MCP Server](https://github.com/Dicklesworthstone/ultimate_mcp_server)** | MCP server exposing dozens of tools to language models. |
