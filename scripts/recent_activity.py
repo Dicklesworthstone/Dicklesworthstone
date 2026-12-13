@@ -7,7 +7,8 @@ script joins metadata from ``gh repo list`` to clones below ``~/projects``,
 fetches every candidate's current default branch, and measures commit count
 plus the aggregate line diff over one fixed snapshot window.
 
-Missing local clones are measured in an isolated temporary bare clone. The
+Missing local clones are measured in an isolated temporary blob-less bare
+clone. The
 command fails rather than emitting a partial ranking if any candidate cannot
 be fetched or measured, so the README generator preserves the last complete
 section.
@@ -38,6 +39,15 @@ MAX_WORKERS = 6
 # public repos often land on other machines first; a cap of 5 froze the section
 # for weeks in September 2026 when 6-8 recent repos were not cloned here.
 MAX_TEMPORARY_CLONES = 20
+# Temporary clones are also blob-less partial clones. The measurement reads
+# commit metadata plus only the blobs that differ between the window's two
+# snapshots, which `git diff --numstat` fetches in one batch. A full clone also
+# downloads and re-hashes every past version of every file: on Dec 13, 2026,
+# annus-mirabilis.com's 20 MB `.beads/issues.jsonl`, rewritten by most of its
+# commits, kept index-pack busy past the 600-second limit on a host with a load
+# average near 200, and the failed clone froze the whole section.
+CLONE_FILTER = "blob:none"
+CLONE_URL = "https://github.com/{owner}/{name}.git"
 EXCLUDED = {"dicklesworthstone", "homebrew-sbh", "homebrew-tap", "scoop-bucket"}
 GITHUB_COMPONENT = re.compile(r"^[A-Za-z0-9_.-]+$")
 
@@ -231,7 +241,7 @@ def clone_for_measurement(
     name: str,
     metadata: dict[str, Any],
 ) -> Path:
-    """Make a temporary bare clone when a recent public repo is not local."""
+    """Make a temporary blob-less bare clone when a recent public repo is not local."""
     if not is_safe_github_component(owner) or not is_safe_github_component(name):
         raise RuntimeError(f"unsafe GitHub owner or repository name: {name}")
     branch = metadata_default_branch(metadata)
@@ -243,10 +253,11 @@ def clone_for_measurement(
                 "clone",
                 "--bare",
                 "--quiet",
+                f"--filter={CLONE_FILTER}",
                 "--single-branch",
                 "--branch",
                 branch,
-                f"https://github.com/{owner}/{name}.git",
+                CLONE_URL.format(owner=owner, name=name),
                 str(destination),
             ],
             check=False,

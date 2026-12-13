@@ -44,6 +44,10 @@
       "reason": "Re-checked Dec 9, 2026: its README describes the simulator, landfill twin and gym under 'What it will be'; the code is a hash-chained ledger, a bundle verifier and a CLI with unit conversion and one special-waste quote, and it has had no commits since Dec 4.",
       "revisit": "2026-12-30"
     },
+    "frankenos": {
+      "reason": "Checked Dec 13, 2026: its README describes the target operating system in the present tense and says the kernel and bootable images are still ahead; the code is a typed service seam, a reference model, a deterministic lab that simulates budgets, cancellation and handle rights, and a Unix host backend, with no kernel, Graft or Vessel.",
+      "revisit": "2027-01-12"
+    },
     "beads_for_cass": {
       "reason": "Static Beads issue dashboard for CASS, like the other generated dashboards."
     },
