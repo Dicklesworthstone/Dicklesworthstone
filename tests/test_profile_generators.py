@@ -244,6 +244,103 @@ class RecentActivityTests(unittest.TestCase):
                 )
         self.assertEqual(found, {"example": canonical})
 
+    def test_temporary_clone_skips_history_blobs_and_measures_like_a_full_clone(
+        self,
+    ) -> None:
+        # Dec 13, 2026: a full temporary clone of annus-mirabilis.com had to
+        # rebuild every past version of a 20 MB issues file, ran past its
+        # 600-second limit on a loaded host, and froze Building Now. A version
+        # that only existed between snapshots must never be downloaded.
+        since = datetime(2026, 8, 19, tzinfo=UTC)
+        until = datetime(2026, 9, 2, tzinfo=UTC)
+        metadata = {"defaultBranchRef": {"name": "main"}}
+        isolated = {
+            "GIT_CONFIG_GLOBAL": os.devnull,
+            "GIT_CONFIG_NOSYSTEM": "1",
+            "GIT_AUTHOR_NAME": "Test",
+            "GIT_AUTHOR_EMAIL": "test@example.com",
+            "GIT_COMMITTER_NAME": "Test",
+            "GIT_COMMITTER_EMAIL": "test@example.com",
+        }
+        with tempfile.TemporaryDirectory() as temporary, patch.dict(
+            os.environ, isolated
+        ):
+            root = Path(temporary)
+            source = root / "Owner" / "example"
+            source.mkdir(parents=True)
+            clones = root / "clones"
+            clones.mkdir()
+
+            def run(*args: str, when: str | None = None) -> str:
+                env = dict(os.environ)
+                if when is not None:
+                    env["GIT_AUTHOR_DATE"] = env["GIT_COMMITTER_DATE"] = when
+                return subprocess.run(
+                    ["git", "-C", str(source), *args],
+                    check=True,
+                    capture_output=True,
+                    text=True,
+                    env=env,
+                    timeout=60,
+                ).stdout.strip()
+
+            def commit(when: str, files: dict[str, bytes | None]) -> str:
+                for name, content in files.items():
+                    path = source / name
+                    if content is None:
+                        path.unlink()
+                    else:
+                        path.write_bytes(content)
+                run("add", "--all")
+                run("commit", "--quiet", "-m", when, when=when)
+                return run("rev-parse", "HEAD")
+
+            run("init", "--quiet", "--initial-branch=main")
+            run("config", "uploadpack.allowFilter", "true")
+            run("config", "uploadpack.allowAnySHA1InWant", "true")
+            lines = [f"line {number}\n".encode() for number in range(200)]
+            history_only = commit(
+                "2026-08-01T00:00:00Z",
+                {"issues.jsonl": b"".join(lines), "kept.txt": b"stays\n"},
+            )
+            base = commit(
+                "2026-08-10T00:00:00Z",
+                {"issues.jsonl": b"".join(lines[:150]) + b"edited\n"},
+            )
+            commit("2026-08-21T00:00:00Z", {"issues.jsonl": b"".join(lines[:100])})
+            commit(
+                "2026-08-22T00:00:00Z",
+                {"new.txt": b"a\nb\nc\n", "logo.bin": b"\x00\x01\x02" * 50},
+            )
+            commit("2026-08-23T00:00:00Z", {"kept.txt": None})
+            history_blob = run("rev-parse", f"{history_only}:issues.jsonl")
+            self.assertNotEqual(history_blob, run("rev-parse", f"{base}:issues.jsonl"))
+            full = recent_activity.summarize(source, "refs/heads/main", since, until)
+
+            with patch.object(
+                recent_activity, "CLONE_URL", f"file://{root}/{{owner}}/{{name}}"
+            ):
+                clone = recent_activity.clone_for_measurement(
+                    clones, "Owner", "example", metadata
+                )
+                local_objects = recent_activity.git(
+                    clone,
+                    "cat-file",
+                    "--batch-all-objects",
+                    "--batch-check=%(objecttype)",
+                ).split()
+                self.assertNotIn("blob", local_objects)
+                measured = recent_activity.measure_repository(
+                    clone, metadata, since, until
+                )
+                fetched = recent_activity.git(
+                    clone, "cat-file", "--batch-all-objects", "--batch-check"
+                )
+
+        self.assertIsNotNone(full)
+        self.assertEqual(measured, full)
+        self.assertNotIn(history_blob, fetched)
+
 
 class ReadmeActivityTests(unittest.TestCase):
     def load(self, repos: list[dict[str, Any]]) -> list[dict[str, Any]]:
