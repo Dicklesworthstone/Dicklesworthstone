@@ -21,7 +21,7 @@
 
 ![Stars: 35,210+](https://img.shields.io/static/v1?label=Stars&message=35%2C210%2B&color=2b2b2b&style=flat-square&logo=github&logoColor=white)
 ![Projects: 224](https://img.shields.io/static/v1?label=Projects&message=224&color=2b2b2b&style=flat-square&logo=github&logoColor=white)
-![Contributions: 476,984](https://img.shields.io/static/v1?label=Contributions+%281yr%29&message=476%2C984&color=2b2b2b&style=flat-square&logo=github&logoColor=white)
+![Contributions: 476,985](https://img.shields.io/static/v1?label=Contributions+%281yr%29&message=476%2C985&color=2b2b2b&style=flat-square&logo=github&logoColor=white)
 ![Followers: 3,600+](https://img.shields.io/static/v1?label=Followers&message=3%2C600%2B&color=2b2b2b&style=flat-square&logo=github&logoColor=white)
 ![X: 51.8K](https://img.shields.io/static/v1?label=X+Followers&message=51.8K&color=2b2b2b&style=flat-square&logo=x&logoColor=white)
 
@@ -91,7 +91,7 @@
 </p>
 
 > [!NOTE]
-> **476,984 contributions in the past year.** I use 64 AI coding agent subscription accounts (~$14K/month) and the Flywheel tools below. Most of those contributions landed after January 2026.
+> **476,985 contributions in the past year.** I use 64 AI coding agent subscription accounts (~$14K/month) and the Flywheel tools below. Most of those contributions landed after January 2026.
 
 ---
 
@@ -241,7 +241,7 @@ The FrankenSuite spans databases, terminals, numerical computing, media, graphs,
 | [**Eidetic Engine CLI**](https://github.com/Dicklesworthstone/eidetic_engine_cli) | ![Rust](https://img.shields.io/badge/-Rust-000000?style=flat-square&logo=rust&logoColor=white) | 814 commits<br>+113,874 / −17,269 lines | Local-first, explainable memory for coding agents: a Rust CLI built on Asupersync, FrankenSQLite, FrankenSearch, and FrankenNetworkX. |
 | [**FrankenForestry**](https://github.com/Dicklesworthstone/franken_forestry) | ![Rust](https://img.shields.io/badge/-Rust-000000?style=flat-square&logo=rust&logoColor=white) | 627 commits<br>+464,569 / −2,505 lines | Rust timberland kernels: agent policies thin, harvest, and replant stands year by year, with log-bucking optimization, haul routing, timber market clearing, and rotation valuation. |
 | [**FrankenNode**](https://github.com/Dicklesworthstone/franken_node) | ![Rust](https://img.shields.io/badge/-Rust-000000?style=flat-square&logo=rust&logoColor=white) | 615 commits<br>+239,342 / −103,757 lines | Trust-native JavaScript/TypeScript runtime platform built on franken_engine with deterministic compatibility, migration autopilot, extension trust controls, and incident replay. |
-| [**FrankenLibC**](https://github.com/Dicklesworthstone/frankenlibc) | ![Rust](https://img.shields.io/badge/-Rust-000000?style=flat-square&logo=rust&logoColor=white) | 531 commits<br>+868,275 / −54,049 lines | Clean-room Rust reimplementation of glibc, loaded through LD_PRELOAD, with an opt-in safety membrane that checks memory operations in existing C programs. Strict and hardened modes on x86_64 and aarch64. |
+| [**FrankenLibC**](https://github.com/Dicklesworthstone/frankenlibc) | ![Rust](https://img.shields.io/badge/-Rust-000000?style=flat-square&logo=rust&logoColor=white) | 531 commits<br>+868,275 / −54,049 lines | Clean-room Rust reimplementation of glibc that existing Linux programs load through LD_PRELOAD, with an opt-in hardened mode that repairs or denies unsafe memory calls on instrumented paths. |
 | [**FrankenSQLite**](https://github.com/Dicklesworthstone/frankensqlite) | ![Rust](https://img.shields.io/badge/-Rust-000000?style=flat-square&logo=rust&logoColor=white) | 606 commits<br>+135,892 / −19,170 lines | Rust implementation of SQLite with page-level MVCC concurrent-writer support and RaptorQ durability components. |
 <!-- END AUTO-BUILDING-NOW -->
 

@@ -308,6 +308,11 @@ RECENT_DESCRIPTION_OVERRIDES = {
         "reads, GQL and openCypher queries, incrementally maintained standing "
         "queries, and a RaptorQ-coded commit log."
     ),
+    "frankenlibc": (
+        "Clean-room Rust reimplementation of glibc that existing Linux programs "
+        "load through LD_PRELOAD, with an opt-in hardened mode that repairs or "
+        "denies unsafe memory calls on instrumented paths."
+    ),
     "frankenlife": (
         "Artificial-life lab in Rust: organisms with heritable neural networks "
         "and chemistry feed, signal, split, and die in a shared field, shown "
