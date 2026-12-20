@@ -21,7 +21,7 @@
 
 ![Stars: 35,240+](https://img.shields.io/static/v1?label=Stars&message=35%2C240%2B&color=2b2b2b&style=flat-square&logo=github&logoColor=white)
 ![Projects: 225](https://img.shields.io/static/v1?label=Projects&message=225&color=2b2b2b&style=flat-square&logo=github&logoColor=white)
-![Contributions: 478,443](https://img.shields.io/static/v1?label=Contributions+%281yr%29&message=478%2C443&color=2b2b2b&style=flat-square&logo=github&logoColor=white)
+![Contributions: 478,445](https://img.shields.io/static/v1?label=Contributions+%281yr%29&message=478%2C445&color=2b2b2b&style=flat-square&logo=github&logoColor=white)
 ![Followers: 3,600+](https://img.shields.io/static/v1?label=Followers&message=3%2C600%2B&color=2b2b2b&style=flat-square&logo=github&logoColor=white)
 ![X: 51.8K](https://img.shields.io/static/v1?label=X+Followers&message=51.8K&color=2b2b2b&style=flat-square&logo=x&logoColor=white)
 
@@ -91,7 +91,7 @@
 </p>
 
 > [!NOTE]
-> **478,443 contributions in the past year.** I use 64 AI coding agent subscription accounts (~$14K/month) and the Flywheel tools below. Most of those contributions landed after January 2026.
+> **478,445 contributions in the past year.** I use 64 AI coding agent subscription accounts (~$14K/month) and the Flywheel tools below. Most of those contributions landed after January 2026.
 
 ---
 
@@ -241,7 +241,7 @@ The FrankenSuite spans databases, terminals, numerical computing, media, graphs,
 | [**FrankenLean**](https://github.com/Dicklesworthstone/franken_lean) | ![Rust](https://img.shields.io/badge/-Rust-000000?style=flat-square&logo=rust&logoColor=white) | 640 commits<br>+2,464,174 / −100,300 lines | Rust implementation of the Lean 4 toolchain: parser, elaborator, a small kernel with an independent checker, VM, `.olean` read and write, an LSP server, and `lean` and `lake` front ends. |
 | [**FrankenForestry**](https://github.com/Dicklesworthstone/franken_forestry) | ![Rust](https://img.shields.io/badge/-Rust-000000?style=flat-square&logo=rust&logoColor=white) | 653 commits<br>+420,027 / −3,005 lines | Rust timberland kernels: agent policies thin, harvest, and replant stands year by year, with log-bucking optimization, haul routing, timber market clearing, and rotation valuation. |
 | [**FrankenNode**](https://github.com/Dicklesworthstone/franken_node) | ![Rust](https://img.shields.io/badge/-Rust-000000?style=flat-square&logo=rust&logoColor=white) | 620 commits<br>+239,193 / −103,723 lines | Trust-native JavaScript/TypeScript runtime platform built on franken_engine with deterministic compatibility, migration autopilot, extension trust controls, and incident replay. |
-| [**Frankenos**](https://github.com/Dicklesworthstone/frankenos) | ![Rust](https://img.shields.io/badge/-Rust-000000?style=flat-square&logo=rust&logoColor=white) | 593 commits<br>+554,697 / −0 lines | Design for an agent-native operating system in memory-safe Rust, with a capability kernel, confined Linux applications, deterministic simulation, and a queryable system history. |
+| [**FrankenOS**](https://github.com/Dicklesworthstone/frankenos) | ![Rust](https://img.shields.io/badge/-Rust-000000?style=flat-square&logo=rust&logoColor=white) | 593 commits<br>+554,697 / −0 lines | Rust lab for an agent-native operating system: a deterministic simulator checks budgets, cancellation, and handle rights against a reference model, with a typed service seam and hosted service plane. |
 | [**FrankenChemistry**](https://github.com/Dicklesworthstone/franken_chemistry) | ![Rust](https://img.shields.io/badge/-Rust-000000?style=flat-square&logo=rust&logoColor=white) | 547 commits<br>+1,111,580 / −4,650 lines | Pure-Rust chemistry toolkit: exact formula parsing and reaction balancing, canonical SMILES, polyurethane recipe stoichiometry, and polymer gel-point, foam, and migration models. |
 <!-- END AUTO-BUILDING-NOW -->
 
@@ -530,6 +530,7 @@ The FrankenSuite spans databases, terminals, numerical computing, media, graphs,
 | ![Stars](https://img.shields.io/badge/stars-31-2b2b2b?style=flat-square&logo=github&logoColor=white&repo=Dicklesworthstone%2Ftoon_rust) | **[TOON Rust](https://github.com/Dicklesworthstone/toon_rust)** | Spec-first port of TOON, the token-efficient JSON alternative for LLM context. Streaming decode, no Node runtime. |
 | ![Stars](https://img.shields.io/badge/stars-4-2b2b2b?style=flat-square&logo=github&logoColor=white&repo=Dicklesworthstone%2Ftoon_bend) | **[TOON Bend](https://github.com/Dicklesworthstone/toon_bend)** | Port of the `toon` JSON-to-TOON CLI to Bend 2. Matches the Rust original byte for byte on every captured test case, with laws checked by Bend's proof checker. |
 | ![Stars](https://img.shields.io/badge/stars-7-2b2b2b?style=flat-square&logo=github&logoColor=white&repo=Dicklesworthstone%2Fbeads_bend) | **[Beads Bend](https://github.com/Dicklesworthstone/beads_bend)** | Port of the Beads Rust issue tracker's JSONL-only mode to Bend 2. Reproduces the original byte for byte on 2,726 of 2,728 captured cases. |
+| ![Stars](https://img.shields.io/badge/stars-0-2b2b2b?style=flat-square&logo=github&logoColor=white&repo=Dicklesworthstone%2Fbeads_rattle) | **[Beads Rattle](https://github.com/Dicklesworthstone/beads_rattle)** | Port of the Beads Rust issue tracker's read commands to Rattle, a Rust-like language whose compiler checks proofs: each command is proved equal to its AnTT spec, and the spec is tested against `br`'s own output. |
 | ![Stars](https://img.shields.io/badge/stars-28-2b2b2b?style=flat-square&logo=github&logoColor=white&repo=Dicklesworthstone%2Ffastapi_rust) | **[FastAPI Rust](https://github.com/Dicklesworthstone/fastapi_rust)** | FastAPI-style APIs on Asupersync, with type-driven extractors, cancel-correct handlers, and compile-time route validation. |
 | ![Stars](https://img.shields.io/badge/stars-9-2b2b2b?style=flat-square&logo=github&logoColor=white&repo=Dicklesworthstone%2Fsqlmodel_rust) | **[SQLModel Rust](https://github.com/Dicklesworthstone/sqlmodel_rust)** | Port of Python's SQLModel. Derive-macro models, type-safe multi-dialect queries, hand-rolled Postgres/MySQL wire protocols. |
 | ![Stars](https://img.shields.io/badge/stars-7-2b2b2b?style=flat-square&logo=github&logoColor=white&repo=Dicklesworthstone%2Ffast_cmaes) | **[Fast CMA-ES](https://github.com/Dicklesworthstone/fast_cmaes)** | SIMD-accelerated, Rayon-parallelized evolution strategy optimizer in Rust. |

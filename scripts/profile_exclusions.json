@@ -45,7 +45,7 @@
       "revisit": "2026-12-30"
     },
     "frankenos": {
-      "reason": "Checked Dec 13, 2026: its README describes the target operating system in the present tense and says the kernel and bootable images are still ahead; the code is a typed service seam, a reference model, a deterministic lab that simulates budgets, cancellation and handle rights, and a Unix host backend, with no kernel, Graft or Vessel.",
+      "reason": "Re-checked Dec 20, 2026: its README still describes the target operating system in the present tense and says there is no installable OS image; its status matrix passes only the typed service seam, reference model, deterministic lab and hosted service plane on Linux, while the Nucleus differential and QEMU boot lanes did not run. Its Building Now line names only what passes.",
       "revisit": "2027-01-12"
     },
     "beads_for_cass": {

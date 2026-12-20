@@ -117,6 +117,7 @@ DISPLAY_NAMES = {
     "frankenlibc": "FrankenLibC",
     "frankenlife": "FrankenLife",
     "frankenmermaid": "FrankenMermaid",
+    "frankenos": "FrankenOS",
     "frankenpandas": "FrankenPandas",
     "frankenredis": "FrankenRedis",
     "frankenscipy": "FrankenSciPy",
@@ -321,6 +322,11 @@ RECENT_DESCRIPTION_OVERRIDES = {
     "frankenmermaid": (
         "Mermaid-compatible diagram engine in Rust with automatic layout and "
         "deterministic SVG, Canvas, terminal, and WASM rendering."
+    ),
+    "frankenos": (
+        "Rust lab for an agent-native operating system: a deterministic "
+        "simulator checks budgets, cancellation, and handle rights against a "
+        "reference model, with a typed service seam and hosted service plane."
     ),
     "frankensearch": (
         "Two-tier hybrid local search for Rust and the fsfs CLI: fast Potion "
