@@ -268,8 +268,9 @@ RECENT_DESCRIPTION_OVERRIDES = {
         "sulfur units composed into atom- and energy-balanced flowsheets."
     ),
     "franken_pipelines": (
-        "Rust building blocks for oil and gas pipeline companies: exact money "
-        "arithmetic, physical units with conversions, and binary data formats."
+        "Rust calculators for oil and gas pipeline companies: FERC oil-index "
+        "reruns, Form 6 costs traced to the filed bytes, tariff ceilings, "
+        "refunds, line-space apportionment, and gas-day allocations."
     ),
     "franken_railroads": (
         "Deterministic freight-railroad operations kernels in Rust: book cars "
@@ -296,9 +297,9 @@ RECENT_DESCRIPTION_OVERRIDES = {
         "solver with body contact, and PDF, DXF, HPGL, and embroidery exports."
     ),
     "franken_threed": (
-        "Three.js application specializer in Rust/Wasm and WebGPU: a new "
-        "renderer route runs ordinary Three.js apps on a supported feature "
-        "subset and compiles numeric hot spots to WebAssembly."
+        "Three.js build tool with a Rust/Wasm and WebGPU core: moves eligible "
+        "apps onto its own WebGPU renderer, packs them as one HTML file, and "
+        "relights scenes with studio lighting, shadows, and exposure."
     ),
     "frankengit": (
         "Git-compatible forge for human and coding-agent workflows, with "

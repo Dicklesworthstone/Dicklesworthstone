@@ -14,31 +14,23 @@
       "reason": "Scoop bucket for packaged tools, not a project."
     },
     "franken_nlp": {
-      "reason": "Re-checked Dec 9, 2026: its README labels the top-level commands a 1.0 target contract and records build verification as BLOCKED; the candidate task routes need a feature-flagged build and a locally converted model, no release ships a model for fnlp pull, and no committed run against the real model exists.",
-      "revisit": "2026-12-23"
-    },
-    "franken_threed": {
-      "reason": "Re-checked Dec 9, 2026: its README still puts phase 0/1 in progress and reports no measured speedup; the WebGPU renderer route matches Three.js pixels on 10 scenes on software Vulkan only and refuses unsupported features, so the headline claims are targets, not results.",
-      "revisit": "2026-12-23"
+      "reason": "Re-checked Dec 23, 2026: its README and WIRING.md still record build authority as BLOCKED, with library unit tests that do not compile; the top-level commands remain a 1.0 target contract, no release ships a model for fnlp pull, and no committed run against the real model exists.",
+      "revisit": "2027-01-22"
     },
     "franken_native_capsule": {
       "reason": "Re-checked Nov 14, 2026: an internal dependency of FrankenEngine (franken_node -> franken_engine -> capsule), which the profile already lists; its README calls its one fixed-probe native path bring-up evidence that FrankenEngine does not enable, and it has had no commits since Aug 20, 2026."
     },
     "franken_firmware": {
-      "reason": "Re-checked Dec 9, 2026: its README still says research workspace, pre-alpha, and that the repo never touches hardware; it plays audio to localhost software speakers and boots a probe on generic QEMU MIPS and PowerPC machines, but nothing runs on a Sonos player, and Spotify, AirPlay and Tailscale have no implementation.",
-      "revisit": "2026-12-23"
+      "reason": "Re-checked Dec 23, 2026: its README still says research workspace, pre-alpha; it now plays whole albums in sync to software speakers on localhost, but nothing runs on a Sonos player, and Spotify, AirPlay and Tailscale are still planned integrations.",
+      "revisit": "2027-01-22"
     },
     "franken_aggregates": {
-      "reason": "Re-checked Dec 9, 2026: its README calls it M0 candidate code with the simulator and gym unfinished; the code is a verified ledger, unit conversion, synthetic reservations and spreadsheet ingest, with no quarry, crushing, haulage or market simulation.",
-      "revisit": "2026-12-23"
+      "reason": "Re-checked Dec 23, 2026: its README still calls it M0 candidate code and lists the simulator, twin and gym under 'What it will be'; the CLI ingests public tables but calculates on synthetic inputs, the blast, plant, haul and price figures on franken-aggregates.com come from the verifier's reference calculators and the site's own engine, and the task for a clean test run at the current commit is still open.",
+      "revisit": "2027-01-22"
     },
     "franken_deathcare": {
-      "reason": "Re-checked Dec 9, 2026: its README opens with 'FrankenDeathcare is a plan' and an M0 status; the code is ledger and public-data reads plus standalone scheduling and queueing kernels, the gym crate is an empty shell, and nothing simulates funeral homes, cemeteries or preneed trusts.",
-      "revisit": "2026-12-23"
-    },
-    "franken_pipelines": {
-      "reason": "Re-checked Dec 9, 2026: its README calls it an early implementation with the simulator, agent gym and product CLI incomplete; money, units and format libraries are tested, but the FERC filing and tariff code added since Dec 3 has not been compiled or tested, and there is no hydraulics model. Its Building Now line names only the tested libraries.",
-      "revisit": "2026-12-23"
+      "reason": "Re-checked Dec 23, 2026: its README still opens by calling FrankenDeathcare a plan; the custody ledger, forecast tape and mortality reads work, but the filed M0 evidence meets 4 of 6 criteria, its end-to-end demonstration uses stand-ins for five stages, and the gym crate is still an empty shell.",
+      "revisit": "2027-01-22"
     },
     "franken_waste_management": {
       "reason": "Re-checked Dec 9, 2026: its README describes the simulator, landfill twin and gym under 'What it will be'; the code is a hash-chained ledger, a bundle verifier and a CLI with unit conversion and one special-waste quote, and it has had no commits since Dec 4.",
