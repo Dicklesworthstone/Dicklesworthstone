@@ -71,5 +71,26 @@
       "reason": "Checked Dec 26, 2026, the evening it was created: its README calls it an early work in progress and not a replacement for br yet; on arm64 it answers about 6% of the captured br cases, all of them reads, and on x86-64 little more than --version.",
       "revisit": "2027-01-09"
     }
+  },
+  "sites": {
+    "communitai.org": {
+      "reason": "Its repository is private."
+    },
+    "forebot.cloud": {
+      "reason": "No public repository."
+    },
+    "franken-deathcare.com": {
+      "reason": "Decided with its repository; see franken_deathcare.",
+      "revisit": "2027-01-22"
+    },
+    "smearedlife.com": {
+      "reason": "Its repository is private; the site was taken off the page on Oct 12, 2026."
+    },
+    "starlight.style": {
+      "reason": "Its repository is private."
+    },
+    "vittles.cloud": {
+      "reason": "No public repository."
+    }
   }
 }

@@ -36,9 +36,15 @@ from dataclasses import dataclass
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from typing import Callable, TypedDict
+from zoneinfo import ZoneInfo
 
 REPO_ROOT = Path(__file__).resolve().parent.parent
 USERNAME = "Dicklesworthstone"
+# Printed dates follow Jeffrey's calendar, like the Building Now caption
+# (PAGE_TIMEZONE in update_readme.py). In UTC, an evening refresh on Dec 26,
+# 2026 stamped both charts "updated 27 Dec". Only labels convert: the window
+# arithmetic stays in UTC, where a day is always 24 hours.
+PAGE_TIMEZONE = ZoneInfo("America/New_York")
 
 MAX_SERIES = 14
 INITIAL_CANDIDATES = 20
@@ -148,6 +154,11 @@ def profile_namer() -> Callable[[str], str | None]:
     except (ImportError, OSError, AttributeError, SyntaxError):
         return lambda _repo: None
     return lambda repo: explicit.get(repo) or curated.get(repo)
+
+
+def page_date(moment: datetime) -> datetime:
+    """`moment` as a reader in New York would date it, for labels only."""
+    return moment.astimezone(PAGE_TIMEZONE)
 
 
 def display_name(repo: str) -> str:
@@ -610,7 +621,12 @@ def render_rising(
     if marks[-1][1] != snapshot_at:
         marks.append((x_at(snapshot_at), snapshot_at))
     labelled = axis_marks_without_collisions(
-        [(x, f"{moment:%b} {moment.day}") for x, moment in marks], PAD_L, plot_r
+        [
+            (x, f"{page_date(moment):%b} {page_date(moment).day}")
+            for x, moment in marks
+        ],
+        PAD_L,
+        plot_r,
     )
 
     if not picks:
@@ -822,11 +838,11 @@ def render(
     # X labels at the start of each calendar year the chart spans, plus today.
     year_marks: list[tuple[int, str]] = []
     seen_years: set[int] = set()
-    for i, tick in enumerate(ticks):
+    for i, tick in enumerate(map(page_date, ticks)):
         if tick.year not in seen_years:
             seen_years.add(tick.year)
             year_marks.append((i, tick.strftime("%b %Y") if i == 0 else str(tick.year)))
-    final_mark = (SAMPLES - 1, ticks[-1].strftime("%b %Y"))
+    final_mark = (SAMPLES - 1, page_date(ticks[-1]).strftime("%b %Y"))
     if year_marks[-1][0] == final_mark[0]:
         year_marks[-1] = final_mark
     else:
@@ -922,7 +938,7 @@ def render(
     out.append(
         f'  <text x="{PAD_L}" y="{height - 18}" fill="{theme["faint"]}" '
         f'font-family="{FONT}" font-size="11">Generated from GitHub stargazer '
-        f"timestamps &#183; updated {t_max.strftime('%d %b %Y')}</text>"
+        f"timestamps &#183; updated {page_date(t_max).strftime('%d %b %Y')}</text>"
     )
     out.append("</svg>")
     return "\n".join(out) + "\n"

@@ -854,7 +854,7 @@ Selected essays from [jeffreyemanuel.com/writing](https://www.jeffreyemanuel.com
 | **[CASS-Tool.com](https://cass-tool.com)** | Site for CASS: one local search across the session histories of Claude Code, Codex, Cursor, Gemini CLI, and other coding agents. |
 | **[DCG-Tool.com](https://dcg-tool.com)** | Site for DCG, the pre-execution hook that blocks destructive commands such as `git reset --hard` and `rm -rf` before a coding agent runs them. |
 | **[NTM-Tool.com](https://ntm-tool.com)** | Site for NTM, which runs Claude Code, Codex, and other coding agents as one team in tmux. |
-| **[RCH-Tool.com](https://rch-tool.com)** | Site for RCH, the Claude Code hook that runs coding agents' builds and tests on your own Linux servers over SSH. |
+| **[RCH-Tool.com](https://rch-tool.com)** | Site for RCH, which runs coding agents' builds and tests on your own machines over SSH, through Claude Code and Codex hooks. |
 | **[Eidetic-Engine.org](https://eidetic-engine.org)** | Site for the Eidetic Engine CLI: local, explainable long-term memory for coding agents. |
 | **[FrankenTUI.com](https://frankentui.com)** | Browser demos and documentation for FrankenTUI. |
 | **[FrankenSQLite.com](https://frankensqlite.com)** | Interactive explanation and documentation for FrankenSQLite. |

@@ -78,6 +78,16 @@ and regenerate it.
   inside a generated `AUTO-*` section does not count as listed: Building Now
   links every busy repo, which hid franken_mining's revisit date until Dec 1,
   2026.
+- Give every listed site a header badge, a Live Demos card, a Products row and
+  a link on its project's row. Products is the page's full list of sites, so
+  `scripts/profile_coverage.py` reports any site missing from it that a listed
+  repository names in its GitHub website field or that jeffreyemanuel.com
+  lists; twelve had piled up unnoticed by Dec 26, 2026. Record a site you leave
+  off under `sites` in `scripts/profile_exclusions.json`, by host. Before
+  writing a card's line, use the demo it describes.
+- Dates printed on the page follow New York's calendar, not UTC: use
+  `PAGE_TIMEZONE` in `scripts/update_readme.py` or `page_date` in
+  `scripts/star_history.py`.
 - Verify every Live Demos preview with `curl -w '%{content_type}'`, not just
   the status code: a site that drops its OG image can still return 200 HTML.
   Each run of `scripts/update_readme.py` repeats that check for every card: it
@@ -127,10 +137,10 @@ copy of that LaunchAgent at 05:40 as a backup, so most days get two stats
 commits. GitHub Actions is only a manual fallback. Stage 1 runs
 `bash update-stats.sh`, then commits and pushes the generated files. Stage 2
 starts headless Claude Code with `scripts/nightly_curation_prompt.md`, but
-only when there is work: a repository from `scripts/profile_coverage.py`, a
-failed stage 1, or a problem stage 1 logged (a stale Building Now section, a
-failed star chart, a broken Live Demos preview, or a Building Now row without
-a needed override). The log is
+only when there is work: a repository or site from
+`scripts/profile_coverage.py`, a failed stage 1, or a problem stage 1 logged
+(a stale Building Now section, a failed star chart, a broken Live Demos
+preview, or a Building Now row without a needed override). The log is
 `~/.local/share/profile-stats/update.log`; Claude's transcripts are
 `curation-YYYY-MM-DD.log` beside it.
 

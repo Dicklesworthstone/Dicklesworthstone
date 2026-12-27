@@ -247,8 +247,8 @@ RECENT_DESCRIPTION_OVERRIDES = {
     ),
     "franken_forestry": (
         "Timberland engine in Rust: grows pine stands tree by tree, searches "
-        "thinning and harvest plans, and optimizes log cuts and haul routes, with"
-        " a Python calculator that compares timber-sale bids."
+        "thinning and harvest plans, and optimizes log cuts and haul routes, with "
+        "a Python calculator that compares timber-sale bids."
     ),
     "franken_lean": (
         "Lean 4 in Rust: re-checks compiled libraries up to all of Mathlib with "
@@ -297,8 +297,8 @@ RECENT_DESCRIPTION_OVERRIDES = {
         "installers for Linux, macOS, and Windows."
     ),
     "franken_robotics": (
-        "Robot lab on FrankenSim physics: a browser kitchen where humanoids and a"
-        " quadruped walk, take pushes, and carry pans, plus a CLI to design "
+        "Robot lab on FrankenSim physics: a browser kitchen where humanoids and a "
+        "quadruped walk, take pushes, and carry pans, plus a CLI to design "
         "robots or import URDF/MJCF files and simulate them."
     ),
     "franken_surveillance_system": (
@@ -316,9 +316,9 @@ RECENT_DESCRIPTION_OVERRIDES = {
         "relights scenes with studio lighting, shadows, and exposure."
     ),
     "franken_waste_management": (
-        "Rust digital twins of real U.S. landfills built from EPA, USGS, and NOAA"
-        " data: run a year of storm water, remaining space, and landfill gas, and"
-        " price special waste against the space it uses."
+        "Rust digital twins of real U.S. landfills built from EPA, USGS, and NOAA "
+        "data: run a year of storm water, remaining space, and landfill gas, and "
+        "price special waste against the space it uses."
     ),
     "frankengit": (
         "Git-compatible forge for human and coding-agent workflows, with "
@@ -386,8 +386,8 @@ RECENT_DESCRIPTION_OVERRIDES = {
     ),
     "remote_compilation_helper": (
         "Moves builds and tests started by AI coding agents (cargo, gcc/clang, "
-        "make, Go, Nix, Bun) to your own remote machines through agent hooks, and"
-        " returns the results as if they had run locally."
+        "make, Go, Nix, Bun) to your own remote machines through agent hooks, and "
+        "returns the results as if they had run locally."
     ),
     "skillranker": (
         "Rust CLI that ranks agent skills for the next step from live session "

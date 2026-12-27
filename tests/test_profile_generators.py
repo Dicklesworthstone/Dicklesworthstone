@@ -999,8 +999,13 @@ class StarHistoryTests(unittest.TestCase):
             ["Jul 2023", "2024", "2025", "2026", "Jan 2027"],
         )
         self.assertEqual(
-            axis_labels(datetime(2027, 6, 1, tzinfo=UTC)),
+            axis_labels(datetime(2027, 6, 2, tzinfo=UTC)),
             ["Jul 2023", "2024", "2025", "2026", "2027", "Jun 2027"],
+        )
+        # New Year's Eve in New York is already January in UTC.
+        self.assertEqual(
+            axis_labels(datetime(2027, 1, 1, 2, tzinfo=UTC)),
+            ["Jul 2023", "2024", "2025", "2026", "Dec 2026"],
         )
 
     def test_positive_star_count_requires_timeline_data(self) -> None:
@@ -1171,8 +1176,10 @@ class StarHistoryTests(unittest.TestCase):
         )
         self.assertIn("cleared both bars", svg)
         self.assertIn("and 0 smaller repositories rising fastest", svg)
-        self.assertIn(">Sep 14</text>", svg)
-        self.assertIn(">Oct 12</text>", svg)
+        # Midnight UTC on Oct 12 is still the evening of Oct 11 in New York.
+        self.assertIn(">Sep 13</text>", svg)
+        self.assertIn(">Oct 11</text>", svg)
+        self.assertIn("updated 11 Oct 2026", svg)
 
     def test_rising_legend_uses_profile_names_and_marks_new_repos(self) -> None:
         snapshot = datetime(2026, 10, 12, tzinfo=UTC)
@@ -1293,16 +1300,89 @@ class ProfileCoverageTests(unittest.TestCase):
         for broken in (
             {"repos": {"x": {}}},
             {"repos": {"x": {"reason": "Fine.", "revisit": "next month"}}},
+            {"repos": {}, "sites": {"x.com": {}}},
             # Descriptions get rewritten; a match on one silently stops excluding.
             {"description_exact": ["Issue tracker dashboard"], "repos": {}},
         ):
-            with self.assertRaises(ValueError):
-                profile_coverage.uncovered([], "", broken, self.TODAY)
+            with self.assertRaisesRegex(ValueError, "exclu|isoformat"):
+                profile_coverage.unlinked_sites(
+                    [], "", "## Products\n", broken, self.TODAY
+                )
 
     def test_committed_exclusions_file_is_valid(self) -> None:
         # The nightly curation run edits this file unattended.
         data = json.loads(profile_coverage.EXCLUSIONS.read_text(encoding="utf-8"))
         profile_coverage.load_exclusions(data)
+        for host in profile_coverage.load_exclusions(data, "sites"):
+            self.assertEqual(profile_coverage.url_host(f"https://{host}"), host)
+
+    def test_a_new_site_for_a_listed_repo_needs_a_decision(self) -> None:
+        readme = (
+            "[**Listed**](https://github.com/Dicklesworthstone/listed)\n"
+            "[**Early**](https://github.com/Dicklesworthstone/early)"
+            " [no-row.com](https://no-row.com)\n"
+            "## Products\n"
+            "| **[On-Page.com](https://www.on-page.com/demo)** | A site. |\n"
+            "## Connect\n"
+            "[after.com](https://after.com)\n"
+        )
+        exclusions = {
+            "repos": {"withheld": {"reason": "Not ready.", "revisit": "2026-11-12"}},
+            "sites": {
+                "private.cloud": {"reason": "Its repository is private."},
+                "due.com": {"reason": "Not ready.", "revisit": "2026-10-12"},
+            },
+        }
+        repos = [
+            self.repo("listed", homepageUrl="https://listed-site.com/"),
+            self.repo("early", homepageUrl="https://early.vercel.app"),
+            self.repo("withheld", homepageUrl="https://withheld.com"),
+            self.repo("brand_new", homepageUrl="https://brand-new.com"),
+        ]
+        source = """
+          { id: "a", tagline: "Already here", url: "https://on-page.com" },
+          { id: "b", tagline: "Says \\"hello\\"", url: "https://www.new-site.com/x" },
+          { id: "c", tagline: "Listed too", url: "https://listed-site.com" },
+          { id: "d", tagline: "Private", url: "https://private.cloud", price: "Free" },
+          { id: "e", tagline: "Due again", url: "https://due.com" },
+          { id: "f", tagline: "Only on its project row", url: "https://no-row.com" },
+          { id: "g", tagline: "In a later section", url: "https://after.com" },
+          { id: "press", title: "An article", url: "https://a-newspaper.com" },
+        """
+        found = profile_coverage.unlinked_sites(
+            repos, source, readme, exclusions, self.TODAY
+        )
+        self.assertEqual(
+            [item["site"] for item in found],
+            ["after.com", "due.com", "listed-site.com", "new-site.com", "no-row.com"],
+        )
+        self.assertEqual(found[1]["previousExclusion"]["reason"], "Not ready.")
+        self.assertEqual(
+            found[2]["foundIn"], ["website field of listed", "jeffreyemanuel.com"]
+        )
+
+    def test_a_site_list_that_no_longer_parses_is_reported(self) -> None:
+        exclusions: dict[str, Any] = {"repos": {}}
+        changed = 'export const sites = [["New", "https://new-site.com"]];'
+        (problem,) = profile_coverage.unlinked_sites(
+            [], changed, "## Products\n", exclusions, self.TODAY
+        )
+        self.assertIn("SITE_ENTRY", problem["problem"])
+        # An empty copy means the request failed, which the script warns about.
+        self.assertEqual(
+            profile_coverage.unlinked_sites(
+                [], "", "## Products\n", exclusions, self.TODAY
+            ),
+            [],
+        )
+
+    def test_the_committed_page_still_has_a_products_section(self) -> None:
+        # Renaming that heading would make the site check fail every night.
+        readme = profile_coverage.README.read_text(encoding="utf-8")
+        products = profile_coverage.PRODUCTS_SECTION.search(readme)
+        assert products is not None
+        self.assertIn("https://frankentui.com", products.group(0))
+        self.assertNotIn("## Philosophy", products.group(0))
 
     def test_nightly_job_scripts_parse(self) -> None:
         # A syntax error here would silently stop every scheduled refresh.

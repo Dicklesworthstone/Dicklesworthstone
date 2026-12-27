@@ -165,11 +165,20 @@ fi
 # ── Stage 2: Claude Code curation, only when there is work ───────────────
 TASKS=""
 
+# The personal site's own list of sites, so a site that goes live for a repository
+# the profile already lists is noticed too. Empty when the request fails; the
+# coverage script then logs a warning and relies on GitHub website fields.
+personal_site_list() {
+  timeout 120 gh api \
+    repos/Dicklesworthstone/jeffrey_emanuel_personal_site/contents/lib/content.ts \
+    -H 'Accept: application/vnd.github.raw' 2>>"$LOG"
+}
+
 if COVERAGE=$(gh repo list Dicklesworthstone --limit 1000 --visibility public \
-      --json name,description,isArchived,isEmpty,isFork,stargazerCount,createdAt,pushedAt \
-      | python3 scripts/profile_coverage.py 2>>"$LOG"); then
+      --json name,description,homepageUrl,isArchived,isEmpty,isFork,stargazerCount,createdAt,pushedAt \
+      | python3 scripts/profile_coverage.py <(personal_site_list) 2>>"$LOG"); then
   if [ "$(printf '%s' "$COVERAGE" | jq 'length')" != "0" ]; then
-    TASKS+=$'### Repositories that need a profile decision\n\n```json\n'"$COVERAGE"$'\n```\n\n'
+    TASKS+=$'### Repositories and sites that need a profile decision\n\n```json\n'"$COVERAGE"$'\n```\n\n'
   fi
 else
   log "WARN: coverage check failed; skipping repository curation tonight"

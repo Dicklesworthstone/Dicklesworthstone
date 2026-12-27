@@ -29,6 +29,15 @@ act within these rules, then stop.
      ready later.
    - An entry marked `previousExclusion` was skipped before. Re-check it, then
      either list it or update its reason and revisit date.
+   - An entry with a `site` instead of a `name` is a live site the page does
+     not link. Find its public repository (see the rule on sites in
+     `AGENTS.md`); without one, add the host to `sites` in
+     `scripts/profile_exclusions.json` with a reason. With one, link the site
+     on the project's row, then add a header badge, a Live Demos card and a
+     Products row in the same format as their neighbors. Read the site before
+     writing its lines, and check the card's `og:image` as above.
+   - An entry with a `problem` means the check itself broke: fix
+     `scripts/profile_coverage.py` and its test.
    - When unsure, leave it off and record the exclusion with a revisit date.
 4. **Failed or stale refresh.** Read the log excerpt, find the root cause, and
    fix it in the generator code with a regression test if it is a bug. A
