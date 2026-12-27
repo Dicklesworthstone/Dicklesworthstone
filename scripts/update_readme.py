@@ -14,11 +14,12 @@ import sys
 import tempfile
 import urllib.request
 from concurrent.futures import ThreadPoolExecutor
-from datetime import datetime, timezone
+from datetime import datetime
 from html.parser import HTMLParser
 from pathlib import Path
 from typing import Any
 from urllib.parse import parse_qsl, quote, urlencode, urljoin, urlparse
+from zoneinfo import ZoneInfo
 
 ROOT = Path(__file__).resolve().parents[1]
 README = ROOT / "README.md"
@@ -30,6 +31,9 @@ MAX_WRITING_BYTES = 4 * 1024 * 1024
 MAX_PAGE_BYTES = 2 * 1024 * 1024
 USER_AGENT = "Mozilla/5.0 (compatible; Dicklesworthstone-profile-updater)"
 LIVE_DEMOS_HEADING = "### Live Demos"
+# Dates on the page follow Jeffrey's calendar, not UTC: an evening refresh on
+# Dec 26, 2026 captioned Building Now "to Dec 27".
+PAGE_TIMEZONE = ZoneInfo("America/New_York")
 # GitHub caps images at the width of their table cell, so a narrow column
 # shrinks its badges; non-breaking spaces give the header a minimum width.
 # Seven a side clears the widest language badge, TypeScript at 87px; six left
@@ -212,6 +216,11 @@ RECENT_DESCRIPTION_OVERRIDES = {
         "exact integer money, bitemporal trial balances, replayable report "
         "certificates, CLI, and MCP server."
     ),
+    "franken_aggregates": (
+        "Rust tools for crushed stone, sand, and gravel: price delivered stone, "
+        "load trucks to the legal limit, check published tables against their "
+        "totals, and audit signed, Bitcoin-timestamped forecasts."
+    ),
     "franken_chemistry": (
         "Pure-Rust chemistry toolkit: exact formula parsing and reaction "
         "balancing, canonical SMILES, polyurethane recipe stoichiometry, and "
@@ -222,9 +231,9 @@ RECENT_DESCRIPTION_OVERRIDES = {
         "app that zoom from a repository map down to exact source lines."
     ),
     "franken_concrete": (
-        "Rust CLI for cement and concrete: strength-acceptance and core checks, "
-        "least-cost raw-meal and mix-proportion optimizers with checkable cost "
-        "certificates, kiln CO2 math, and ready-mix truck dispatch."
+        "Rust engine for cement and concrete: least-cost mixes with checkable "
+        "certificates, strength and truck-load checks, simulated ready-mix "
+        "dispatch days, and a U.S. cement model from public records."
     ),
     "franken_engine": (
         "Native Rust runtime for untrusted JavaScript and TypeScript extensions, "
@@ -237,14 +246,14 @@ RECENT_DESCRIPTION_OVERRIDES = {
         "a boot probe for Sonos players' MIPS and PowerPC CPUs."
     ),
     "franken_forestry": (
-        "Rust timberland kernels: agent policies thin, harvest, and replant "
-        "stands year by year, with log-bucking optimization, haul routing, "
-        "timber market clearing, and rotation valuation."
+        "Timberland engine in Rust: grows pine stands tree by tree, searches "
+        "thinning and harvest plans, and optimizes log cuts and haul routes, with"
+        " a Python calculator that compares timber-sale bids."
     ),
     "franken_lean": (
-        "Rust implementation of the Lean 4 toolchain: parser, elaborator, a "
-        "small kernel with an independent checker, VM, `.olean` "
-        "read and write, an LSP server, and `lean` and `lake` front ends."
+        "Lean 4 in Rust: re-checks compiled libraries up to all of Mathlib with "
+        "two independent checkers, runs Lean source on its own parser, "
+        "elaborator, and VM, and writes `.olean` files Lean can load."
     ),
     "franken_manim": (
         "Deterministic Rust implementation of 3b1b's Manim with native TeX "
@@ -263,9 +272,14 @@ RECENT_DESCRIPTION_OVERRIDES = {
         "judgment, and schema-guided extraction."
     ),
     "franken_oil_refining": (
-        "Refinery process models in Rust: crude distillation, gas "
-        "fractionation, hydrotreating, hydrogen, amine, sour-water, and Claus "
-        "sulfur units composed into atom- and energy-balanced flowsheets."
+        "Refinery simulator in Rust: runs a synthetic plant from crude to "
+        "products for a month with every atom and joule balanced, finds provably "
+        "best crude slates, and lets your program take the controls."
+    ),
+    "franken_people": (
+        "Human body modeler in Rust/Wasm: turns a one-line description into a "
+        "fitted 3D person with bones, a movable face, and posable fingers, "
+        "animates it, takes tape measurements, and exports GLB or OBJ."
     ),
     "franken_pipelines": (
         "Rust calculators for oil and gas pipeline companies: FERC oil-index "
@@ -273,9 +287,9 @@ RECENT_DESCRIPTION_OVERRIDES = {
         "refunds, line-space apportionment, and gas-day allocations."
     ),
     "franken_railroads": (
-        "Deterministic freight-railroad operations kernels in Rust: book cars "
-        "onto scheduled trains, dispatch crews within duty limits, run freight "
-        "with finite locomotives, and distribute empty cars."
+        "Deterministic freight-railroad simulator in Rust: runs trains through "
+        "meets and track work, holds crews to duty limits, moves cars through "
+        "yards, tracks fuel, and settles pay and invoices."
     ),
     "franken_remote": (
         "Remote desktop over your Tailscale network in Rust: HEVC video, "
@@ -283,9 +297,9 @@ RECENT_DESCRIPTION_OVERRIDES = {
         "installers for Linux, macOS, and Windows."
     ),
     "franken_robotics": (
-        "Browser robot kitchen on FrankenSim physics: URDF humanoids and an "
-        "arm-equipped quadruped stand, walk, recover from pushes, and carry "
-        "pans under whole-body control."
+        "Robot lab on FrankenSim physics: a browser kitchen where humanoids and a"
+        " quadruped walk, take pushes, and carry pans, plus a CLI to design "
+        "robots or import URDF/MJCF files and simulate them."
     ),
     "franken_surveillance_system": (
         "Local-first Rust sensor system for owner-authorized cameras and capture "
@@ -300,6 +314,11 @@ RECENT_DESCRIPTION_OVERRIDES = {
         "Three.js build tool with a Rust/Wasm and WebGPU core: moves eligible "
         "apps onto its own WebGPU renderer, packs them as one HTML file, and "
         "relights scenes with studio lighting, shadows, and exposure."
+    ),
+    "franken_waste_management": (
+        "Rust digital twins of real U.S. landfills built from EPA, USGS, and NOAA"
+        " data: run a year of storm water, remaining space, and landfill gas, and"
+        " price special waste against the space it uses."
     ),
     "frankengit": (
         "Git-compatible forge for human and coding-agent workflows, with "
@@ -325,9 +344,9 @@ RECENT_DESCRIPTION_OVERRIDES = {
         "deterministic SVG, Canvas, terminal, and WASM rendering."
     ),
     "frankenos": (
-        "Rust lab for an agent-native operating system: a deterministic "
-        "simulator checks budgets, cancellation, and handle rights against a "
-        "reference model, with a typed service seam and hosted service plane."
+        "Operating-system kernel in Rust that boots under QEMU on x86-64 and "
+        "Arm64 and runs static Linux programs from an ext4 disk; the same kernel "
+        "runs SQLite in a browser tab."
     ),
     "frankensearch": (
         "Two-tier hybrid local search for Rust and the fsfs CLI: fast Potion "
@@ -335,8 +354,9 @@ RECENT_DESCRIPTION_OVERRIDES = {
         "fused by Reciprocal Rank Fusion."
     ),
     "frankensim": (
-        "Rust geometry, simulation, optimization, and rendering workspace with "
-        "contract-backed kernels."
+        "Physics engine in Rust: geometry, meshing, solvers, optimization, "
+        "rendering, multi-robot simulation, and musical instruments you play in "
+        "the browser as their physics is solved live."
     ),
     "frankensonos": (
         "Sonos controller in Rust for S1 and S2 speakers: CLI, HTTP API, MCP "
@@ -363,6 +383,11 @@ RECENT_DESCRIPTION_OVERRIDES = {
     "pi_agent_rust": (
         "Rust coding-agent CLI in a single native binary, with built-in tools "
         "and session branching."
+    ),
+    "remote_compilation_helper": (
+        "Moves builds and tests started by AI coding agents (cargo, gcc/clang, "
+        "make, Go, Nix, Bun) to your own remote machines through agent hooks, and"
+        " returns the results as if they had run locally."
     ),
     "skillranker": (
         "Rust CLI that ranks agent skills for the next step from live session "
@@ -1022,7 +1047,7 @@ def build_recent_repos_table(curated_names: dict[str, str] | None = None) -> str
     end_at = parse_activity_timestamp(window_end)
     if end_at is None:
         return ""
-    end_at = end_at.astimezone(timezone.utc)
+    end_at = end_at.astimezone(PAGE_TIMEZONE)
     lines = [
         (
             f"*Ranked by live default-branch activity over the {window_days} days "

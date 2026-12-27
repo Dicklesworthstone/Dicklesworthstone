@@ -24,21 +24,9 @@
       "reason": "Re-checked Dec 23, 2026: its README still says research workspace, pre-alpha; it now plays whole albums in sync to software speakers on localhost, but nothing runs on a Sonos player, and Spotify, AirPlay and Tailscale are still planned integrations.",
       "revisit": "2027-01-22"
     },
-    "franken_aggregates": {
-      "reason": "Re-checked Dec 23, 2026: its README still calls it M0 candidate code and lists the simulator, twin and gym under 'What it will be'; the CLI ingests public tables but calculates on synthetic inputs, the blast, plant, haul and price figures on franken-aggregates.com come from the verifier's reference calculators and the site's own engine, and the task for a clean test run at the current commit is still open.",
-      "revisit": "2027-01-22"
-    },
     "franken_deathcare": {
-      "reason": "Re-checked Dec 23, 2026: its README still opens by calling FrankenDeathcare a plan; the custody ledger, forecast tape and mortality reads work, but the filed M0 evidence meets 4 of 6 criteria, its end-to-end demonstration uses stand-ins for five stages, and the gym crate is still an empty shell.",
+      "reason": "Re-checked Dec 26, 2026, now that franken-deathcare.com is live: its README still opens by calling FrankenDeathcare a plan, the gym crate is an empty shell, and no fdcare command runs a case. The custody ledger and mortality reads work, but the live site says AI agents can run a funeral company, which the repo's own newer copy calls a research goal; keep the site off too until they agree.",
       "revisit": "2027-01-22"
-    },
-    "franken_waste_management": {
-      "reason": "Re-checked Dec 9, 2026: its README describes the simulator, landfill twin and gym under 'What it will be'; the code is a hash-chained ledger, a bundle verifier and a CLI with unit conversion and one special-waste quote, and it has had no commits since Dec 4.",
-      "revisit": "2026-12-30"
-    },
-    "frankenos": {
-      "reason": "Re-checked Dec 20, 2026: its README still describes the target operating system in the present tense and says there is no installable OS image; its status matrix passes only the typed service seam, reference model, deterministic lab and hosted service plane on Linux, while the Nucleus differential and QEMU boot lanes did not run. Its Building Now line names only what passes.",
-      "revisit": "2027-01-12"
     },
     "beads_for_cass": {
       "reason": "Static Beads issue dashboard for CASS, like the other generated dashboards."
@@ -78,6 +66,10 @@
     },
     "markdown-browser-agent-mailbox-viewer": {
       "reason": "Static MCP Agent Mail snapshot for markdown_web_browser, generated data rather than a project."
+    },
+    "flywheel_tools_assembler": {
+      "reason": "Checked Dec 26, 2026, the evening it was created: its README calls it an early work in progress and not a replacement for br yet; on arm64 it answers about 6% of the captured br cases, all of them reads, and on x86-64 little more than --version.",
+      "revisit": "2027-01-09"
     }
   }
 }

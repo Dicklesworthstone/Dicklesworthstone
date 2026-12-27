@@ -379,7 +379,8 @@ class ReadmeActivityTests(unittest.TestCase):
             clear=False,
         ):
             table = update_readme.build_recent_repos_table()
-        self.assertIn("over the 7 days to Sep 2, 2026:", table)
+        # Midnight UTC on Sep 2 is still the evening of Sep 1 in New York.
+        self.assertIn("over the 7 days to Sep 1, 2026:", table)
         self.assertIn(
             f"| Project | {update_readme.LANG_HEADER} | 7-day activity |", table
         )
@@ -1344,7 +1345,10 @@ class UpdateStatsTests(unittest.TestCase):
                 **os.environ,
                 "PATH": f"{bin_dir}{os.pathsep}{os.environ['PATH']}",
                 "FAKE_GH_CALLS": str(calls),
-                "GH_TIMEOUT_SECONDS": "1",
+                # Long enough for the fake gh's quick replies on a loaded host:
+                # at 1s they also timed out at load averages of 190-350, which
+                # kept the Dec 13, 2026 curation run from committing.
+                "GH_TIMEOUT_SECONDS": "5",
             }
             result = subprocess.run(
                 ["bash", str(profile_coverage.ROOT / "update-stats.sh")],
@@ -1352,11 +1356,11 @@ class UpdateStatsTests(unittest.TestCase):
                 env=env,
                 capture_output=True,
                 text=True,
-                timeout=30,
+                timeout=90,
             )
             made = calls.read_text(encoding="utf-8").splitlines()
         self.assertNotEqual(result.returncode, 0)
-        self.assertIn("GitHub API attempt 1 timed out after 1s", result.stderr)
+        self.assertIn("GitHub API attempt 1 timed out after 5s", result.stderr)
         self.assertIn("Fetching public non-fork project count", result.stdout)
         self.assertEqual(
             made, ["api users/Dicklesworthstone"] * 2 + ["api graphql"] * 3
