@@ -21,7 +21,7 @@
 
 ![Stars: 35,390+](https://img.shields.io/static/v1?label=Stars&message=35%2C390%2B&color=2b2b2b&style=flat-square&logo=github&logoColor=white)
 ![Projects: 228](https://img.shields.io/static/v1?label=Projects&message=228&color=2b2b2b&style=flat-square&logo=github&logoColor=white)
-![Contributions: 493,868](https://img.shields.io/static/v1?label=Contributions+%281yr%29&message=493%2C868&color=2b2b2b&style=flat-square&logo=github&logoColor=white)
+![Contributions: 493,974](https://img.shields.io/static/v1?label=Contributions+%281yr%29&message=493%2C974&color=2b2b2b&style=flat-square&logo=github&logoColor=white)
 ![Followers: 3,600+](https://img.shields.io/static/v1?label=Followers&message=3%2C600%2B&color=2b2b2b&style=flat-square&logo=github&logoColor=white)
 ![X: 51.8K](https://img.shields.io/static/v1?label=X+Followers&message=51.8K&color=2b2b2b&style=flat-square&logo=x&logoColor=white)
 
@@ -103,7 +103,7 @@
 </p>
 
 > [!NOTE]
-> **493,868 contributions in the past year.** I use 64 AI coding agent subscription accounts (~$14K/month) and the Flywheel tools below. Most of those contributions landed after January 2026.
+> **493,974 contributions in the past year.** I use 64 AI coding agent subscription accounts (~$14K/month) and the Flywheel tools below. Most of those contributions landed after January 2026.
 
 ---
 
