@@ -21,7 +21,7 @@
 
 ![Stars: 35,420+](https://img.shields.io/static/v1?label=Stars&message=35%2C420%2B&color=2b2b2b&style=flat-square&logo=github&logoColor=white)
 ![Projects: 228](https://img.shields.io/static/v1?label=Projects&message=228&color=2b2b2b&style=flat-square&logo=github&logoColor=white)
-![Contributions: 494,116](https://img.shields.io/static/v1?label=Contributions+%281yr%29&message=494%2C116&color=2b2b2b&style=flat-square&logo=github&logoColor=white)
+![Contributions: 494,120](https://img.shields.io/static/v1?label=Contributions+%281yr%29&message=494%2C120&color=2b2b2b&style=flat-square&logo=github&logoColor=white)
 ![Followers: 3,600+](https://img.shields.io/static/v1?label=Followers&message=3%2C600%2B&color=2b2b2b&style=flat-square&logo=github&logoColor=white)
 ![X: 51.8K](https://img.shields.io/static/v1?label=X+Followers&message=51.8K&color=2b2b2b&style=flat-square&logo=x&logoColor=white)
 
@@ -103,7 +103,7 @@
 </p>
 
 > [!NOTE]
-> **494,116 contributions in the past year.** I use 64 AI coding agent subscription accounts (~$14K/month) and the Flywheel tools below. Most of those contributions landed after January 2026.
+> **494,120 contributions in the past year.** I use 64 AI coding agent subscription accounts (~$14K/month) and the Flywheel tools below. Most of those contributions landed after January 2026.
 
 ---
 
@@ -591,7 +591,7 @@ The FrankenSuite spans databases, an operating system, terminals, numerical comp
 | ![Stars](https://img.shields.io/badge/stars-173-2b2b2b?style=flat-square&logo=github&logoColor=white&repo=Dicklesworthstone%2Fultimate_mcp_client) | **[Ultimate MCP Client](https://github.com/Dicklesworthstone/ultimate_mcp_client)** | MCP client for connecting models to tools, resources, and prompts across MCP servers. |
 | ![Stars](https://img.shields.io/badge/stars-164-2b2b2b?style=flat-square&logo=github&logoColor=white&repo=Dicklesworthstone%2Fultimate_mcp_server) | **[Ultimate MCP Server](https://github.com/Dicklesworthstone/ultimate_mcp_server)** | MCP server exposing dozens of tools to language models. |
 | ![Stars](https://img.shields.io/badge/stars-194-2b2b2b?style=flat-square&logo=github&logoColor=white&repo=Dicklesworthstone%2Fmarkdown_web_browser) | **[Markdown Web Browser](https://github.com/Dicklesworthstone/markdown_web_browser)** | Headless browser that renders modern JavaScript-heavy sites into clean Markdown for agents. |
-| ![Stars](https://img.shields.io/badge/stars-154-2b2b2b?style=flat-square&logo=github&logoColor=white&repo=Dicklesworthstone%2Fskillranker) | **[SkillRanker](https://github.com/Dicklesworthstone/skillranker)** | Rust CLI that ranks agent skills for the next step from live session context using TypeSafe.ai's Jev, with Claude Code hooks. |
+| ![Stars](https://img.shields.io/badge/stars-155-2b2b2b?style=flat-square&logo=github&logoColor=white&repo=Dicklesworthstone%2Fskillranker) | **[SkillRanker](https://github.com/Dicklesworthstone/skillranker)** | Rust CLI that ranks agent skills for the next step from live session context using TypeSafe.ai's Jev, with Claude Code hooks. |
 | ![Stars](https://img.shields.io/badge/stars-57-2b2b2b?style=flat-square&logo=github&logoColor=white&repo=Dicklesworthstone%2Fllm-tournament) | **[LLM Tournament](https://github.com/Dicklesworthstone/llm-tournament)** | Automated multi-round coding tournaments where models critique and merge each other's solutions, scored on complexity and performance. |
 | ![Stars](https://img.shields.io/badge/stars-30-2b2b2b?style=flat-square&logo=github&logoColor=white&repo=Dicklesworthstone%2Fdwarf_fortress_mcp) | **[Dwarf Fortress MCP](https://github.com/Dicklesworthstone/dwarf_fortress_mcp)** | MCP server for semantic, replayable Dwarf Fortress control in a deterministic laboratory, with an authenticated read-only DFHack bridge for live observation. |
 | ![Stars](https://img.shields.io/badge/stars-9-2b2b2b?style=flat-square&logo=github&logoColor=white&repo=Dicklesworthstone%2Fllm_aided_legal_discovery_bot) | **[LLM-Aided Legal Discovery](https://github.com/Dicklesworthstone/llm_aided_legal_discovery_bot)** | Processes PDFs, Word files, PST archives, and phone message databases with OCR and LLMs to build relevance-scored dossiers. |
