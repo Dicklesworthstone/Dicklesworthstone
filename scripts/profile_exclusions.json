@@ -70,6 +70,10 @@
     "flywheel_tools_assembler": {
       "reason": "Checked Dec 26, 2026, the evening it was created: its README calls it an early work in progress and not a replacement for br yet; on arm64 it answers about 6% of the captured br cases, all of them reads, and on x86-64 little more than --version.",
       "revisit": "2027-01-09"
+    },
+    "frankenrustc": {
+      "reason": "Checked Jan 2, 2027, six days after it was created: its README says there is no compiler here yet and answers \"Can I use it now?\" with no. frc build, run and test make dev builds on x86-64 Linux with its own code generator and linker, but rustc still reads and checks every crate, --release goes to Cargo, every speed is an unmeasured target, and there is no release.",
+      "revisit": "2027-02-01"
     }
   },
   "sites": {
